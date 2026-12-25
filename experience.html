@@ -1,20 +1,181 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Experience | Ethan Yen</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">Skip to content</a><header>
-<div class="header-hero">
-<div class="container header-content">
-<h1 class="site-name">Ethan Yen</h1>
-<p class="site-subtitle">Ph.D. Candidate in Civil Engineering<br/>Engineer-in-Training (EIT)</p>
-</div>
-</div>
-<div class="nav-bar">
-<nav aria-label="Main navigation" class="container">
-<a href="index.html">Home</a>
-<a href="research.html">Research</a>
-<a href="publications.html">Publications &amp; Patents</a>
-<a aria-current="page" class="active" href="experience.html">Experience</a>
-<a href="cv.html">CV</a>
-</nav>
-</div>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience | Ethan Yen</title>
+<meta name="description" content="Industry, teaching, leadership, service and engineering design experience of Ethan Yen.">
+<link rel="stylesheet" href="style.css">
+<style>
+/* Page-specific styling; the shared header and navigation remain unchanged. */
+.experience-section { margin:0; }
+.experience-section + .experience-section { border-top:1px solid #e0e0e0; margin-top:32px; padding-top:25px; }
+main .experience-section > h2 { color:var(--cardinal,#800000); font-size:29px; font-weight:500; line-height:1.3; margin:0 0 22px; letter-spacing:0; }
+.experience-entry { margin:0 0 25px; }
+.experience-entry:last-child { margin-bottom:0; }
+.experience-heading { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:3px 20px; }
+main .experience-heading h3 { font-size:18px; font-weight:600; line-height:1.4; color:#333; margin:0; }
+.experience-date { color:#666; font-size:14px; white-space:nowrap; }
+.experience-role { color:#555; font-size:15px; margin:3px 0 0; }
+.experience-meta { color:#666; font-size:14px; margin:1px 0 0; }
+.experience-description { font-size:15px; line-height:1.7; margin:8px 0 0; }
+.experience-section a { color:var(--cardinal,#800000); text-underline-offset:3px; }
+.experience-section a:hover { text-decoration:underline; }
+.experience-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:16px; }
+.course-box { border:1px solid #e0e0e0; padding:16px; min-width:0; }
+main .course-box h3 { font-size:17px; font-weight:600; color:var(--cardinal,#800000); margin:0 0 3px; }
+.course-box .course-term { font-size:13px; color:#666; margin:0 0 9px; }
+.course-box .course-title { font-size:15px; font-weight:600; color:#333; line-height:1.5; margin:0 0 7px; }
+.course-box .course-description { font-size:14px; color:#555; line-height:1.65; margin:0; }
+.service-entry { margin-bottom:19px; }
+.design-card { border:1px solid #e0e0e0; min-width:0; }
+.design-card .project-photo { position:relative; aspect-ratio:16/10; display:grid; place-items:center; background:#f3f1ef; overflow:hidden; }
+.design-card .project-photo span { font-size:13px; color:#777; text-align:center; padding:12px; }
+.design-card .project-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.design-content { padding:14px 15px 16px; }
+main .design-content h3 { font-size:17px; font-weight:600; line-height:1.4; color:var(--cardinal,#800000); margin:0 0 5px; }
+.design-content .design-meta { font-size:13px; color:#666; margin:0 0 7px; }
+.design-content p { font-size:14px; line-height:1.65; margin:0; }
+.design-content a { display:inline-block; font-size:13px; margin-top:9px; }
+@media(max-width:850px) { .experience-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:650px) {
+  main .experience-section > h2 { font-size:25px; margin-bottom:18px; }
+  .experience-section + .experience-section { margin-top:26px; padding-top:21px; }
+  .experience-grid { grid-template-columns:1fr; }
+  .experience-heading { display:block; }
+  .experience-date { display:block; margin-top:3px; white-space:normal; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="header-hero">
+    <div class="container header-content">
+      <h1 class="site-name">Ethan Yen</h1>
+      <p class="site-subtitle">Ph.D. Candidate in Civil Engineering<br>Engineer-in-Training (EIT)</p>
+    </div>
+  </div>
+  <div class="nav-bar">
+    <nav aria-label="Main navigation" class="container">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="experience.html" class="active" aria-current="page">Experience</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </div>
 </header>
-<main class="container" id="main"><h1>Experience</h1><p class="intro">Academic training, research, professional engineering experience, teaching and service.</p><section class="section"><div class="section-heading"><h2>Education</h2></div><article class="entry"><div><h3>University of Southern California</h3><p class="role">Los Angeles, California</p><p>Ph.D. in Civil Engineering · Advisor: Professor Bora Gencturk</p></div><div class="date">Aug 2024 – Present</div></article><article class="entry"><div><h3>University of Southern California</h3><p class="role">Los Angeles, California</p><p>M.S. in Mechanical Engineering</p></div><div class="date">2026</div></article><article class="entry"><div><h3>Drexel University</h3><p class="role">Philadelphia, Pennsylvania</p><p>M.S. in Civil Engineering (Structural Concentration); B.S. in Architectural Engineering · Advisor: Professor Yaghoob Amir Farnam</p></div><div class="date">Sep 2019 – Jun 2024</div></article></section><section class="section"><div class="section-heading"><h2>Research Experience</h2></div><article class="entry"><div><h3>Structures and Materials Research Laboratory (SMRL), USC</h3><p class="role">Graduate Researcher</p><ul><li>Materials development and characterization for underwater 3D concrete printing.</li><li>Development and evaluation of ultra-high-durability cementitious materials for wellbore sealing.</li></ul></div><div class="date">Aug 2024 – Present</div></article><article class="entry"><div><h3>Advanced Infrastructure Materials (AIM) Laboratory, Drexel University</h3><p class="role">Graduate Student Researcher</p><ul><li>Investigated vascularized self-healing concrete and functional agent delivery.</li><li>Developed and tested 3D-printed architected polymeric reinforcement.</li></ul></div><div class="date">Jan 2023 – Jun 2024</div></article><article class="entry"><div><h3>National Institute of Standards and Technology (NIST)</h3><p class="role">Research Co-op · Indoor Air Quality and Ventilation Group</p><ul><li>Developed building energy and airflow models and a MATLAB infiltration calculator.</li><li>Prepared a tutorial for implementing NIST infiltration correlations in EnergyPlus.</li></ul></div><div class="date">Mar – Sep 2021</div></article></section><section class="section"><div class="section-heading"><h2>Industry Experience</h2></div><article class="entry"><div><h3>EwingCole</h3><p class="role">Structural Engineering Co-op · Philadelphia, PA</p><ul><li>Developed structural drawings, details and models for steel, wood and concrete buildings.</li><li>Performed structural calculations and coordinated building systems.</li></ul></div><div class="date">Apr – Sep 2023</div></article><article class="entry"><div><h3>Simpson Gumpertz &amp; Heger (SGH)</h3><p class="role">Building Technology Co-op · Oakland, CA</p><ul><li>Prepared building enclosure design deliverables, conducted site inspections and diagnostic testing, and contributed to technical reports.</li></ul></div><div class="date">Mar – Sep 2022</div></article><article class="entry"><div><h3>Nanco Construction Group</h3><p class="role">Construction Assistant Intern · Concord, CA</p><p>Gained hands-on experience supporting residential construction from groundwork to completion.</p></div><div class="date">Jun 2016 – Mar 2019</div></article></section><section class="section"><div class="section-heading"><h2>Teaching</h2></div><article class="entry"><div><h3>University of Southern California</h3><p class="role">Teaching Assistant · CE 358L</p><p>Laboratory and discussion instruction.</p></div><div class="date"></div></article></section><section class="section"><div class="section-heading"><h2>Honors and Awards</h2></div><article class="entry"><div><h3>ASU–Swinburne 3D Printing Travel Fellowship</h3><p class="role">NSF AccelNet</p><p>Travel support to present research on ultra-high-durability cementitious materials at the ASU–Swinburne workshop.</p></div><div class="date">Jun 2025</div></article><article class="entry"><div><h3>Columbia Brotherhood Lodge No. 370 Undergraduate Scholarship</h3><p class="role">Scholarship</p></div><div class="date">Jul 2023</div></article><article class="entry"><div><h3>A.J. Drexel Scholarship</h3><p class="role">Renewable academic scholarship</p></div><div class="date">2019–2023</div></article><article class="entry"><div><h3>Benjamin A. Gilman International Scholarship</h3><p class="role">International study scholarship</p></div><div class="date">2020, 2022</div></article></section><section class="section"><div class="section-heading"><h2>Leadership and Service</h2></div><article class="entry"><div><h3>Viterbi Graduate Student Mentor</h3><p class="role">University of Southern California</p><p>Mentor incoming graduate students in academics and campus resources.</p></div><div class="date">Jan 2026 – Present</div></article><article class="entry"><div><h3><a href="project-concrete-canoe.html">ASCE Concrete Canoe Team</a></h3><p class="role">Technical Advisor · USC</p><p>Advise students on concrete mixture design, reinforcement and prototyping.</p></div><div class="date">Nov 2025 – Present</div></article><article class="entry"><div><h3>Rotary Club of San Francisco Greater Mission</h3><p class="role">Volunteer</p></div><div class="date">Aug 2020 – Aug 2021</div></article><article class="entry"><div><h3>Habitat for Humanity ReStore</h3><p class="role">Volunteer</p></div><div class="date">May 2018 – Aug 2019</div></article></section><section class="section"><div class="section-heading"><h2>Selected Academic Design Projects</h2></div><div class="grid"><a class="project-card" href="project-car-museum.html"><div class="project-photo"><span>Car museum design drawings</span><img alt="Car museum design drawings" loading="lazy" onerror="this.style.display='none'" src="images/car-museum.jpg"/></div><h3>Heist Foundation Car Museum →</h3><p>Multidisciplinary building design for a prototype museum.</p><p class="meta">Drexel University · Junior design · 2022–2023</p></a><a class="project-card" href="project-urban-design.html"><div class="project-photo"><span>Urban design and riverfront study</span><img alt="Urban design and riverfront study" loading="lazy" onerror="this.style.display='none'" src="images/urban-design.jpg"/></div><h3>Responsive Urban Environment →</h3><p>Revitalization of an underutilized green space in Lecco, Italy.</p><p class="meta">Politecnico di Milano · Study abroad · 2022</p></a></div></section></main>
-<footer>© 2026 Ethan Yen. All rights reserved.</footer></body></html>
+<main class="container" id="main">
+  <!-- INDUSTRY EXPERIENCE -->
+  <section class="experience-section" aria-labelledby="industry-heading">
+    <h2 id="industry-heading">Industry Experience</h2>
+    <article class="experience-entry">
+      <div class="experience-heading"><h3>EwingCole</h3><span class="experience-date">Apr – Sep 2023</span></div>
+      <p class="experience-role">Structural Engineering Co-op · Philadelphia, Pennsylvania</p>
+      <p class="experience-description">Contributed to structural analysis and design of steel, reinforced concrete, and timber building systems. Prepared structural calculations, drawings, details, and models while coordinating with multidisciplinary design teams.</p>
+    </article>
+    <article class="experience-entry">
+      <div class="experience-heading"><h3>Simpson Gumpertz &amp; Heger (SGH)</h3><span class="experience-date">Mar – Sep 2022</span></div>
+      <p class="experience-role">Building Technology Co-op · Oakland, California</p>
+      <p class="experience-description">Contributed to building enclosure design, investigation, and rehabilitation projects. Assisted with technical detailing, field inspections, diagnostic testing, and engineering reports.</p>
+    </article>
+    <article class="experience-entry">
+      <div class="experience-heading"><h3>Nanco Construction Group</h3><span class="experience-date">Jun 2016 – Mar 2019</span></div>
+      <p class="experience-role">Construction Assistant Intern · Concord, California</p>
+      <p class="experience-description">Gained hands-on experience supporting residential construction, including building materials, construction processes, and on-site project execution.</p>
+    </article>
+  </section>
+  <!-- TEACHING EXPERIENCE -->
+  <section class="experience-section" aria-labelledby="teaching-heading">
+    <h2 id="teaching-heading">Teaching Experience</h2>
+    <div class="experience-heading"><h3>University of Southern California</h3></div>
+    <p class="experience-role">Graduate Teaching Assistant</p>
+    <p class="experience-meta">Sonny Astani Department of Civil and Environmental Engineering</p>
+    <p class="experience-description">Led laboratory and discussion sessions, guided students through engineering problem-solving, and supported the application of theoretical concepts through computational and experimental exercises.</p>
+    <div class="experience-grid">
+      <article class="course-box">
+        <h3>CE 108</h3>
+        <p class="course-term">Spring 2026</p>
+        <p class="course-title">Programming for Civil and Environmental Engineers</p>
+        <p class="course-description">Guided students in Python and MATLAB programming, computational problem-solving, and applications to selected engineering design projects.</p>
+      </article>
+      <article class="course-box">
+        <h3>CE 225</h3>
+        <p class="course-term">Spring 2026</p>
+        <p class="course-title">Mechanics of Deformable Bodies</p>
+        <p class="course-description">Supported instruction in stress, strain, axial loading, torsion, bending, and deformation of structural members through discussion and problem-solving sessions.</p>
+      </article>
+      <article class="course-box">
+        <h3>CE 358</h3>
+        <p class="course-term">Fall 2026</p>
+        <p class="course-title">Elementary Theory of Structures</p>
+        <p class="course-description">Led laboratory and discussion sessions covering structural analysis, beams, trusses, frames, deflections, and experimental structural behavior.</p>
+      </article>
+    </div>
+  </section>
+  <!-- LEADERSHIP AND SERVICE -->
+  <section class="experience-section" aria-labelledby="service-heading">
+    <h2 id="service-heading">Leadership &amp; Service</h2>
+    <article class="experience-entry service-entry">
+      <div class="experience-heading"><h3>Viterbi Graduate Student Mentor</h3><span class="experience-date">Jan 2026 – Present</span></div>
+      <p class="experience-role">University of Southern California</p>
+      <p class="experience-description">Mentor incoming graduate students on academic development, graduate school experiences, and university resources.</p>
+    </article>
+    <article class="experience-entry service-entry">
+      <div class="experience-heading"><h3><a href="project-concrete-canoe.html">ASCE Concrete Canoe Team</a></h3><span class="experience-date">Nov 2025 – Present</span></div>
+      <p class="experience-role">Technical Advisor · University of Southern California</p>
+      <p class="experience-description">Provide technical guidance on concrete mixture design, reinforcement, prototyping, and experimental evaluation.</p>
+    </article>
+    <article class="experience-entry service-entry">
+      <div class="experience-heading"><h3>Rotary Club of San Francisco Greater Mission</h3><span class="experience-date">Aug 2020 – Aug 2021</span></div>
+      <p class="experience-role">Community Volunteer</p>
+    </article>
+    <article class="experience-entry service-entry">
+      <div class="experience-heading"><h3>Habitat for Humanity ReStore</h3><span class="experience-date">May 2018 – Aug 2019</span></div>
+      <p class="experience-role">Community Volunteer</p>
+    </article>
+  </section>
+  <!-- SELECTED ENGINEERING AND DESIGN PROJECTS -->
+  <section class="experience-section" aria-labelledby="design-heading">
+    <h2 id="design-heading">Selected Engineering &amp; Design Projects</h2>
+    <div class="experience-grid">
+      <article class="design-card">
+        <div class="project-photo">
+          <span>Library design rendering</span>
+          <img src="images/library-redesign.jpg" alt="Senior design library redesign rendering" loading="lazy" onerror="this.hidden=true;this.style.display='none'">
+        </div>
+        <div class="design-content">
+          <h3>Drexel University Library Redesign</h3>
+          <p class="design-meta">Drexel University · Senior Design · 2023–2024</p>
+          <p>Multidisciplinary architectural and engineering redesign of a university library.</p>
+        </div>
+      </article>
+      <article class="design-card">
+        <a href="project-car-museum.html" aria-label="View Heist Foundation Car Museum project">
+          <div class="project-photo"><span>Car museum design rendering</span><img src="images/car-museum.jpg" alt="Car museum design rendering" loading="lazy" onerror="this.hidden=true;this.style.display='none'"></div>
+        </a>
+        <div class="design-content">
+          <h3><a href="project-car-museum.html">Heist Foundation Car Museum</a></h3>
+          <p class="design-meta">Drexel University · Junior Design · 2022–2023</p>
+          <p>Integrated architectural and engineering design of a prototype automotive museum.</p>
+          <a href="project-car-museum.html">View project →</a>
+        </div>
+      </article>
+      <article class="design-card">
+        <a href="project-urban-design.html" aria-label="View Responsive Urban Environment project">
+          <div class="project-photo"><span>Urban design rendering</span><img src="images/urban-design.jpg" alt="Urban design and riverfront study" loading="lazy" onerror="this.hidden=true;this.style.display='none'"></div>
+        </a>
+        <div class="design-content">
+          <h3><a href="project-urban-design.html">Responsive Urban Environment</a></h3>
+          <p class="design-meta">Politecnico di Milano · Study Abroad · 2022</p>
+          <p>Urban revitalization and redevelopment of an underutilized public space in Lecco, Italy.</p>
+          <a href="project-urban-design.html">View project →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Ethan Yen. All rights reserved.</footer>
+</body>
+</html>
