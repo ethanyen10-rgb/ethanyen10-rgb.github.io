@@ -1,63 +1,388 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ethan H. Yen, Ph.D. student in Civil Engineering at USC. Research on advanced cementitious materials, underground energy recovery, and 3D concrete printing.">
-  <title>About | Ethan H. Yen</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Ethan H. Yen — Ph.D. student in Civil Engineering at the University of Southern California. Research in advanced cementitious materials, 3D concrete printing, sustainable construction, and underground energy recovery applications.">
+  <title>Ethan H. Yen</title>
   <style>
-    /* Homepage-only design: the other pages keep their existing stylesheet. */
-    .home { --navy:#20394a; --muted-home:#58646d; --rule:#e0e5e8; color:#26333b; background:#fff; }
-    .home .container { max-width:1120px; width:calc(100% - 64px); }
-    .home .header-inner { min-height:76px; }
-    .home .brand { font-size:21px; letter-spacing:-.045em; color:#20394a; }
-    .home nav { gap:28px; }
-    .home nav a { color:#52616a; font-size:14px; }
-    .home nav a[aria-current="page"] { color:#20394a; text-decoration-thickness:2px; }
-    .home-main { padding:0 0 64px; min-height:0; }
-    .home-hero { position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:flex-end; min-height:clamp(340px,36vw,520px); background:#263c49 url('images/about-banner.webp') center 58% / cover no-repeat; color:white; }
-    .home-hero::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(15,26,35,.91),rgba(15,26,35,.59) 25%,rgba(15,26,35,.14) 54%,transparent 82%),linear-gradient(90deg,rgba(15,26,35,.25),transparent 70%); }
-    .hero-inner { padding:70px 0 40px; }
-    .home .hero-inner h1 { font-size:clamp(40px,5.2vw,70px); letter-spacing:-.055em; font-weight:600; margin:0 0 8px; line-height:1.06; color:#fff; }
-    .hero-role { font-size:clamp(16px,2vw,21px); margin:0 0 4px; color:#f6f7f7; line-height:1.5; }
-    .hero-university { color:#e1e7ea; margin:0; font-size:15px; }
-    .home-content { display:grid; grid-template-columns:226px minmax(0,1fr); gap:60px; padding-top:52px; }
-    .home-profile { align-self:start; }
-    .home-portrait { aspect-ratio:4/5; background:#edf0f2; overflow:hidden; position:relative; display:grid; place-items:center; border-radius:4px; }
-    .home-portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-    .portrait-fallback { text-align:center; color:#647680; }
-    .portrait-fallback strong { display:block; font-size:50px; font-weight:400; letter-spacing:-.08em; line-height:1.1; }
-    .portrait-fallback small { font-size:11px; letter-spacing:.04em; }
-    .home-profile h2 { font-size:21px; letter-spacing:-.035em; margin:17px 0 5px; color:var(--navy); }
-    .profile-location { font-size:13px; color:var(--muted-home); margin:0 0 18px; }
-    .home-links { display:grid; gap:0; border-top:1px solid var(--rule); }
-    .home-links a { display:flex; align-items:center; gap:11px; font-size:14px; color:var(--navy); padding:11px 0; border-bottom:1px solid var(--rule); }
-    .home-links svg { width:17px; height:17px; flex:none; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; }
-    .home-links .arrow { margin-left:auto; color:#73828b; font-size:13px; }
-    .bio { max-width:800px; }
-    .home .bio h2 { font-size:34px; letter-spacing:-.04em; font-weight:600; color:var(--navy); margin:0 0 22px; }
-    .bio p { font-size:16px; line-height:1.85; color:#35434c; margin:0 0 19px; }
-    .bio .personal { padding-bottom:24px; border-bottom:1px solid var(--rule); margin-bottom:25px; }
-    .home .focus-heading { font-size:19px; font-weight:600; letter-spacing:-.02em; color:var(--navy); margin:0 0 12px; }
-    .focus-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
-    .focus-links a { display:flex; flex-direction:column; justify-content:space-between; gap:12px; min-height:116px; padding:15px; border:1px solid var(--rule); border-radius:4px; font-size:14px; line-height:1.45; font-weight:600; color:var(--navy); background:#f8fafb; transition:background .18s,border-color .18s; }
-    .focus-links a:hover { text-decoration:none; background:#edf2f5; border-color:#a3b5c0; }
-    .focus-links a span { font-size:18px; line-height:1; font-weight:400; }
-    .home footer { border-top:1px solid var(--rule); }
-    @media(max-width:800px) { .home .container { width:calc(100% - 40px); } .home nav { gap:16px; } .home-content { grid-template-columns:180px minmax(0,1fr); gap:32px; } .focus-links { grid-template-columns:1fr; } .focus-links a { min-height:0; flex-direction:row; align-items:center; } }
-    @media(max-width:580px) { .home .header-inner { display:flex; flex-direction:column; align-items:flex-start; gap:10px; padding:15px 0; } .home nav { gap:12px 18px; } .home nav a { font-size:13px; } .home-hero { min-height:310px; background-position:55% center; } .hero-inner { padding:50px 0 26px; } .home-content { grid-template-columns:1fr; gap:34px; padding-top:30px; } .home-profile { display:grid; grid-template-columns:108px 1fr; gap:0 20px; align-items:center; } .home-portrait { grid-row:1/3; } .home-profile h2 { margin:0; align-self:end; } .profile-location { margin:3px 0 0; align-self:start; } .home-links { grid-column:1/-1; margin-top:18px; grid-template-columns:1fr 1fr; column-gap:18px; } .home .bio h2 { font-size:29px; } .bio p { font-size:15px; } .home-main { padding-bottom:40px; } }
-    @media(prefers-reduced-motion:reduce) { .focus-links a { transition:none; } }
+    :root {
+      --usc-red: #990000;
+      --usc-gold: #ffcc00;
+      --ink: #232323;
+      --muted: #5e5e5e;
+      --paper: #f8f5f1;
+      --line: #e7dfd7;
+      --white: #ffffff;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: #fff;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #ece7e2;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 76px;
+      gap: 24px;
+    }
+
+    .brand {
+      text-decoration: none;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--usc-red);
+      letter-spacing: -.03em;
+      white-space: nowrap;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      color: #4c4c4c;
+    }
+
+    nav a:hover { color: var(--usc-red); }
+
+    .hero-shell {
+      background: linear-gradient(180deg, #f9f4ee 0%, #ffffff 100%);
+      padding: 28px 0 48px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 680px;
+      border-radius: 22px;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(249,244,238,0.96) 0%, rgba(249,244,238,0.92) 34%, rgba(249,244,238,0.68) 52%, rgba(249,244,238,0.15) 70%, rgba(249,244,238,0.05) 100%),
+        url('images/about-banner.webp') center center / cover no-repeat;
+      box-shadow: 0 30px 80px rgba(0,0,0,.10);
+      border: 1px solid #efe7dd;
+      display: flex;
+      align-items: stretch;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 34px;
+      left: 34px;
+      right: 34px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--usc-red) 0%, var(--usc-red) 82%, var(--usc-gold) 82%, var(--usc-gold) 100%);
+      z-index: 1;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 42%;
+      height: 20px;
+      background: linear-gradient(90deg, var(--usc-red) 0%, #b70718 72%, var(--usc-gold) 100%);
+      clip-path: polygon(0 0, 100% 70%, 100% 100%, 0 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: min(620px, 100%);
+      padding: 78px 56px 84px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: 14px;
+      font-weight: 800;
+      color: #5a5a5a;
+    }
+
+    .accent-bar {
+      width: 78px;
+      height: 12px;
+      background: var(--usc-gold);
+      margin-bottom: 26px;
+      border-radius: 2px;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(50px, 6.8vw, 84px);
+      line-height: .97;
+      letter-spacing: -.05em;
+      color: var(--usc-red);
+      font-weight: 800;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(20px, 2.3vw, 28px);
+      color: #555;
+      margin: 0 0 34px;
+      line-height: 1.35;
+      max-width: 540px;
+    }
+
+    .hero-meta {
+      font-size: clamp(18px, 2vw, 24px);
+      color: var(--usc-red);
+      font-weight: 800;
+      margin: 0 0 26px;
+    }
+
+    .hero-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      border: 1px solid rgba(153,0,0,.18);
+      background: rgba(255,255,255,.84);
+      color: var(--usc-red);
+    }
+
+    .btn.primary {
+      background: var(--usc-red);
+      color: #fff;
+      border-color: var(--usc-red);
+    }
+
+    .btn:hover { opacity: .92; }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 28px;
+      align-items: start;
+      margin: 42px auto 70px;
+    }
+
+    .panel {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 34px 34px;
+      box-shadow: 0 12px 32px rgba(0,0,0,.04);
+    }
+
+    .panel h2 {
+      margin: 0 0 16px;
+      font-size: 28px;
+      letter-spacing: -.03em;
+      color: var(--usc-red);
+    }
+
+    .panel p {
+      margin: 0 0 16px;
+      color: #424242;
+      font-size: 17px;
+    }
+
+    .panel p:last-child { margin-bottom: 0; }
+
+    .mini-title {
+      margin: 0 0 16px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: 12px;
+      color: #727272;
+      font-weight: 800;
+    }
+
+    .interest-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .interest-item {
+      display: block;
+      text-decoration: none;
+      background: #fbf8f4;
+      border: 1px solid #efe4d5;
+      border-left: 4px solid var(--usc-red);
+      border-radius: 14px;
+      padding: 16px 16px;
+      color: #313131;
+      font-weight: 700;
+    }
+
+    .interest-item:hover {
+      background: #fff5e6;
+    }
+
+    .quick-facts {
+      display: grid;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .fact {
+      padding: 14px 16px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .fact strong {
+      display: block;
+      color: var(--usc-red);
+      font-size: 13px;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .fact span {
+      color: #3a3a3a;
+      font-size: 15px;
+    }
+
+    .callout {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #fff6df, #fffaf0);
+      border: 1px solid #f0dfb2;
+      font-size: 15px;
+      color: #50452d;
+    }
+
+    footer {
+      border-top: 1px solid #ece7e2;
+      padding: 22px 0 36px;
+      color: #666;
+      font-size: 13px;
+      background: #fff;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 980px) {
+      .content-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: 620px;
+        background:
+          linear-gradient(180deg, rgba(249,244,238,0.95) 0%, rgba(249,244,238,0.92) 36%, rgba(249,244,238,0.78) 52%, rgba(249,244,238,0.50) 68%, rgba(249,244,238,0.24) 100%),
+          url('images/about-banner.webp') center center / cover no-repeat;
+      }
+
+      .hero-content {
+        padding: 76px 34px 70px;
+        width: 100%;
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .wrap {
+        width: calc(100% - 28px);
+      }
+
+      .nav {
+        padding: 14px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        gap: 14px;
+      }
+
+      .hero-shell {
+        padding: 16px 0 28px;
+      }
+
+      .hero {
+        min-height: 580px;
+        border-radius: 16px;
+      }
+
+      .hero::before {
+        left: 18px;
+        right: 18px;
+        top: 18px;
+      }
+
+      .hero-content {
+        padding: 58px 22px 54px;
+      }
+
+      .panel {
+        padding: 24px 22px;
+        border-radius: 16px;
+      }
+
+      .hero-subtitle {
+        font-size: 19px;
+      }
+
+      .hero-meta {
+        font-size: 18px;
+      }
+    }
   </style>
 </head>
-<body class="home">
-  <a class="skip" href="#main">Skip to content</a>
+<body>
   <header>
-    <div class="container header-inner">
+    <div class="wrap nav">
       <a class="brand" href="index.html">Ethan H. Yen</a>
-      <nav aria-label="Main navigation">
-        <a href="index.html" aria-current="page">About</a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">About</a>
         <a href="research.html">Research</a>
         <a href="publications.html">Publications</a>
         <a href="experience.html">Experience</a>
@@ -66,51 +391,73 @@
     </div>
   </header>
 
-  <main id="main" class="home-main">
-    <section class="home-hero" aria-labelledby="hero-name">
-      <div class="container hero-inner">
-        <h1 id="hero-name">Ethan H. Yen</h1>
-        <p class="hero-role">Ph.D. Student in Civil Engineering</p>
-        <p class="hero-university">University of Southern California</p>
+  <main>
+    <section class="hero-shell">
+      <div class="wrap">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-content">
+            <p class="eyebrow">Civil Engineering Ph.D. · University of Southern California</p>
+            <div class="accent-bar"></div>
+            <h1 id="hero-title">Advanced Materials for Sustainable Infrastructure</h1>
+            <p class="hero-subtitle">Research in cementitious materials for underground energy recovery, automated construction, 3D concrete printing, and sustainable infrastructure systems.</p>
+            <p class="hero-meta">Ethan Yen | USC Ph.D. Research</p>
+            <div class="hero-links">
+              <a class="btn primary" href="research.html">View Research</a>
+              <a class="btn" href="publications.html">View Publications</a>
+              <a class="btn" href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <a class="btn" href="https://www.linkedin.com/in/ethanyen117" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </section>
       </div>
     </section>
 
-    <div class="container home-content">
-      <aside class="home-profile" aria-label="Profile and contact information">
-        <div class="home-portrait">
-          <div class="portrait-fallback" aria-hidden="true"><strong>EY</strong><small>Portrait</small></div>
-          <!-- Upload profile.jpg to the same GitHub folder to display your portrait. -->
-          <img src="profile.jpg" alt="Portrait of Ethan H. Yen" onerror="this.style.display='none'">
+    <section class="wrap content-grid">
+      <article class="panel">
+        <p class="mini-title">About</p>
+        <h2>Biography</h2>
+        <p>Ethan Yen is a Ph.D. student in Civil Engineering at the University of Southern California under the supervision of Professor Bora Gencturk.</p>
+        <p>His research focuses on the development of advanced cementitious materials, with applications to automated construction, 3D printing, and underground energy recovery applications. His interests also include sustainable construction materials and infrastructure durability.</p>
+        <p>Prior to joining USC, Ethan gained research and industry experience at the National Institute of Standards and Technology (NIST), EwingCole, and Simpson Gumpertz &amp; Heger (SGH).</p>
+        <p>Outside of research, Ethan enjoys videography, video editing, traveling, working out, trying different foods, and rowing.</p>
+      </article>
+
+      <aside class="panel">
+        <p class="mini-title">Current focus</p>
+        <h2>Research interests</h2>
+        <div class="interest-list">
+          <a class="interest-item" href="project-wellbore.html">Ultra-high-durability cementitious materials</a>
+          <a class="interest-item" href="project-underwater-printing.html">3D concrete printing and automated construction</a>
+          <a class="interest-item" href="project-marine-sand.html">Sustainable construction materials</a>
+          <a class="interest-item" href="project-building-energy.html">Previous research and engineering background</a>
         </div>
-        <h2>Ethan H. Yen</h2>
-        <p class="profile-location">Los Angeles, California</p>
-        <div class="home-links">
-          <a href="mailto:ehyen@usc.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email<span class="arrow" aria-hidden="true">↗</span></a>
-          <a href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></svg>Google Scholar<span class="arrow" aria-hidden="true">↗</span></a>
-          <a href="https://www.linkedin.com/in/ethanyen117/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m0-10h.01M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg>LinkedIn<span class="arrow" aria-hidden="true">↗</span></a>
-          <a href="cv.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>Curriculum Vitae<span class="arrow" aria-hidden="true">→</span></a>
+
+        <div class="quick-facts">
+          <div class="fact">
+            <strong>Location</strong>
+            <span>Los Angeles, California</span>
+          </div>
+          <div class="fact">
+            <strong>Email</strong>
+            <span><a href="mailto:ehyen@usc.edu">ehyen@usc.edu</a></span>
+          </div>
+          <div class="fact">
+            <strong>Education</strong>
+            <span>USC · Drexel University</span>
+          </div>
+        </div>
+
+        <div class="callout">
+          Explore the Research page for current projects, publications, and work related to cementitious materials, automated construction, and underground infrastructure applications.
         </div>
       </aside>
-
-      <article class="bio" aria-labelledby="about-title">
-        <h2 id="about-title">About</h2>
-        <p>Ethan Yen is a Ph.D. student in Civil Engineering at the University of Southern California (USC) under the supervision of Professor Bora Gencturk. He also holds an M.S. in Mechanical Engineering from USC and received his B.S. in Architectural Engineering and M.S. in Civil Engineering from Drexel University in 2024.</p>
-        <p>His research focuses on the development of advanced cementitious materials for underground energy recovery, automated construction and 3D concrete printing, and sustainable construction.</p>
-        <p>Prior to joining USC, Ethan gained research and industry experience at the National Institute of Standards and Technology (NIST), EwingCole, and Simpson Gumpertz &amp; Heger (SGH).</p>
-        <p class="personal">Outside of research, Ethan enjoys videography, video editing, traveling, working out, exploring different cuisines, and rowing.</p>
-        <h3 class="focus-heading">Research interests</h3>
-        <div class="focus-links">
-          <a href="project-wellbore.html">Underground energy recovery<span aria-hidden="true">→</span></a>
-          <a href="project-underwater-printing.html">3D concrete printing &amp; automated construction<span aria-hidden="true">→</span></a>
-          <a href="research.html">Sustainable construction materials<span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-    </div>
+    </section>
   </main>
+
   <footer>
-    <div class="container footer-inner">
+    <div class="wrap">
       <span>© 2026 Ethan H. Yen</span>
-      <span><a href="mailto:ehyen@usc.edu">Email</a> · <a href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a> · <a href="https://www.linkedin.com/in/ethanyen117/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span>
+      <span>Ph.D. Student in Civil Engineering · University of Southern California</span>
     </div>
   </footer>
 </body>
