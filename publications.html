@@ -1,86 +1,430 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publications | Ethan Yen</title>
-<meta name="description" content="Academic publications and thesis by Ethan Yen.">
+<meta name="description" content="Academic publications and research manuscripts by Ethan Yen.">
 <link rel="stylesheet" href="style.css">
+
 <style>
-/* Compact publication list; the site-wide header is unchanged. */
-.publication-top { display:flex; align-items:baseline; justify-content:space-between; gap:10px 24px; flex-wrap:wrap; margin-bottom:18px; }
-main .publication-top h1, main .publication-section h2 { font-size:29px; font-weight:500; color:var(--cardinal,#800000); margin:0; line-height:1.3; }
-.scholar-link { font-size:14px; display:inline-flex; gap:7px; align-items:center; text-decoration:underline; text-underline-offset:3px; }
-.scholar-link svg { width:18px; height:18px; flex:none; }
-.publication-section { margin:30px 0 0; border-top:1px solid #e0e0e0; padding-top:24px; }
-.publication-section h2 { margin-bottom:16px !important; }
-.publication-year { font-weight:600; font-size:17px; color:#666; margin:18px 0 8px; }
-.citation-list { list-style:none; padding:0; margin:0; }
-.citation-list li { display:grid; grid-template-columns:25px minmax(0,1fr); gap:9px; margin:0 0 15px; line-height:1.7; }
-.citation-list .number { font-size:14px; color:#777; padding-top:2px; text-align:right; }
-.citation-list p { margin:0; }
-.citation-list a { color:var(--cardinal,#800000); text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
-.citation-list a:hover { color:#a00000; }
-.citation-list .status { color:#666; font-size:14px; }
-.unpublished-list { list-style:none; margin:0; padding:0; }
-.unpublished-list li { margin-bottom:15px; }
-.unpublished-list p { margin:0; }
-.unpublished-list .status { color:#666; font-size:14px; }
-@media(max-width:650px){main .publication-top h1,main .publication-section h2{font-size:25px}.citation-list li{grid-template-columns:21px minmax(0,1fr);gap:7px}.publication-section{margin-top:24px;padding-top:20px}}
+.publication-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+main .publication-top h1,
+main .publication-section h2 {
+  font-size: 29px;
+  font-weight: 500;
+  color: var(--cardinal, #800000);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.scholar-link {
+  font-size: 14px;
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.scholar-link svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.publication-section {
+  margin: 30px 0 0;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 24px;
+}
+
+.publication-section h2 {
+  margin-bottom: 16px !important;
+}
+
+.publication-year {
+  font-weight: 600;
+  font-size: 17px;
+  color: #666;
+  margin: 18px 0 8px;
+}
+
+.citation-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.citation-list li {
+  display: grid;
+  grid-template-columns: 25px minmax(0, 1fr);
+  gap: 9px;
+  margin: 0 0 15px;
+  line-height: 1.7;
+}
+
+.citation-list .number {
+  font-size: 14px;
+  color: #777;
+  padding-top: 2px;
+  text-align: right;
+}
+
+.citation-list p {
+  margin: 0;
+}
+
+.citation-list a,
+.unpublished-list a {
+  color: var(--cardinal, #800000);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.citation-list a:hover,
+.unpublished-list a:hover {
+  color: #a00000;
+}
+
+.unpublished-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.unpublished-list li {
+  margin-bottom: 18px;
+  line-height: 1.7;
+}
+
+.unpublished-list p {
+  margin: 0;
+}
+
+.unpublished-list .status {
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  main .publication-top h1,
+  main .publication-section h2 {
+    font-size: 25px;
+  }
+
+  .citation-list li {
+    grid-template-columns: 21px minmax(0, 1fr);
+    gap: 7px;
+  }
+
+  .publication-section {
+    margin-top: 24px;
+    padding-top: 20px;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
+
 <header>
-<div class="header-hero">
-<div class="container header-content">
-<h1 class="site-name">Ethan Yen</h1>
-<p class="site-subtitle">Ph.D. Candidate in Civil Engineering<br/>Engineer-in-Training (EIT)</p>
-</div>
-</div>
-<div class="nav-bar">
-<nav aria-label="Main navigation" class="container">
-<a href="index.html">Home</a>
-<a href="research.html">Research</a>
-<a aria-current="page" class="active" href="publications.html">Publications</a>
-<a href="experience.html">Experience</a>
-<a href="cv.html">CV</a>
-</nav>
-</div>
+  <div class="header-hero">
+    <div class="container header-content">
+      <h1 class="site-name">Ethan Yen</h1>
+      <p class="site-subtitle">
+        Ph.D. Candidate in Civil Engineering<br>
+        Engineer-in-Training (EIT)
+      </p>
+    </div>
+  </div>
+
+  <div class="nav-bar">
+    <nav aria-label="Main navigation" class="container">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a aria-current="page" class="active" href="publications.html">Publications</a>
+      <a href="experience.html">Experience</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </div>
 </header>
+
 <main class="container" id="main">
+
+<!-- PEER-REVIEWED JOURNAL ARTICLES -->
+
 <section aria-labelledby="journal-heading">
+
   <div class="publication-top">
     <h1 id="journal-heading">Peer-Reviewed Journal Articles</h1>
-    <a class="scholar-link" href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5zM6 11v6c3.5 3 8.5 3 12 0v-6M22 9v7"/></svg>Google Scholar ↗</a>
+
+    <a class="scholar-link"
+       href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      <svg viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.6"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <path d="M2 9l10-5 10 5-10 5-10-5zM6 11v6c3.5 3 8.5 3 12 0v-6M22 9v7"/>
+      </svg>
+
+      Google Scholar ↗
+    </a>
   </div>
-<h2 class="publication-year">2026</h2>
-<ol class="citation-list" reversed start="4">
-  <li><span class="number" aria-hidden="true">4.</span><div>Iqbal, M. I., Lee, H. W., Mishra, G., Verdu, I., Meng, L., <strong>Yen, E.</strong>, Najafi, A. R., Sales, C. M., Hubler, M. H., &amp; Farnam, Y. A. (2026). <span class="pubtitle"><a href="https://doi.org/10.1617/s11527-026-03135-z" rel="noopener noreferrer" target="_blank">Endodontics-inspired vasculature in aged-damaged cementitious composites for targeted delivery of healing agents</a></span>. <em>Materials and Structures</em>, 59, 244.</div></li>
-  <li><span class="number" aria-hidden="true">3.</span><div><strong>Yen, E.</strong>, Gencturk, B., Pan, X., &amp; Hong, H. (2026). <span class="pubtitle"><a href="https://doi.org/10.1016/j.cemconcomp.2025.106417" rel="noopener noreferrer" target="_blank">Properties and sealing performance of an ultra high-durability cement mortar plug under simulated downhole conditions</a></span>. <em>Cement and Concrete Composites</em>, 167, 106417.</div></li>
-</ol>
-<h2 class="publication-year">2025</h2>
-<ol class="citation-list" reversed start="2">
-  <li><span class="number" aria-hidden="true">2.</span><div>Namakiaraghi, P., <strong>Yen, E.</strong>, &amp; Farnam, Y. A. (2025). <span class="pubtitle"><a href="https://doi.org/10.1016/j.conbuildmat.2025.142124" rel="noopener noreferrer" target="_blank">Using lattice and hollow architected polymeric reinforcement to improve flexural performance of cementitious composite</a></span>. <em>Construction and Building Materials</em>, 487, 142124.</div></li>
-</ol>
-<h2 class="publication-year">2024</h2>
-<ol class="citation-list" reversed start="1">
-  <li><span class="number" aria-hidden="true">1.</span><div><strong>Yen, E.</strong>, Mishra, G., Iqbal, M. I., Namakiaraghi, P., Shields, Y., Van Tittelboom, K., De Belie, N., &amp; Farnam, Y. (2024). <span class="pubtitle"><a href="https://doi.org/10.1016/j.conbuildmat.2024.138419" rel="noopener noreferrer" target="_blank">Recent progress in vascularization of cementitious composites: Fundamental concepts, strategies, and applications</a></span>. <em>Construction and Building Materials</em>, 449, 138419.</div></li>
-</ol>
+
+  <!-- 2026 -->
+
+  <h2 class="publication-year">2026</h2>
+
+  <ol class="citation-list" reversed start="4">
+
+    <li>
+      <span class="number" aria-hidden="true">4.</span>
+      <div>
+        Iqbal, M. I., Lee, H. W., Mishra, G., Verdú, I.,
+        Meng, L., <strong>Yen, E.</strong>, Najafi, A. R.,
+        Sales, C. M., Hubler, M. H., &amp; Farnam, Y. A. (2026).
+
+        <a href="https://doi.org/10.1617/s11527-026-03135-z"
+           target="_blank" rel="noopener noreferrer">
+          Endodontics-inspired vasculature in aged-damaged
+          cementitious composites for targeted delivery
+          of healing agents</a>.
+
+        <em>Materials and Structures</em>, 59, 244.
+      </div>
+    </li>
+
+    <li>
+      <span class="number" aria-hidden="true">3.</span>
+      <div>
+        <strong>Yen, E.</strong>, Gencturk, B.,
+        Pan, X., &amp; Hong, H. (2026).
+
+        <a href="https://doi.org/10.1016/j.cemconcomp.2025.106417"
+           target="_blank" rel="noopener noreferrer">
+          Properties and sealing performance of an ultra
+          high-durability cement mortar plug under simulated
+          downhole conditions</a>.
+
+        <em>Cement and Concrete Composites</em>,
+        167, 106417.
+      </div>
+    </li>
+
+  </ol>
+
+  <!-- 2025 -->
+
+  <h2 class="publication-year">2025</h2>
+
+  <ol class="citation-list" reversed start="2">
+
+    <li>
+      <span class="number" aria-hidden="true">2.</span>
+      <div>
+        Namakiaraghi, P., <strong>Yen, E.</strong>,
+        &amp; Farnam, Y. (2025).
+
+        <a href="https://doi.org/10.1016/j.conbuildmat.2025.142124"
+           target="_blank" rel="noopener noreferrer">
+          Using lattice and hollow architected polymeric
+          reinforcement to improve flexural performance
+          of cementitious composite</a>.
+
+        <em>Construction and Building Materials</em>,
+        487, 142124.
+      </div>
+    </li>
+
+  </ol>
+
+  <!-- 2024 -->
+
+  <h2 class="publication-year">2024</h2>
+
+  <ol class="citation-list" reversed start="1">
+
+    <li>
+      <span class="number" aria-hidden="true">1.</span>
+      <div>
+        <strong>Yen, E.</strong>, Mishra, G., Iqbal, M. I.,
+        Namakiaraghi, P., Shields, Y., Van Tittelboom, K.,
+        De Belie, N., &amp; Farnam, Y. (2024).
+
+        <a href="https://doi.org/10.1016/j.conbuildmat.2024.138419"
+           target="_blank" rel="noopener noreferrer">
+          Recent progress in vascularization of cementitious
+          composites: Fundamental concepts, strategies,
+          and applications</a>.
+
+        <em>Construction and Building Materials</em>,
+        449, 138419.
+      </div>
+    </li>
+
+  </ol>
+
 </section>
-<section class="publication-section" aria-labelledby="accepted-heading">
+
+
+<!-- ACCEPTED JOURNAL ARTICLES -->
+
+<section class="publication-section"
+         aria-labelledby="accepted-heading">
+
   <h2 id="accepted-heading">Accepted Journal Articles</h2>
+
   <ul class="unpublished-list">
-    <li><p><strong>Yen, E.</strong>, et al. Development of Low-Binder Marine Sand-Based Cementitious Composites for Underwater 3D Printing Applications. <em>Materials and Structures</em>.</p><p class="status">Accepted; publication details pending.</p></li>
+
+    <li>
+      <p>
+        <strong>Yen, E.</strong>, et al.
+        Development of Low-Binder Marine Sand-Based
+        Cementitious Composites for Underwater 3D
+        Printing Applications.
+        <em>Materials and Structures</em>.
+      </p>
+
+      <p class="status">
+        Accepted; publication details pending.
+      </p>
+    </li>
+
   </ul>
+
 </section>
-<section class="publication-section" aria-labelledby="thesis-heading">
+
+
+<!-- MANUSCRIPTS UNDER REVIEW -->
+
+<section class="publication-section"
+         aria-labelledby="review-heading">
+
+  <h2 id="review-heading">Manuscripts Under Review</h2>
+
+  <ul class="unpublished-list">
+
+    <li>
+      <p>
+        Development of Low-Binder Marine Clay-Based
+        Cementitious Composites Using a Novel Clay
+        Pelletization Approach for Underwater Extrusion
+        toward 3D Printing Applications.
+        <em>Applied Clay Science</em>.
+      </p>
+
+      <p class="status">Under review.</p>
+    </li>
+
+    <li>
+      <p>
+        Gas Transport and Interfacial Sealing Performance
+        of an Ultra-High-Durability Cementitious Plug
+        Across Critical Wellbore Leakage Pathways.
+        Society of Petroleum Engineers (SPE).
+      </p>
+
+      <p class="status">Under review.</p>
+    </li>
+
+    <li>
+      <p>
+        A Review of Underwater 3D Concrete Printing:
+        Materials, Processes, Performance, and
+        Future Directions.
+        <em>International Journal of Concrete
+        Structures and Materials</em>.
+      </p>
+
+      <p class="status">Under review.</p>
+    </li>
+
+  </ul>
+
+</section>
+
+
+<!-- MANUSCRIPTS IN PREPARATION -->
+
+<section class="publication-section"
+         aria-labelledby="preparation-heading">
+
+  <h2 id="preparation-heading">
+    Manuscripts in Preparation
+  </h2>
+
+  <ul class="unpublished-list">
+
+    <li>
+      <p>
+        <strong>Yen, E.</strong>, Hassan, T.,
+        Lim, A., &amp; Gencturk, B.
+
+        Underwater 3D Printing of High-Strength Concrete:
+        Printability, Mechanical Performance, and
+        Microstructural Characteristics.
+      </p>
+
+      <p class="status">In preparation.</p>
+    </li>
+
+  </ul>
+
+</section>
+
+
+<!-- THESES -->
+
+<section class="publication-section"
+         aria-labelledby="thesis-heading">
+
   <h2 id="thesis-heading">Theses</h2>
+
   <ul class="unpublished-list">
-    <li><p><strong>Yen, E.</strong> (2024). <a href="https://doi.org/10.17918/00010650" target="_blank" rel="noopener noreferrer">Development of Advanced Vascular Delivery Techniques to Transport Bio-Functional Agents in Cracked Concrete for Self-healing Applications</a>. <em>Master’s thesis, Drexel University</em>.</p></li>
+
+    <li>
+      <p>
+        <strong>Yen, E.</strong> (2024).
+
+        <a href="https://doi.org/10.17918/00010650"
+           target="_blank" rel="noopener noreferrer">
+          Development of Advanced Vascular Delivery
+          Techniques to Transport Bio-Functional Agents
+          in Cracked Concrete for Self-healing
+          Applications</a>.
+
+        <em>Master's thesis, Drexel University</em>.
+      </p>
+    </li>
+
   </ul>
+
 </section>
+
 </main>
-<footer>© 2026 Ethan Yen. All rights reserved.</footer>
+
+<footer>
+  © 2026 Ethan Yen. All rights reserved.
+</footer>
+
 </body>
 </html>
