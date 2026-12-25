@@ -31,28 +31,16 @@ header {
   background: linear-gradient(90deg, rgba(0,0,0,.83) 0%, rgba(0,0,0,.62) 26%, rgba(0,0,0,.18) 56%, transparent 78%);
 }
 .header-content { min-height: clamp(245px, 17.8vw, 340px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 32px 0; }
-/* Cardinal red shading over the bottom of the same artwork. */
-.nav-bar {
-  position: relative;
-  background: linear-gradient(to bottom, rgba(84,19,19,.22) 0%, rgba(84,19,19,.76) 52%, rgba(84,19,19,.87) 100%);
-}
-.nav-bar::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 100%;
-  height: 10px;
-  background: linear-gradient(to top, rgba(84,19,19,.22), transparent);
-  pointer-events: none;
-}
+/* Solid cardinal navigation creates a clean transition from artwork to content. */
+.nav-bar { background: var(--cardinal); }
 .site-name { font-size: clamp(38px, 4.5vw, 56px); font-weight: 400; letter-spacing: .3px; line-height: 1.2; margin: 0; color: #fff; }
 .site-subtitle { font-size: 17px; color: #fff; margin: 10px 0 0; max-width: 550px; line-height: 1.55; }
-nav { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-nav a { color: #fff; padding: 13px 22px; font-size: 15px; font-weight: 500; text-shadow: 0 1px 4px rgba(0,0,0,.65); }
+nav { display: flex; flex-wrap: wrap; gap: 6px; align-items: stretch; }
+nav a { color: #fff; padding: 13px 22px; font-size: 15px; font-weight: 500; }
 nav a:hover { background: rgba(255,255,255,.09); text-decoration: none; }
-nav a.active { color: #fff; font-weight: 700; }
-nav a:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+nav a.active, nav a[aria-current="page"] { background: #fff; color: var(--cardinal); font-weight: 700; text-decoration: none; }
+nav a:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+nav a[aria-current="page"]:focus-visible { outline-color: var(--cardinal); }
 .main-layout { display: grid; grid-template-columns: minmax(0,1fr) 255px; gap: 55px; align-items: start; padding-top: 36px; padding-bottom: 60px; }
 .main-content { min-width: 0; }
 h2 { font-size: 29px; font-weight: 500; color: var(--cardinal); line-height: 1.3; margin: 0 0 18px; }
@@ -94,8 +82,6 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
   header { background-position: 61% 53%; }
   .header-hero { background: linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.58) 58%, rgba(0,0,0,.14)); }
   .header-content { min-height: 205px; padding: 24px 0; }
-  .nav-bar { background: linear-gradient(to bottom, rgba(84,19,19,.66), rgba(84,19,19,.89)); }
-  .nav-bar::before { background: linear-gradient(to top, rgba(84,19,19,.66), transparent); }
   .main-layout { padding-top: 26px; }
   .profile-image { max-width: 240px; }
   .profile-sidebar { border-top: 1px solid var(--border); padding-top: 30px; }
