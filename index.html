@@ -19,17 +19,23 @@ body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 16px; li
 a { color: var(--cardinal); text-decoration: none; }
 a:hover { text-decoration: underline; }
 a:focus-visible { outline: 2px solid #b88600; outline-offset: 4px; }
-header { background: var(--cardinal); color: #fff; border-bottom: 4px solid var(--gold); }
-.header-content { padding: 30px 0 24px; }
-.site-name { font-size: 46px; font-weight: 400; letter-spacing: 1px; line-height: 1.2; margin: 0; color: #fff; }
-.site-subtitle { font-size: 17px; color: #f2dddd; margin: 8px 0 0; }
+header { color: #fff; }
+.header-hero {
+  background-color: #382a25;
+  background-image: linear-gradient(90deg, rgba(30,19,17,.88) 0%, rgba(30,19,17,.70) 34%, rgba(30,19,17,.23) 63%, rgba(30,19,17,0) 85%), url('images/about-banner.webp');
+  background-size: cover;
+  background-position: center 60%;
+}
+.header-content { min-height: 260px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 30px 0; }
+.header-content::after { content: ''; width: 48px; height: 3px; background: var(--gold); margin-top: 20px; }
+.nav-bar { background: var(--cardinal); border-bottom: 3px solid var(--gold); }
+.site-name { font-size: clamp(38px, 4.5vw, 56px); font-weight: 400; letter-spacing: .3px; line-height: 1.2; margin: 0; color: #fff; }
+.site-subtitle { font-size: 17px; color: #fff; margin: 10px 0 0; max-width: 550px; line-height: 1.55; }
 nav { display: flex; flex-wrap: wrap; gap: 4px; }
 nav a { color: #fff; padding: 11px 23px; font-size: 15px; font-weight: 500; }
 nav a:hover { background: rgba(255,255,255,.12); text-decoration: none; }
 nav a.active { background: #fff; color: var(--cardinal); font-weight: 600; border-radius: 5px 5px 0 0; }
-.banner { margin: 28px 0 35px; }
-.banner img { display: block; width: 100%; height: 285px; object-fit: cover; object-position: center 62%; }
-.main-layout { display: grid; grid-template-columns: minmax(0,1fr) 255px; gap: 55px; align-items: start; padding-bottom: 60px; }
+.main-layout { display: grid; grid-template-columns: minmax(0,1fr) 255px; gap: 55px; align-items: start; padding-top: 36px; padding-bottom: 60px; }
 .main-content { min-width: 0; }
 h2 { font-size: 29px; font-weight: 500; color: var(--cardinal); line-height: 1.3; margin: 0 0 18px; }
 p { margin: 0 0 16px; }
@@ -47,7 +53,7 @@ p { margin: 0 0 16px; }
 .degree-description { font-size: 14px; line-height: 1.6; margin: 0; }
 .degree-description a { text-decoration: underline; text-underline-offset: 3px; }
 /* Profile and contact links */
-.profile-image { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; background: #f4f4f4; margin-bottom: 20px; }
+.profile-image { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 42%; background: #f4f4f4; margin-bottom: 20px; }
 .profile-name { font-size: 25px; font-weight: 500; color: var(--cardinal); margin: 0 0 8px; }
 .profile-details { font-size: 15px; color: var(--muted); line-height: 1.65; }
 .profile-details a { color: var(--muted); }
@@ -59,7 +65,7 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
 @media (max-width: 850px) {
   .main-layout { grid-template-columns: minmax(0,1fr) 200px; gap: 30px; }
   nav a { padding: 10px 15px; }
-  .banner img { height: 235px; }
+  .header-content { min-height: 235px; }
 }
 @media (max-width: 650px) {
   .site-name { font-size: 36px; }
@@ -67,8 +73,9 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
   nav { gap: 0; }
   nav a { font-size: 13px; padding: 10px 12px; }
   .main-layout { grid-template-columns: 1fr; gap: 35px; }
-  .banner { margin: 20px 0 25px; }
-  .banner img { height: 180px; }
+  .header-hero { background-position: 58% 60%; background-image: linear-gradient(90deg, rgba(30,19,17,.87), rgba(30,19,17,.58) 65%, rgba(30,19,17,.28)), url('images/about-banner.webp'); }
+  .header-content { min-height: 210px; padding: 24px 0; }
+  .main-layout { padding-top: 26px; }
   .profile-image { max-width: 240px; }
   .profile-sidebar { border-top: 1px solid var(--border); padding-top: 30px; }
   h2 { font-size: 26px; }
@@ -84,13 +91,15 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
 </head>
 <body>
 <header>
-  <div class="container">
-    <div class="header-content">
+  <div class="header-hero">
+    <div class="container header-content">
       <h1 class="site-name">Ethan Yen</h1>
-      <p class="site-subtitle">Ph.D. Candidate in Civil Engineering | Engineer-in-Training (EIT)</p>
+      <p class="site-subtitle">Ph.D. Candidate in Civil Engineering<br>Engineer-in-Training (EIT)</p>
     </div>
-    <nav aria-label="Main navigation">
-      <a href="index.html" class="active" aria-current="page">About</a>
+  </div>
+  <div class="nav-bar">
+    <nav class="container" aria-label="Main navigation">
+      <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="research.html">Research</a>
       <a href="publications.html">Publications &amp; Patents</a>
       <a href="experience.html">Experience</a>
@@ -99,9 +108,6 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
   </div>
 </header>
 <main class="container">
-  <div class="banner">
-    <img src="images/about-banner.webp" alt="Conceptual concrete architecture and infrastructure at sunset">
-  </div>
   <div class="main-layout">
     <div class="main-content">
       <section class="about-section">
