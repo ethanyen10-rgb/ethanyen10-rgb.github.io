@@ -1,673 +1,184 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ethan Yen | Personal Website</title>
-
-    <meta name="description" content="Ethan Yen, Ph.D. candidate in Civil Engineering at the University of Southern California, researching advanced cementitious materials and construction technologies.">
-
-    <style>
-
-        /* GENERAL WEBSITE DESIGN */
-
-        :root {
-            --cardinal: #800000;
-            --gold: #ffcc00;
-            --text: #333333;
-            --muted: #666666;
-            --border: #e0e0e0;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 16px;
-            line-height: 1.8;
-            color: var(--text);
-            background: #ffffff;
-        }
-
-        .container {
-            width: 92%;
-            max-width: 1150px;
-            margin: 0 auto;
-        }
-
-        a {
-            color: var(--cardinal);
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        a:focus-visible {
-            outline: 2px solid #b88600;
-            outline-offset: 4px;
-        }
-
-        /* HEADER */
-
-        header {
-            background: var(--cardinal);
-            color: white;
-            border-bottom: 4px solid var(--gold);
-        }
-
-        .header-content {
-            padding-top: 30px;
-            padding-bottom: 24px;
-        }
-
-        .site-name {
-            font-size: 46px;
-            font-weight: 400;
-            letter-spacing: 1px;
-            line-height: 1.2;
-            margin: 0;
-            color: white;
-        }
-
-        .site-subtitle {
-            font-size: 17px;
-            font-weight: 400;
-            color: #f2dddd;
-            margin: 8px 0 0;
-        }
-
-        /* NAVIGATION */
-
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 4px;
-        }
-
-        nav a {
-            color: white;
-            padding: 11px 23px;
-            font-size: 15px;
-            font-weight: 500;
-            transition: background 0.15s;
-        }
-
-        nav a:hover {
-            background: rgba(255,255,255,0.12);
-            text-decoration: none;
-        }
-
-        nav a.active {
-            background: white;
-            color: var(--cardinal);
-            font-weight: 600;
-            border-radius: 5px 5px 0 0;
-        }
-
-        /* PANORAMIC BANNER */
-
-        .banner {
-            margin: 28px 0 35px;
-        }
-
-        .banner img {
-            display: block;
-            width: 100%;
-            height: 285px;
-            object-fit: cover;
-            object-position: center 62%;
-        }
-
-        /* MAIN TWO-COLUMN LAYOUT */
-
-        .main-layout {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 255px;
-            gap: 55px;
-            align-items: start;
-            padding-bottom: 60px;
-        }
-
-        .main-content {
-            min-width: 0;
-        }
-
-        h2 {
-            font-size: 29px;
-            font-weight: 500;
-            color: var(--cardinal);
-            line-height: 1.3;
-            margin: 0 0 22px;
-        }
-
-        p {
-            margin: 0 0 18px;
-        }
-
-        .about-section {
-            margin-bottom: 38px;
-        }
-
-        .about-section a {
-            text-decoration: underline;
-            text-underline-offset: 3px;
-        }
-
-        /* EDUCATION */
-
-        .education-section {
-            padding-top: 28px;
-            border-top: 1px solid var(--border);
-        }
-
-        .degree {
-            padding-bottom: 23px;
-            margin-bottom: 23px;
-            border-bottom: 1px solid #eeeeee;
-        }
-
-        .degree:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-        }
-
-        .degree-title {
-            font-size: 18px;
-            font-weight: 600;
-            color: var(--cardinal);
-            line-height: 1.5;
-            margin: 0 0 4px;
-        }
-
-        .university {
-            font-size: 16px;
-            font-weight: 500;
-            margin: 0;
-        }
-
-        .university a {
-            color: var(--text);
-        }
-
-        .degree-date {
-            font-size: 14px;
-            color: var(--muted);
-            margin: 2px 0 8px;
-        }
-
-        .degree-description {
-            font-size: 15px;
-            line-height: 1.7;
-            margin: 0;
-        }
-
-        /* PROFILE SIDEBAR */
-
-        .profile-image {
-            display: block;
-            width: 100%;
-            aspect-ratio: 4 / 5;
-            object-fit: cover;
-            object-position: center;
-            background: #f4f4f4;
-            margin-bottom: 20px;
-        }
-
-        .profile-name {
-            font-size: 25px;
-            font-weight: 500;
-            color: var(--cardinal);
-            margin: 0 0 10px;
-        }
-
-        .profile-details {
-            font-size: 15px;
-            color: var(--muted);
-            line-height: 1.65;
-        }
-
-        .profile-details a {
-            color: var(--muted);
-        }
-
-        .contact-links {
-            border-top: 1px solid var(--border);
-            margin-top: 22px;
-            padding-top: 20px;
-        }
-
-        .contact-links h3 {
-            font-size: 18px;
-            font-weight: 500;
-            color: var(--cardinal);
-            margin: 0 0 10px;
-        }
-
-        .contact-links a {
-            display: block;
-            font-size: 15px;
-            margin-bottom: 7px;
-            overflow-wrap: anywhere;
-        }
-
-        /* FOOTER */
-
-        footer {
-            border-top: 1px solid var(--border);
-            background: #fafafa;
-            padding: 20px;
-            text-align: center;
-            color: #777777;
-            font-size: 13px;
-        }
-
-        /* MOBILE RESPONSIVE DESIGN */
-
-        @media (max-width: 850px) {
-
-            .main-layout {
-                grid-template-columns: minmax(0, 1fr) 200px;
-                gap: 30px;
-            }
-
-            nav a {
-                padding: 10px 15px;
-            }
-
-            .banner img {
-                height: 235px;
-            }
-
-        }
-
-        @media (max-width: 650px) {
-
-            .site-name {
-                font-size: 36px;
-            }
-
-            .site-subtitle {
-                font-size: 14px;
-            }
-
-            nav {
-                gap: 0;
-            }
-
-            nav a {
-                font-size: 13px;
-                padding: 10px 12px;
-            }
-
-            .main-layout {
-                grid-template-columns: 1fr;
-                gap: 35px;
-            }
-
-            .banner {
-                margin: 20px 0 25px;
-            }
-
-            .banner img {
-                height: 180px;
-            }
-
-            .profile-image {
-                max-width: 240px;
-            }
-
-            .profile-sidebar {
-                border-top: 1px solid var(--border);
-                padding-top: 30px;
-            }
-
-            h2 {
-                font-size: 26px;
-            }
-
-        }
-
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ethan Yen, Ph.D. candidate in Civil Engineering at the University of Southern California, researching advanced cementitious materials and construction technologies.">
+<title>Ethan Yen | Personal Website</title>
+<style>
+:root {
+  --cardinal: #800000;
+  --gold: #ffcc00;
+  --text: #333333;
+  --muted: #666666;
+  --border: #e0e0e0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.75; color: var(--text); background: #fff; }
+.container { width: 92%; max-width: 1150px; margin: 0 auto; }
+a { color: var(--cardinal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid #b88600; outline-offset: 4px; }
+header { background: var(--cardinal); color: #fff; border-bottom: 4px solid var(--gold); }
+.header-content { padding: 30px 0 24px; }
+.site-name { font-size: 46px; font-weight: 400; letter-spacing: 1px; line-height: 1.2; margin: 0; color: #fff; }
+.site-subtitle { font-size: 17px; color: #f2dddd; margin: 8px 0 0; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav a { color: #fff; padding: 11px 23px; font-size: 15px; font-weight: 500; }
+nav a:hover { background: rgba(255,255,255,.12); text-decoration: none; }
+nav a.active { background: #fff; color: var(--cardinal); font-weight: 600; border-radius: 5px 5px 0 0; }
+.banner { margin: 28px 0 35px; }
+.banner img { display: block; width: 100%; height: 285px; object-fit: cover; object-position: center 62%; }
+.main-layout { display: grid; grid-template-columns: minmax(0,1fr) 255px; gap: 55px; align-items: start; padding-bottom: 60px; }
+.main-content { min-width: 0; }
+h2 { font-size: 29px; font-weight: 500; color: var(--cardinal); line-height: 1.3; margin: 0 0 18px; }
+p { margin: 0 0 16px; }
+.about-section { margin-bottom: 32px; }
+.about-section a { text-decoration: underline; text-underline-offset: 3px; }
+/* Compact education: no separators between degrees */
+.education-section { padding-top: 23px; border-top: 1px solid var(--border); }
+.degree { margin: 0 0 18px; }
+.degree:last-child { margin-bottom: 0; }
+.degree-heading { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px 20px; align-items: baseline; }
+.degree-title { font-size: 17px; font-weight: 600; color: var(--cardinal); line-height: 1.45; margin: 0; }
+.degree-date { font-size: 14px; color: var(--muted); text-align: right; white-space: nowrap; margin: 0; }
+.university { font-size: 15px; font-weight: 500; line-height: 1.5; margin: 2px 0 4px; }
+.university a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.degree-description { font-size: 14px; line-height: 1.6; margin: 0; }
+.degree-description a { text-decoration: underline; text-underline-offset: 3px; }
+/* Profile and contact links */
+.profile-image { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; background: #f4f4f4; margin-bottom: 20px; }
+.profile-name { font-size: 25px; font-weight: 500; color: var(--cardinal); margin: 0 0 8px; }
+.profile-details { font-size: 15px; color: var(--muted); line-height: 1.65; }
+.profile-details a { color: var(--muted); }
+.contact-links { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 17px; }
+.contact-links h3 { font-size: 18px; font-weight: 500; color: var(--cardinal); margin: 0 0 10px; }
+.contact-links a { display: flex; align-items: center; gap: 10px; font-size: 15px; margin-bottom: 9px; line-height: 1.5; overflow-wrap: anywhere; }
+.contact-links svg { width: 19px; height: 19px; flex: 0 0 19px; color: var(--cardinal); }
+footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px; text-align: center; color: #777; font-size: 13px; }
+@media (max-width: 850px) {
+  .main-layout { grid-template-columns: minmax(0,1fr) 200px; gap: 30px; }
+  nav a { padding: 10px 15px; }
+  .banner img { height: 235px; }
+}
+@media (max-width: 650px) {
+  .site-name { font-size: 36px; }
+  .site-subtitle { font-size: 14px; }
+  nav { gap: 0; }
+  nav a { font-size: 13px; padding: 10px 12px; }
+  .main-layout { grid-template-columns: 1fr; gap: 35px; }
+  .banner { margin: 20px 0 25px; }
+  .banner img { height: 180px; }
+  .profile-image { max-width: 240px; }
+  .profile-sidebar { border-top: 1px solid var(--border); padding-top: 30px; }
+  h2 { font-size: 26px; }
+  .degree-heading { gap: 3px 12px; }
+  .degree-title { font-size: 16px; }
+  .degree-date { font-size: 12px; }
+}
+@media (max-width: 380px) {
+  .degree-heading { grid-template-columns: 1fr; }
+  .degree-date { text-align: left; }
+}
+</style>
 </head>
-
 <body>
-
-    <!-- WEBSITE HEADER -->
-
-    <header>
-        <div class="container">
-
-            <div class="header-content">
-
-                <h1 class="site-name">Ethan Yen</h1>
-
-                <p class="site-subtitle">
-                    Ph.D. Candidate in Civil Engineering |
-                    Engineer-in-Training (EIT)
-                </p>
-
-            </div>
-
-            <nav aria-label="Main navigation">
-
-                <a href="index.html" class="active"
-                   aria-current="page">About</a>
-
-                <a href="research.html">Research</a>
-
-                <a href="publications.html">
-                    Publications &amp; Patents
-                </a>
-
-                <a href="experience.html">Experience</a>
-
-                <a href="cv.html">CV</a>
-
-            </nav>
-
-        </div>
-    </header>
-
-
-    <!-- MAIN WEBSITE CONTENT -->
-
-    <main class="container">
-
-        <!-- ARCHITECTURAL BANNER -->
-
-        <div class="banner">
-
-            <img
-                src="images/about-banner.webp"
-                alt="Conceptual architecture featuring advanced concrete construction, underground infrastructure, and the Los Angeles skyline"
-            >
-
-        </div>
-
-
-        <div class="main-layout">
-
-            <!-- LEFT COLUMN -->
-
-            <div class="main-content">
-
-                <!-- ABOUT SECTION -->
-
-                <section class="about-section">
-
-                    <h2>About</h2>
-
-                    <p>
-                        Hi! I'm Ethan Yen, a Ph.D. candidate in the
-                        <a href="https://cee.usc.edu/"
-                           target="_blank" rel="noopener noreferrer">
-                            Sonny Astani Department of Civil and Environmental Engineering
-                        </a>
-                        at the
-                        <a href="https://www.usc.edu/"
-                           target="_blank" rel="noopener noreferrer">
-                            University of Southern California (USC)
-                        </a>
-                        under the supervision of Professor Bora Gencturk.
-                        My research focuses on the development of advanced
-                        cementitious materials for underground energy recovery,
-                        automated construction through 3D concrete printing,
-                        and sustainable construction. Prior to joining USC,
-                        I gained research and industry experience at the
-                        <a href="https://www.nist.gov/"
-                           target="_blank" rel="noopener noreferrer">
-                            National Institute of Standards and Technology (NIST)
-                        </a>,
-                        <a href="https://www.ewingcole.com/"
-                           target="_blank" rel="noopener noreferrer">
-                            EwingCole
-                        </a>,
-                        and
-                        <a href="https://www.sgh.com/"
-                           target="_blank" rel="noopener noreferrer">
-                            Simpson Gumpertz &amp; Heger (SGH)
-                        </a>.
-                        I am also an Engineer-in-Training (EIT) in California.
-                    </p>
-
-                    <p>
-                        My long-term interests include translating engineering
-                        research into practical technologies, entrepreneurship,
-                        and sustainable real estate development.
-                    </p>
-
-                    <p>
-                        Outside of research, I enjoy videography, video editing,
-                        traveling, working out, exploring different cuisines,
-                        and rowing.
-                    </p>
-
-                </section>
-
-
-                <!-- EDUCATION SECTION -->
-
-                <section class="education-section">
-
-                    <h2>Education</h2>
-
-
-                    <!-- PHD CIVIL ENGINEERING -->
-
-                    <div class="degree">
-
-                        <h3 class="degree-title">
-                            Ph.D. in Civil Engineering
-                        </h3>
-
-                        <p class="university">
-                            <a href="https://www.usc.edu/"
-                               target="_blank" rel="noopener noreferrer">
-                                University of Southern California
-                            </a>
-                        </p>
-
-                        <p class="degree-date">
-                            August 2024 &ndash; Present
-                        </p>
-
-                        <p class="degree-description">
-                            <strong>Dissertation Topic:</strong>
-                            <em>
-                                Development of Ultra-High-Durability Cementitious
-                                Composites for Underground Energy Recovery
-                                Applications
-                            </em>
-                        </p>
-
-                    </div>
-
-
-                    <!-- MS MECHANICAL ENGINEERING -->
-
-                    <div class="degree">
-
-                        <h3 class="degree-title">
-                            M.S. in Mechanical Engineering
-                        </h3>
-
-                        <p class="university">
-                            <a href="https://www.usc.edu/"
-                               target="_blank" rel="noopener noreferrer">
-                                University of Southern California
-                            </a>
-                        </p>
-
-                        <p class="degree-date">
-                            2026
-                        </p>
-
-                        <p class="degree-description">
-                            General Track, with an emphasis on finite element
-                            analysis, computational mechanics, materials design,
-                            and structural analysis.
-                        </p>
-
-                    </div>
-
-
-                    <!-- MS CIVIL ENGINEERING -->
-
-                    <div class="degree">
-
-                        <h3 class="degree-title">
-                            M.S. in Civil Engineering
-                        </h3>
-
-                        <p class="university">
-                            <a href="https://drexel.edu/"
-                               target="_blank" rel="noopener noreferrer">
-                                Drexel University
-                            </a>
-                        </p>
-
-                        <p class="degree-date">
-                            June 2024
-                        </p>
-
-                        <p class="degree-description">
-                            Structural Engineering Concentration
-                        </p>
-
-                        <p class="degree-description">
-                            <strong>Thesis:</strong>
-                            <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2HTk4WQAAAAJ&amp;citation_for_view=2HTk4WQAAAAJ:d1gkVwhDpl0C"
-                               target="_blank" rel="noopener noreferrer">
-                                <em>
-                                    Development of Advanced Vascular Delivery
-                                    Techniques to Transport Bio-Functional
-                                    Agents in Cracked Concrete for Self-healing
-                                    Applications
-                                </em>
-                            </a>
-                        </p>
-
-                    </div>
-
-
-                    <!-- BS ARCHITECTURAL ENGINEERING -->
-
-                    <div class="degree">
-
-                        <h3 class="degree-title">
-                            B.S. in Architectural Engineering
-                        </h3>
-
-                        <p class="university">
-                            <a href="https://drexel.edu/"
-                               target="_blank" rel="noopener noreferrer">
-                                Drexel University
-                            </a>
-                        </p>
-
-                        <p class="degree-date">
-                            June 2024
-                        </p>
-
-                        <p class="degree-description">
-                            Emphasis on integrated architectural and engineering
-                            design, architectural design studios, structural
-                            systems, and building performance.
-                        </p>
-
-                    </div>
-
-                </section>
-
-            </div>
-
-
-            <!-- RIGHT COLUMN: PROFESSIONAL PROFILE -->
-
-            <aside class="profile-sidebar">
-
-                <img
-                    class="profile-image"
-                    src="images/profile.jpg"
-                    alt="Professional portrait of Ethan Yen"
-                >
-
-                <h3 class="profile-name">
-                    Ethan Yen
-                </h3>
-
-                <div class="profile-details">
-
-                    Ph.D. Candidate, EIT
-
-                    <br>
-
-                    <a href="https://viterbischool.usc.edu/"
-                       target="_blank" rel="noopener noreferrer">
-                        Viterbi School of Engineering
-                    </a>
-
-                    <br>
-
-                    <a href="https://www.usc.edu/"
-                       target="_blank" rel="noopener noreferrer">
-                        University of Southern California
-                    </a>
-
-                    <br>
-
-                    Los Angeles, California, USA
-
-                </div>
-
-
-                <!-- CONTACT INFORMATION -->
-
-                <div class="contact-links">
-
-                    <h3>Contact</h3>
-
-                    <a href="mailto:ehyen@usc.edu">
-                        ehyen@usc.edu
-                    </a>
-
-                    <a href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ&amp;hl=en"
-                       target="_blank" rel="noopener noreferrer">
-                        Google Scholar &#8599;
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/ethanyen117/"
-                       target="_blank" rel="noopener noreferrer">
-                        LinkedIn &#8599;
-                    </a>
-
-                    <a href="cv.html">
-                        Curriculum Vitae &#8599;
-                    </a>
-
-                </div>
-
-            </aside>
-
-        </div>
-
-    </main>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        &copy; 2026 Ethan Yen. All rights reserved.
-
-    </footer>
-
+<header>
+  <div class="container">
+    <div class="header-content">
+      <h1 class="site-name">Ethan Yen</h1>
+      <p class="site-subtitle">Ph.D. Candidate in Civil Engineering | Engineer-in-Training (EIT)</p>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="index.html" class="active" aria-current="page">About</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications &amp; Patents</a>
+      <a href="experience.html">Experience</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <div class="banner">
+    <img src="images/about-banner.webp" alt="Conceptual concrete architecture and infrastructure at sunset">
+  </div>
+  <div class="main-layout">
+    <div class="main-content">
+      <section class="about-section">
+        <h2>About</h2>
+        <p>Hi! I'm Ethan Yen, a Ph.D. candidate in the <a href="https://cee.usc.edu/" target="_blank" rel="noopener noreferrer">Sonny Astani Department of Civil and Environmental Engineering</a> at the <a href="https://www.usc.edu/" target="_blank" rel="noopener noreferrer">University of Southern California (USC)</a>, under the supervision of Professor Bora Gencturk. My research focuses on the development of advanced cementitious materials for underground energy recovery, automated construction through 3D concrete printing, and sustainable construction.</p>
+        <p>Prior to joining USC, I conducted research at the <a href="https://www.nist.gov/" target="_blank" rel="noopener noreferrer">National Institute of Standards and Technology (NIST)</a>, focusing on building energy performance, air infiltration, and ventilation. I also gained industry experience in structural engineering and building enclosure technologies at <a href="https://www.ewingcole.com/" target="_blank" rel="noopener noreferrer">EwingCole</a> and <a href="https://www.sgh.com/" target="_blank" rel="noopener noreferrer">Simpson Gumpertz &amp; Heger (SGH)</a>, respectively. I am also an Engineer-in-Training (EIT) in California.</p>
+        <p>My long-term interests include engineering innovation, technology commercialization, and real estate development, with the goal of leveraging advanced materials and emerging technologies to create a more innovative, sustainable, and accessible built environment.</p>
+        <p>Outside of research, I enjoy traveling, working out, rowing, exploring new cuisines, videography, video editing, and spending time with my family.</p>
+      </section>
+      <section class="education-section">
+        <h2>Education</h2>
+        <article class="degree">
+          <div class="degree-heading">
+            <h3 class="degree-title">Ph.D. in Civil Engineering</h3>
+            <p class="degree-date">Aug 2024 &ndash; Present</p>
+          </div>
+          <p class="university"><a href="https://www.usc.edu/" target="_blank" rel="noopener noreferrer">University of Southern California</a></p>
+          <p class="degree-description"><strong>Dissertation Topic:</strong> <em>Development of Ultra-High-Durability Cementitious Composites for Underground Energy Recovery Applications</em></p>
+        </article>
+        <article class="degree">
+          <div class="degree-heading">
+            <h3 class="degree-title">M.S. in Mechanical Engineering</h3>
+            <p class="degree-date">2026</p>
+          </div>
+          <p class="university"><a href="https://www.usc.edu/" target="_blank" rel="noopener noreferrer">University of Southern California</a></p>
+          <p class="degree-description">General Track, with an emphasis on finite element analysis, computational mechanics, materials design, and structural analysis.</p>
+        </article>
+        <article class="degree">
+          <div class="degree-heading">
+            <h3 class="degree-title">M.S. in Civil Engineering</h3>
+            <p class="degree-date">Jun 2024</p>
+          </div>
+          <p class="university"><a href="https://drexel.edu/" target="_blank" rel="noopener noreferrer">Drexel University</a></p>
+          <p class="degree-description">Structural Engineering Concentration</p>
+          <p class="degree-description"><strong>Thesis:</strong> <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2HTk4WQAAAAJ&amp;citation_for_view=2HTk4WQAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener noreferrer"><em>Development of Advanced Vascular Delivery Techniques to Transport Bio-Functional Agents in Cracked Concrete for Self-healing Applications</em></a></p>
+        </article>
+        <article class="degree">
+          <div class="degree-heading">
+            <h3 class="degree-title">B.S. in Architectural Engineering</h3>
+            <p class="degree-date">Jun 2024</p>
+          </div>
+          <p class="university"><a href="https://drexel.edu/" target="_blank" rel="noopener noreferrer">Drexel University</a></p>
+          <p class="degree-description">Emphasis on integrated architectural and engineering design, architectural design studios, structural systems, and building performance.</p>
+        </article>
+      </section>
+    </div>
+    <aside class="profile-sidebar">
+      <img class="profile-image" src="images/profile.jpg" alt="Professional portrait of Ethan Yen">
+      <h3 class="profile-name">Ethan Yen</h3>
+      <div class="profile-details">
+        Ph.D. Candidate, EIT<br>
+        <a href="https://viterbischool.usc.edu/" target="_blank" rel="noopener noreferrer">Viterbi School of Engineering</a><br>
+        <a href="https://www.usc.edu/" target="_blank" rel="noopener noreferrer">University of Southern California</a><br>
+        Los Angeles, California, USA
+      </div>
+      <div class="contact-links">
+        <h3>Contact</h3>
+        <a href="mailto:ehyen@usc.edu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span>ehyen@usc.edu</span>
+        </a>
+        <a href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Z"/><path d="M6 11v5c3 3 9 3 12 0v-5M22 9v7"/></svg>
+          <span>Google Scholar</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ethanyen117/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2"/><circle cx="7" cy="7" r="1.5" fill="white"/><path fill="white" d="M5.7 10h2.6v8H5.7zm4.7 0h2.5v1.1c.7-.9 1.6-1.4 2.9-1.4 2.3 0 3.2 1.4 3.2 3.7V18h-2.6v-4.3c0-1.1-.4-1.7-1.4-1.7-1.1 0-2 .8-2 2V18h-2.6z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="cv.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h8"/></svg>
+          <span>Curriculum Vitae</span>
+        </a>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer>&copy; 2026 Ethan Yen. All rights reserved.</footer>
 </body>
 </html>
