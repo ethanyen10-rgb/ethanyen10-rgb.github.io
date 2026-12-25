@@ -24,19 +24,17 @@ header {
   background-color: var(--cardinal);
   background-image: url('images/about-banner.webp');
   background-size: cover;
-  background-position: center 56%;
-  border-bottom: 3px solid var(--gold);
+  background-position: center 54%;
 }
 /* Neutral black shading behind the name and credentials only. */
 .header-hero {
   background: linear-gradient(90deg, rgba(0,0,0,.83) 0%, rgba(0,0,0,.62) 26%, rgba(0,0,0,.18) 56%, transparent 78%);
 }
-.header-content { min-height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 30px 0; }
-.header-content::after { content: ''; width: 48px; height: 3px; background: var(--gold); margin-top: 20px; }
+.header-content { min-height: clamp(245px, 17.8vw, 340px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 32px 0; }
 /* Cardinal red shading over the bottom of the same artwork. */
 .nav-bar {
   position: relative;
-  background: linear-gradient(to top, rgba(128,0,0,.98), rgba(128,0,0,.84));
+  background: linear-gradient(to bottom, rgba(84,19,19,.22) 0%, rgba(84,19,19,.76) 52%, rgba(84,19,19,.87) 100%);
 }
 .nav-bar::before {
   content: '';
@@ -44,17 +42,17 @@ header {
   left: 0;
   right: 0;
   bottom: 100%;
-  height: 24px;
-  background: linear-gradient(to top, rgba(128,0,0,.84), transparent);
+  height: 10px;
+  background: linear-gradient(to top, rgba(84,19,19,.22), transparent);
   pointer-events: none;
 }
 .site-name { font-size: clamp(38px, 4.5vw, 56px); font-weight: 400; letter-spacing: .3px; line-height: 1.2; margin: 0; color: #fff; }
 .site-subtitle { font-size: 17px; color: #fff; margin: 10px 0 0; max-width: 550px; line-height: 1.55; }
-nav { display: flex; flex-wrap: wrap; gap: 6px; }
-nav a { color: #fff; padding: 13px 22px 12px; font-size: 15px; font-weight: 500; border-bottom: 3px solid transparent; text-shadow: 0 1px 2px rgba(80,0,0,.55); }
+nav { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+nav a { color: #fff; padding: 13px 22px; font-size: 15px; font-weight: 500; text-shadow: 0 1px 4px rgba(0,0,0,.65); }
 nav a:hover { background: rgba(255,255,255,.09); text-decoration: none; }
-nav a.active { color: var(--gold); font-weight: 700; border-bottom-color: var(--gold); background: rgba(255,255,255,.07); }
-nav a:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }
+nav a.active { color: #fff; font-weight: 700; }
+nav a:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
 .main-layout { display: grid; grid-template-columns: minmax(0,1fr) 255px; gap: 55px; align-items: start; padding-top: 36px; padding-bottom: 60px; }
 .main-content { min-width: 0; }
 h2 { font-size: 29px; font-weight: 500; color: var(--cardinal); line-height: 1.3; margin: 0 0 18px; }
@@ -85,7 +83,7 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
 @media (max-width: 850px) {
   .main-layout { grid-template-columns: minmax(0,1fr) 200px; gap: 30px; }
   nav a { padding: 10px 15px; }
-  .header-content { min-height: 195px; }
+  .header-content { min-height: 230px; }
 }
 @media (max-width: 650px) {
   .site-name { font-size: 36px; }
@@ -93,9 +91,11 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
   nav { gap: 0; }
   nav a { font-size: 13px; padding: 10px 12px; }
   .main-layout { grid-template-columns: 1fr; gap: 35px; }
-  header { background-position: 58% 54%; }
+  header { background-position: 61% 53%; }
   .header-hero { background: linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.58) 58%, rgba(0,0,0,.14)); }
-  .header-content { min-height: 180px; padding: 24px 0; }
+  .header-content { min-height: 205px; padding: 24px 0; }
+  .nav-bar { background: linear-gradient(to bottom, rgba(84,19,19,.66), rgba(84,19,19,.89)); }
+  .nav-bar::before { background: linear-gradient(to top, rgba(84,19,19,.66), transparent); }
   .main-layout { padding-top: 26px; }
   .profile-image { max-width: 240px; }
   .profile-sidebar { border-top: 1px solid var(--border); padding-top: 30px; }
