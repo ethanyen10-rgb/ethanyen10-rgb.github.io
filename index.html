@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ethan H. Yen, Ph.D. student in Civil Engineering at USC. Research in advanced cementitious materials, 3D concrete printing, and underground energy applications.">
+  <title>Ethan H. Yen | About</title>
+  <style>
+    :root {
+      --text: #242424;
+      --muted: #62666b;
+      --link: #23466a;
+      --line: #e3e5e7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fff; color: var(--text); font: 16px/1.75 Arial, Helvetica, sans-serif; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    .container { max-width: 1080px; width: calc(100% - 64px); margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; }
+    .brand { color: var(--text); font-size: 21px; font-weight: 700; white-space: nowrap; }
+    nav { display: flex; flex-wrap: wrap; gap: 26px; }
+    nav a { color: var(--muted); font-size: 15px; }
+    nav a[aria-current="page"] { color: var(--link); font-weight: 700; text-decoration: underline; text-underline-offset: 7px; }
+    main { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 62px; padding: 62px 0 80px; min-height: calc(100vh - 148px); }
+    .portrait { position: relative; display: grid; place-items: center; aspect-ratio: 4/5; background: #f4f5f6; border: 1px solid var(--line); overflow: hidden; }
+    .portrait span { color: #777; font-size: 14px; }
+    .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .profile h2 { font-size: 21px; line-height: 1.3; margin: 19px 0 9px; }
+    .profile p { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 14px; }
+    .profile-links { border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 8px; font-size: 14px; }
+    article h1 { margin: -5px 0 22px; font-size: 34px; line-height: 1.3; font-weight: 600; letter-spacing: -0.7px; }
+    article p { margin: 0 0 19px; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; padding: 20px 0; }
+    @media (max-width: 760px) {
+      .container { width: calc(100% - 40px); }
+      .header-inner { flex-direction: column; align-items: flex-start; padding: 17px 0; gap: 12px; }
+      nav { gap: 12px 20px; }
+      main { grid-template-columns: 1fr; gap: 34px; padding: 32px 0 50px; }
+      .portrait { width: min(220px, 100%); }
+      .profile-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+      article h1 { font-size: 29px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Ethan H. Yen</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">About</a>
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="experience.html">Experience</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <aside class="profile" aria-label="Profile">
+      <div class="portrait">
+        <span>Professional portrait</span>
+        <!-- Upload profile.jpg next to index.html to display your photograph. -->
+        <img src="profile.jpg" alt="Ethan H. Yen" onerror="this.hidden=true; this.style.display='none'">
+      </div>
+      <h2>Ethan H. Yen</h2>
+      <p>Ph.D. Student in Civil Engineering<br>University of Southern California<br>Los Angeles, California</p>
+      <div class="profile-links">
+        <a href="mailto:ehyen@usc.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=2HTk4WQAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+        <a href="https://www.linkedin.com/in/ethanyen117/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="cv.html">Curriculum Vitae</a>
+      </div>
+    </aside>
+    <article>
+      <h1>About</h1>
+      <p>Ethan Yen is a Ph.D. student in Civil Engineering at the University of Southern California (USC) under the supervision of Professor Bora Gencturk. He earned an M.S. in Mechanical Engineering at USC concurrently with his doctoral studies and received his B.S. in Architectural Engineering and M.S. in Civil Engineering from Drexel University in 2024.</p>
+      <p>His research focuses on the development, characterization, and application of advanced cementitious materials, with particular interests in material durability, 3D concrete printing, sustainable construction, and underground energy applications.</p>
+      <p>Prior to joining USC, Ethan gained research and industry experience at Drexel University, the National Institute of Standards and Technology (NIST), EwingCole, and Simpson Gumpertz &amp; Heger (SGH).</p>
+      <p>Outside of research, Ethan enjoys videography, video editing, traveling, and documenting his personal and professional experiences.</p>
+    </article>
+  </main>
+  <footer><div class="container">&copy; 2026 Ethan H. Yen</div></footer>
+</body>
+</html>
