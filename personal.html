@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal | Ethan Yen</title>
+<meta name="description" content="Personal interests, videography, travel, and life outside engineering of Ethan Yen.">
+<link rel="stylesheet" href="style.css">
+<style>
+.personal-section { margin-bottom: 36px; }
+.personal-section + .personal-section { border-top: 1px solid #e0e0e0; padding-top: 28px; }
+main .section-heading { color: var(--cardinal, #800000); font-size: 29px; font-weight: 500; line-height: 1.3; margin: 0 0 20px; }
+.personal-description { font-size: 16px; line-height: 1.8; margin: 0 0 20px; }
+.video-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+.video-card { min-width: 0; }
+.video-player { width: 100%; aspect-ratio: 16 / 9; background: #161616; overflow: hidden; }
+.video-player iframe { width: 100%; height: 100%; border: 0; display: block; }
+main .video-title { font-size: 16px; font-weight: 600; color: #333; line-height: 1.5; margin: 12px 0 4px; }
+.video-category { color: #666; font-size: 13px; margin: 0; }
+.video-fallback { font-size: 13px; margin: 6px 0 0; }
+.personal-socials { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 24px; margin-top: 25px; }
+.personal-socials a { display: inline-flex; align-items: center; gap: 8px; color: var(--cardinal, #800000); font-size: 15px; text-decoration: none; }
+.personal-socials a:hover { text-decoration: underline; }
+.social-icon { width: 22px; height: 22px; flex-shrink: 0; }
+.photo-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.gallery-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #f3f3f3; }
+@media (max-width: 850px) { .video-grid, .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { main .section-heading { font-size: 25px; } .video-grid { grid-template-columns: 1fr; } .photo-gallery { gap: 10px; } .personal-section { margin-bottom: 28px; } .personal-section + .personal-section { padding-top: 24px; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="header-hero">
+    <div class="container header-content">
+      <h1 class="site-name">Ethan Yen</h1>
+      <p class="site-subtitle">Ph.D. Candidate in Civil Engineering<br>Engineer-in-Training (EIT)</p>
+    </div>
+  </div>
+  <div class="nav-bar">
+    <nav aria-label="Main navigation" class="container">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="experience.html">Experience</a>
+      <a href="personal.html" class="active" aria-current="page">Personal</a>
+    </nav>
+  </div>
+</header>
+<main class="container" id="main">
+  <section class="personal-section" aria-labelledby="personal-heading">
+    <h2 class="section-heading" id="personal-heading">Personal Interests</h2>
+    <p class="personal-description">Outside of research and engineering, I enjoy traveling, working out, rowing, and spending time with family and friends. I love exploring different cuisines, especially Asian food, and I can rarely say no to ice cream. Whenever I have free time, I enjoy making videos, documenting my life, and capturing little moments and random adventures along the way.</p>
+  </section>
+  <section class="personal-section" aria-labelledby="vlogs-heading">
+    <h2 class="section-heading" id="vlogs-heading">Selected Vlogs</h2>
+    <p class="personal-description">A few videos from my experiences in graduate school, research, and travel.</p>
+    <div class="video-grid">
+      <article class="video-card">
+        <div class="video-player">
+          <iframe src="https://www.youtube-nocookie.com/embed/8JVnqiNUyf8" title="Ph.D. Life" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <h3 class="video-title">Ph.D. Life</h3>
+        <p class="video-category">Graduate School</p>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=8JVnqiNUyf8" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+      </article>
+      <article class="video-card">
+        <div class="video-player">
+          <iframe src="https://www.youtube-nocookie.com/embed/Oua_55SMdwo" title="Research &amp; Travel in China" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <h3 class="video-title">Research &amp; Travel in China</h3>
+        <p class="video-category">Research &amp; Exploration</p>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=Oua_55SMdwo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+      </article>
+      <article class="video-card">
+        <div class="video-player">
+          <iframe src="https://www.youtube-nocookie.com/embed/rT8peBc_3PU" title="Exploring the Philippines" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <h3 class="video-title">Exploring the Philippines</h3>
+        <p class="video-category">Travel</p>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=rT8peBc_3PU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+      </article>
+    </div>
+    <div class="personal-socials">
+      <a href="https://www.youtube.com/@Anetyen" target="_blank" rel="noopener noreferrer">
+        <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="4" fill="#cc0000"/><path d="M10 8 L16 12 L10 16 Z" fill="white"/></svg>
+        More videos on my YouTube channel
+      </a>
+    </div>
+  </section>
+  <!-- OPTIONAL PHOTO GALLERY: Remove the surrounding comment markers once your photographs are uploaded.
+  <section class="personal-section" aria-labelledby="gallery-heading">
+    <h2 class="section-heading" id="gallery-heading">Life in Pictures</h2>
+    <div class="photo-gallery">
+      <a href="images/personal-01.jpg" target="_blank" rel="noopener"><img class="gallery-image" src="images/personal-01.jpg" alt="Personal photograph 1" loading="lazy"></a>
+      <a href="images/personal-02.jpg" target="_blank" rel="noopener"><img class="gallery-image" src="images/personal-02.jpg" alt="Personal photograph 2" loading="lazy"></a>
+      <a href="images/personal-03.jpg" target="_blank" rel="noopener"><img class="gallery-image" src="images/personal-03.jpg" alt="Personal photograph 3" loading="lazy"></a>
+      <a href="images/personal-04.jpg" target="_blank" rel="noopener"><img class="gallery-image" src="images/personal-04.jpg" alt="Personal photograph 4" loading="lazy"></a>
+      <a href="images/personal-05.jpg" target="_blank" rel="noopener"><img class="gallery-image" src="images/personal-05.jpg" alt="Personal photograph 5" loading="lazy"></a>
+      <a href="images/personal-06.jpg" target="_blank" rel="noopener"><img class="gallery-image" src="images/personal-06.jpg" alt="Personal photograph 6" loading="lazy"></a>
+    </div>
+  </section>
+  END OPTIONAL PHOTO GALLERY -->
+</main>
+<footer>&copy; 2026 Ethan Yen. All rights reserved.</footer>
+</body>
+</html>
