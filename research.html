@@ -15,6 +15,10 @@
 
 <style>
 
+/* ==================================================
+   RESEARCH PAGE STYLING
+   ================================================== */
+
 .research-section {
   margin-bottom: 36px;
 }
@@ -50,6 +54,8 @@ main .research-title {
   line-height: 1.75;
   margin: 0 0 18px;
 }
+
+/* Sponsored research */
 
 .sponsor-box {
   background: #f6f6f6;
@@ -89,6 +95,8 @@ main .research-title {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Research project layout */
 
 .project-grid {
   display: grid;
@@ -169,6 +177,7 @@ main .project-title {
 .project-links {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 5px;
   margin-top: 9px;
 }
@@ -185,6 +194,8 @@ main .project-title {
 .sponsor-box a:hover {
   color: #a00000;
 }
+
+/* Horizontal project layout */
 
 .horizontal-project {
   display: grid;
@@ -203,6 +214,8 @@ main .project-title {
   border-top: 1px solid #e0e0e0;
   margin: 24px 0;
 }
+
+/* Review article */
 
 .related-review {
   border-top: 1px solid #e0e0e0;
@@ -227,11 +240,15 @@ main .project-title {
   font-size: 13px;
 }
 
+/* Previous research */
+
 .previous-research-block + .previous-research-block {
   border-top: 1px solid #e0e0e0;
   margin-top: 30px;
   padding-top: 26px;
 }
+
+/* Responsive layout */
 
 @media (max-width: 850px) {
 
@@ -281,6 +298,11 @@ main .project-title {
 
 <a class="skip" href="#main">Skip to content</a>
 
+
+<!-- ==================================================
+     WEBSITE HEADER
+     ================================================== -->
+
 <header>
 
   <div class="header-hero">
@@ -324,10 +346,9 @@ main .project-title {
 <main class="container" id="main">
 
 
-<!-- ================================================== -->
-<!-- CURRENT RESEARCH -->
-<!-- ================================================== -->
-
+<!-- ==================================================
+     CURRENT RESEARCH
+     ================================================== -->
 
 <section class="research-section"
          aria-labelledby="current-research">
@@ -397,7 +418,7 @@ main .project-title {
         </div>
 
         <img src="images/geothermal.jpg"
-             alt="Advanced cementitious materials for geothermal wells"
+             alt="Geothermal well infrastructure"
              loading="lazy"
              onerror="this.remove()">
 
@@ -530,10 +551,9 @@ main .project-title {
 </section>
 
 
-<!-- ================================================== -->
-<!-- ADDITIONAL RESEARCH -->
-<!-- ================================================== -->
-
+<!-- ==================================================
+     ADDITIONAL RESEARCH
+     ================================================== -->
 
 <section class="research-section"
          aria-labelledby="additional-research">
@@ -591,7 +611,7 @@ main .project-title {
   <div class="project-grid two-columns">
 
 
-    <!-- MARINE SAND -->
+    <!-- MARINE SAND COMPOSITES -->
 
     <article class="research-project">
 
@@ -642,7 +662,7 @@ main .project-title {
     </article>
 
 
-    <!-- MARINE CLAY -->
+    <!-- MARINE CLAY COMPOSITES -->
 
     <article class="research-project">
 
@@ -778,10 +798,9 @@ main .project-title {
 </section>
 
 
-<!-- ================================================== -->
-<!-- PREVIOUS RESEARCH -->
-<!-- ================================================== -->
-
+<!-- ==================================================
+     PREVIOUS RESEARCH
+     ================================================== -->
 
 <section class="research-section"
          aria-labelledby="previous-research">
@@ -807,9 +826,10 @@ main .project-title {
     <p class="research-description">
       During my master's studies at Drexel University,
       my research focused on bio-inspired vascular
-      systems for self-healing concrete and architected
-      polymeric reinforcement for enhanced mechanical
-      performance.
+      systems for self-healing concrete. I also
+      contributed to collaborative research on
+      architected polymeric reinforcement for
+      enhanced mechanical performance.
     </p>
 
 
@@ -921,36 +941,32 @@ main .project-title {
 
       <article class="research-project">
 
-        <a href="project-reinforcement.html"
-           aria-label="View architected reinforcement research">
+        <div class="project-image">
 
-          <div class="project-image">
-
-            <div class="image-placeholder">
-              Architected Polymeric Reinforcement
-            </div>
-
-            <img src="images/reinforcement.jpg"
-                 alt="Lattice and hollow architected polymeric reinforcement"
-                 loading="lazy"
-                 onerror="this.remove()">
-
+          <div class="image-placeholder">
+            Architected Polymeric Reinforcement
           </div>
 
-        </a>
+          <img src="images/reinforcement.jpg"
+               alt="Lattice and hollow architected polymeric reinforcement"
+               loading="lazy"
+               onerror="this.remove()">
+
+        </div>
 
         <h4 class="project-title">
-
-          <a href="project-reinforcement.html">
-            Architected Polymeric Reinforcement
-          </a>
-
+          Architected Polymeric Reinforcement
         </h4>
 
+        <p class="project-status">
+          Collaborative Research
+        </p>
+
         <p class="project-description">
-          Lattice and hollow polymeric reinforcement
-          systems for improved flexural performance
-          of cementitious composites.
+          Contributed to a collaborative investigation
+          of lattice and hollow architected polymeric
+          reinforcement systems for improving the
+          flexural performance of cementitious composites.
         </p>
 
         <div class="project-links">
@@ -959,10 +975,6 @@ main .project-title {
              target="_blank"
              rel="noopener noreferrer">
             Construction and Building Materials (2025) ↗
-          </a>
-
-          <a href="project-reinforcement.html">
-            View Project →
           </a>
 
         </div>
@@ -974,7 +986,7 @@ main .project-title {
   </div>
 
 
-  <!-- NIST -->
+  <!-- NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY -->
 
   <div class="previous-research-block">
 
@@ -985,22 +997,30 @@ main .project-title {
 
     <p class="research-meta">
       National Institute of Standards and Technology
-      (NIST) | 2021
+      (NIST) | Research Co-op
     </p>
+
+    <p class="research-meta">
+      March 2021 – September 2021 |
+      Gaithersburg, Maryland
+    </p>
+
 
     <article class="horizontal-project">
 
-      <a href="project-building-energy.html"
-         aria-label="View building energy research">
+      <a href="https://airbarrier.org/nist-infiltration/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Watch NIST infiltration tutorial">
 
         <div class="project-image">
 
           <div class="image-placeholder">
-            Building Energy and Air Infiltration Modeling
+            Implementing NIST Infiltration Correlations
           </div>
 
           <img src="images/building-energy.jpg"
-               alt="Building energy and air infiltration modeling"
+               alt="NIST infiltration correlations video tutorial"
                loading="lazy"
                onerror="this.remove()">
 
@@ -1011,24 +1031,31 @@ main .project-title {
       <div>
 
         <h4 class="project-title">
-
-          <a href="project-building-energy.html">
-            Building Energy and Air Infiltration Modeling
-          </a>
-
+          Building Energy and Air Infiltration Modeling
         </h4>
 
         <p class="project-description">
-          During my research co-op at NIST, I conducted
-          computational research on building energy
-          performance, air infiltration, and ventilation
-          using MATLAB and EnergyPlus.
+          During my research co-op in the Indoor Air
+          Quality and Ventilation Group, I developed
+          and analyzed building airflow and energy models,
+          developed a MATLAB-based air infiltration
+          calculator, and produced a video tutorial
+          on implementing NIST infiltration correlations
+          in EnergyPlus.
         </p>
 
         <div class="project-links">
 
-          <a href="project-building-energy.html">
-            View Project →
+          <a href="https://airbarrier.org/nist-infiltration/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Video Tutorial: NIST Infiltration Correlations ↗
+          </a>
+
+          <a href="https://doi.org/10.6028/NIST.TN.2221-upd1"
+             target="_blank"
+             rel="noopener noreferrer">
+            Related NIST Technical Report (2023) ↗
           </a>
 
         </div>
@@ -1040,6 +1067,7 @@ main .project-title {
   </div>
 
 </section>
+
 
 </main>
 
