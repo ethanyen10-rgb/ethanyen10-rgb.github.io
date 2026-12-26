@@ -58,6 +58,16 @@ p { margin: 0 0 16px; }
 .university a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 .degree-description { font-size: 14px; line-height: 1.6; margin: 0; }
 .degree-description a { text-decoration: underline; text-underline-offset: 3px; }
+/* Featured articles */
+.featured-section { margin-top: 30px; padding-top: 23px; border-top: 1px solid var(--border); }
+.featured-intro { margin-bottom: 18px; }
+.featured-article { margin: 0 0 20px; }
+.featured-article + .featured-article { padding-top: 18px; border-top: 1px solid var(--border); }
+.featured-article:last-child { margin-bottom: 0; }
+.featured-title { font-size: 17px; font-weight: 600; line-height: 1.45; margin: 0 0 5px; }
+.featured-meta { color: var(--muted); font-size: 14px; line-height: 1.5; margin: 0 0 7px; }
+.featured-description { font-size: 15px; line-height: 1.65; margin: 0 0 5px; }
+.featured-link { font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
 /* Profile and contact links */
 .profile-image { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 42%; background: #f4f4f4; margin-bottom: 20px; }
 .profile-name { font-size: 25px; font-weight: 500; color: var(--cardinal); margin: 0 0 8px; }
@@ -122,7 +132,7 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
         <p>Hi! I'm Ethan Yen, a Ph.D. candidate in the <a href="https://cee.usc.edu/" target="_blank" rel="noopener noreferrer">Sonny Astani Department of Civil and Environmental Engineering</a> at the <a href="https://www.usc.edu/" target="_blank" rel="noopener noreferrer">University of Southern California (USC)</a>, under the supervision of Professor Bora Gencturk. My research focuses on the development of advanced cementitious materials for underground energy recovery, automated construction through 3D concrete printing, and sustainable construction.</p>
         <p>Prior to joining USC, I conducted research at the <a href="https://www.nist.gov/" target="_blank" rel="noopener noreferrer">National Institute of Standards and Technology (NIST)</a>, focusing on building energy performance, air infiltration, and ventilation. I also gained industry experience in structural engineering and building enclosure technologies at <a href="https://www.ewingcole.com/" target="_blank" rel="noopener noreferrer">EwingCole</a> and <a href="https://www.sgh.com/" target="_blank" rel="noopener noreferrer">Simpson Gumpertz &amp; Heger (SGH)</a>, respectively. I am also an Engineer-in-Training (EIT) in California.</p>
         <p>My long-term interests include engineering innovation, technology commercialization, and real estate development, with the goal of leveraging advanced materials and emerging technologies to create a more innovative, sustainable, and accessible built environment.</p>
-        <p>Outside of research and engineering, I enjoy traveling, working out, rowing, trying new foods, and spending time with family and friends. I also enjoy making videos and documenting my life. Visit my <a href="personal.html">Personal page</a> to learn more.</p>
+        <p>Outside of my professional pursuits, I enjoy staying active, traveling, and documenting my life through video. Learn more on my <a href="personal.html">Personal page</a>.</p>
       </section>
       <section class="education-section">
         <h2>Education</h2>
@@ -158,6 +168,22 @@ footer { border-top: 1px solid var(--border); background: #fafafa; padding: 20px
           </div>
           <p class="university"><a href="https://drexel.edu/" target="_blank" rel="noopener noreferrer">Drexel University</a></p>
           <p class="degree-description">Emphasis on integrated architectural and engineering design, architectural design studios, structural systems, and building performance.</p>
+        </article>
+      </section>
+      <section class="featured-section" aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Featured Articles</h2>
+        <p class="featured-intro">A look into my academic journey, professional experiences, and aspirations through articles published by Drexel University's College of Engineering.</p>
+        <article class="featured-article">
+          <h3 class="featured-title"><a href="https://drexel.edu/engineering/news-events/news/archive/2024/May/graduating-senior-harnesses-power-of-research-to-make-impact/" target="_blank" rel="noopener noreferrer">Graduating Senior Harnesses the Power of Research and Innovation to Make an Impact</a></h3>
+          <p class="featured-meta">Drexel University | May 24, 2024</p>
+          <p class="featured-description">My background in construction, journey into engineering research, and aspirations to advance the built environment through innovation.</p>
+          <a class="featured-link" href="https://drexel.edu/engineering/news-events/news/archive/2024/May/graduating-senior-harnesses-power-of-research-to-make-impact/" target="_blank" rel="noopener noreferrer">Read Article &rarr;</a>
+        </article>
+        <article class="featured-article">
+          <h3 class="featured-title"><a href="https://drexel.edu/engineering/news-events/news/archive/2023/August/building-on-learning/" target="_blank" rel="noopener noreferrer">Dispatches from co-op: Building on Learning, Ethan Yen's Co-Op Experience</a></h3>
+          <p class="featured-meta">Drexel University | August 15, 2023</p>
+          <p class="featured-description">My engineering co-op experiences at NIST, Simpson Gumpertz &amp; Heger, and EwingCole, and their role in shaping my professional development.</p>
+          <a class="featured-link" href="https://drexel.edu/engineering/news-events/news/archive/2023/August/building-on-learning/" target="_blank" rel="noopener noreferrer">Read Article &rarr;</a>
         </article>
       </section>
     </div>
