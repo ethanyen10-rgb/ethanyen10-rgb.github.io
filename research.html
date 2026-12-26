@@ -9,23 +9,21 @@
 
 <title>Research | Ethan Yen</title>
 
-<meta name="description" content="Research by Ethan Yen on advanced cementitious materials, subsurface infrastructure, geothermal energy, and 3D concrete printing.">
+<meta name="description" content="Research on advanced cementitious materials, underground energy infrastructure, underwater 3D concrete printing, sustainable construction, and self-healing concrete by Ethan Yen.">
 
 <link rel="stylesheet" href="style.css">
 
 <style>
 
-/* ==================================================
-   RESEARCH PAGE STYLING
-   ================================================== */
+/* GENERAL RESEARCH SECTIONS */
 
 .research-section {
-  margin-bottom: 36px;
+  margin-bottom: 40px;
 }
 
 .research-section + .research-section {
-  border-top: 1px solid #e0e0e0;
-  padding-top: 28px;
+  border-top: 1px solid #dedede;
+  padding-top: 30px;
 }
 
 main .section-heading {
@@ -33,7 +31,9 @@ main .section-heading {
   font-size: 29px;
   font-weight: 500;
   line-height: 1.3;
-  margin: 0 0 18px;
+  margin: 0 0 22px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dedede;
 }
 
 main .research-title {
@@ -41,89 +41,122 @@ main .research-title {
   font-size: 23px;
   font-weight: 600;
   line-height: 1.4;
-  margin: 0 0 5px;
+  margin: 0 0 8px;
 }
 
 .research-meta {
   color: #666;
   font-size: 14px;
-  margin: 0 0 12px;
-}
-
-.research-description {
-  line-height: 1.75;
   margin: 0 0 18px;
 }
 
-/* Sponsored research */
+.research-description {
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0 0 20px;
+}
+
+
+/* RESEARCH SUBGROUPS */
+
+.research-subgroup {
+  margin-top: 25px;
+}
+
+.research-subgroup + .research-subgroup {
+  border-top: 1px solid #dedede;
+  padding-top: 25px;
+  margin-top: 28px;
+}
+
+main .subgroup-heading {
+  color: #800000;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 14px;
+}
+
+.subgroup-description {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+
+
+/* SPONSORED RESEARCH BOXES */
 
 .sponsor-box {
-  background: #f6f6f6;
-  border-left: 3px solid var(--cardinal, #800000);
-  padding: 15px 19px;
-  margin: 18px 0 24px;
+  background: #f5f5f5;
+  border-left: 3px solid #800000;
+  padding: 18px 21px;
+  margin: 0 0 23px;
 }
 
-.sponsor-label {
-  color: var(--cardinal, #800000);
+main .sponsor-title {
+  color: #800000;
+  font-size: 17px;
   font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+
+.sponsor-project {
+  color: #292929;
   font-size: 16px;
-  margin: 0 0 6px;
-}
-
-.sponsor-title {
-  color: #333;
   font-weight: 600;
-  line-height: 1.55;
-  margin: 0 0 6px;
+  line-height: 1.6;
+  margin: 0 0 8px;
 }
 
-.sponsor-funding {
+.sponsor-description {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0 0 8px;
+}
+
+.sponsor-meta {
   color: #666;
   font-size: 14px;
-  margin: 6px 0;
+  line-height: 1.6;
+  margin: 0 0 10px;
 }
 
-.sponsor-box p {
-  margin: 7px 0;
-  line-height: 1.65;
-}
-
-.sponsor-box a {
-  color: var(--cardinal, #800000);
+.sponsor-link {
+  color: #800000;
   font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-/* Research project layout */
+
+/* RESEARCH PROJECT GRID */
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  margin: 20px 0;
-}
-
-.project-grid.two-columns {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
 }
 
-.research-project {
+.project-card {
   min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
+
+
+/* PROJECT IMAGES */
 
 .project-image {
   width: 100%;
   aspect-ratio: 16 / 10;
-  background: #f0f0f0;
-  border: 1px solid #e2e2e2;
+  background: #efefef;
+  border: 1px solid #dedede;
   overflow: hidden;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 12px;
   box-sizing: border-box;
 }
 
@@ -136,19 +169,39 @@ main .research-title {
   display: block;
 }
 
+/* Preserve complete scientific diagrams */
+
+.project-image.technical-image {
+  background: #ffffff;
+}
+
+.project-image.technical-image img {
+  object-fit: contain;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
 .image-placeholder {
   color: #888;
-  text-align: center;
   font-size: 13px;
-  padding: 18px;
+  line-height: 1.5;
+  text-align: center;
+  padding: 15px;
+}
+
+
+/* PROJECT TEXT */
+
+.project-content {
+  padding-top: 12px;
 }
 
 main .project-title {
-  color: var(--cardinal, #800000);
+  color: #800000;
   font-size: 17px;
   font-weight: 600;
-  line-height: 1.45;
-  margin: 0 0 7px;
+  line-height: 1.5;
+  margin: 0 0 8px;
 }
 
 .project-title a {
@@ -161,130 +214,101 @@ main .project-title {
 }
 
 .project-description {
-  color: #444;
   font-size: 15px;
-  line-height: 1.65;
-  margin: 0 0 8px;
+  line-height: 1.7;
+  margin: 0 0 10px;
 }
 
 .project-status {
   color: #666;
   font-size: 13px;
   line-height: 1.6;
-  margin: 6px 0;
+  margin: 0 0 10px;
 }
 
 .project-links {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 5px;
-  margin-top: 9px;
+  gap: 7px;
 }
 
 .project-links a {
-  color: var(--cardinal, #800000);
+  color: #800000;
   font-size: 14px;
+  line-height: 1.5;
   text-decoration: underline;
   text-underline-offset: 3px;
-  overflow-wrap: anywhere;
 }
 
-.project-links a:hover,
-.sponsor-box a:hover {
-  color: #a00000;
-}
 
-/* Horizontal project layout */
+/* HORIZONTAL PROJECT LAYOUT */
 
 .horizontal-project {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
-  gap: 24px;
   align-items: start;
-  margin: 20px 0;
+  gap: 24px;
+}
+
+.horizontal-project .project-content {
+  padding-top: 0;
 }
 
 .horizontal-project .project-image {
-  margin: 0;
+  aspect-ratio: 16 / 10;
 }
 
-.internal-divider {
-  border: 0;
-  border-top: 1px solid #e0e0e0;
-  margin: 24px 0;
-}
 
-/* Review article */
+/* RESPONSIVE DESIGN */
 
-.related-review {
-  border-top: 1px solid #e0e0e0;
-  padding-top: 16px;
-  margin-top: 24px;
-}
+@media (max-width: 800px) {
 
-.related-review h4 {
-  color: #333;
-  font-size: 16px;
-  font-weight: 600;
-  margin: 0 0 7px;
-}
-
-.related-review p {
-  font-size: 15px;
-  line-height: 1.65;
-  margin: 5px 0;
-}
-
-.related-review .project-status {
-  font-size: 13px;
-}
-
-/* Previous research */
-
-.previous-research-block + .previous-research-block {
-  border-top: 1px solid #e0e0e0;
-  margin-top: 30px;
-  padding-top: 26px;
-}
-
-/* Responsive layout */
-
-@media (max-width: 850px) {
-
-  .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .horizontal-project {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: 18px;
   }
 
-  main .research-title {
-    font-size: 21px;
+  .project-grid {
+    gap: 20px;
   }
 
 }
 
 @media (max-width: 600px) {
 
-  .project-grid,
-  .project-grid.two-columns,
-  .horizontal-project {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
   main .section-heading {
-    font-size: 26px;
+    font-size: 25px;
   }
 
   main .research-title {
     font-size: 20px;
   }
 
+  main .subgroup-heading {
+    font-size: 18px;
+  }
+
+  .project-grid,
+  .horizontal-project {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .horizontal-project .project-content {
+    padding-top: 0;
+  }
+
   .sponsor-box {
-    padding: 13px 15px;
+    padding: 15px 17px;
   }
 
   .research-section {
-    margin-bottom: 28px;
+    margin-bottom: 30px;
+  }
+
+  .research-section + .research-section {
+    padding-top: 24px;
   }
 
 }
@@ -299,9 +323,7 @@ main .project-title {
 <a class="skip" href="#main">Skip to content</a>
 
 
-<!-- ==================================================
-     WEBSITE HEADER
-     ================================================== -->
+<!-- WEBSITE HEADER -->
 
 <header>
 
@@ -319,6 +341,7 @@ main .project-title {
     </div>
 
   </div>
+
 
   <div class="nav-bar">
 
@@ -351,541 +374,143 @@ main .project-title {
      ================================================== -->
 
 <section class="research-section"
-         aria-labelledby="current-research">
+         aria-labelledby="current-heading">
 
-  <h1 class="section-heading" id="current-research">
+  <h2 class="section-heading" id="current-heading">
     Current Research
-  </h1>
-
-  <h2 class="research-title">
-    Ultra-High-Durability Cementitious Materials
-    for Subsurface Infrastructure
   </h2>
 
+  <h3 class="research-title">
+    Ultra-High-Durability Cementitious Materials
+    for Subsurface Infrastructure
+  </h3>
+
   <p class="research-meta">
-    University of Southern California | 2024–Present
+    University of Southern California | 2024&ndash;Present
   </p>
 
   <p class="research-description">
-    My doctoral research focuses on engineering
+    My doctoral research focuses on the development of
     ultra-high-durability cementitious materials for
-    extreme subsurface environments. Building upon
-    my research on oil and gas well integrity and
-    sealing, my current work focuses on advanced
-    cementitious materials for geothermal energy
+    extreme subsurface environments, with applications
+    in oil and gas well sealing and geothermal energy
     infrastructure.
   </p>
 
 
-  <!-- DOE ARPA-E SUPERHOT -->
+  <!-- ONGOING GEOTHERMAL RESEARCH -->
 
-  <div class="sponsor-box">
+  <div class="research-subgroup">
 
-    <div class="sponsor-label">
-      U.S. Department of Energy (DOE):
-      ARPA-E SUPERHOT
-    </div>
+    <h4 class="subgroup-heading">
+      Ongoing Research: Geothermal Energy
+    </h4>
 
-    <div class="sponsor-title">
-      Thermally Adaptive, Corrosion-Resistant Composite
-      Casing System for Supercritical Geothermal Wells
-    </div>
 
-    <div class="sponsor-funding">
-      $3 million announced USC project value
-    </div>
-
-    <a href="https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/superhot"
-       target="_blank"
-       rel="noopener noreferrer">
-      Program Overview ↗
-    </a>
-
-  </div>
-
-
-  <div class="project-grid">
-
-
-    <!-- GEOTHERMAL WELLS -->
-
-    <article class="research-project">
-
-      <div class="project-image">
-
-        <div class="image-placeholder">
-          Geothermal Research
-        </div>
-
-        <img src="images/geothermal.jpg"
-             alt="Geothermal well infrastructure"
-             loading="lazy"
-             onerror="this.remove()">
-
-      </div>
-
-      <h3 class="project-title">
-        Advanced Cementitious Materials for
-        Geothermal Wells
-      </h3>
-
-      <p class="project-description">
-        Material development for extreme thermal,
-        mechanical, and chemical conditions in
-        geothermal wells.
-      </p>
-
-      <p class="project-status">
-        <em>Research in progress</em>
-      </p>
-
-    </article>
-
-
-    <!-- UHD CEMENT MORTAR PLUGS -->
-
-    <article class="research-project">
-
-      <a href="project-wellbore.html"
-         aria-label="View cement mortar plug research">
-
-        <div class="project-image">
-
-          <div class="image-placeholder">
-            Ultra-High-Durability Cement Mortar Plugs
-          </div>
-
-          <img src="images/wellbore.jpg"
-               alt="Ultra-high-durability cement mortar plug specimens"
-               loading="lazy"
-               onerror="this.remove()">
-
-        </div>
-
-      </a>
-
-      <h3 class="project-title">
-
-        <a href="project-wellbore.html">
-          Ultra-High-Durability Cement Mortar Plugs
-        </a>
-
-      </h3>
-
-      <p class="project-description">
-        Development and experimental evaluation of
-        advanced cementitious materials for permanent
-        oil and gas well sealing.
-      </p>
-
-      <div class="project-links">
-
-        <a href="https://doi.org/10.1016/j.cemconcomp.2025.106417"
-           target="_blank"
-           rel="noopener noreferrer">
-          Cement and Concrete Composites (2026) ↗
-        </a>
-
-        <a href="project-wellbore.html">
-          View Project →
-        </a>
-
-      </div>
-
-    </article>
-
-
-    <!-- GAS TRANSPORT AND INTERFACIAL SEALING -->
-
-    <article class="research-project">
-
-      <a href="project-gas-transport.html"
-         aria-label="View gas transport research">
-
-        <div class="project-image">
-
-          <div class="image-placeholder">
-            Gas Transport and Interfacial Sealing
-          </div>
-
-          <img src="images/gas-transport.jpg"
-               alt="Gas transport and interfacial sealing experiments"
-               loading="lazy"
-               onerror="this.remove()">
-
-        </div>
-
-      </a>
-
-      <h3 class="project-title">
-
-        <a href="project-gas-transport.html">
-          Gas Transport and Interfacial Sealing
-        </a>
-
-      </h3>
-
-      <p class="project-description">
-        Investigation of gas migration and critical
-        leakage pathways across cementitious
-        materials and wellbore interfaces.
-      </p>
-
-      <p class="project-status">
-        Society of Petroleum Engineers (SPE) |
-        Under review
-      </p>
-
-      <div class="project-links">
-
-        <a href="project-gas-transport.html">
-          View Project →
-        </a>
-
-      </div>
-
-    </article>
-
-  </div>
-
-</section>
-
-
-<!-- ==================================================
-     ADDITIONAL RESEARCH
-     ================================================== -->
-
-<section class="research-section"
-         aria-labelledby="additional-research">
-
-  <h2 class="section-heading" id="additional-research">
-    Additional Research
-  </h2>
-
-  <h3 class="research-title">
-    3D Concrete Printing and Sustainable
-    Construction Materials
-  </h3>
-
-  <p class="research-meta">
-    University of Southern California | 2024–2026
-  </p>
-
-  <p class="research-description">
-    My research in automated construction has focused
-    on advanced cementitious materials for underwater
-    3D printing, local resource utilization, and
-    sustainable construction in extreme environments.
-  </p>
-
-
-  <!-- DARPA TRENTON -->
-
-  <div class="sponsor-box">
-
-    <div class="sponsor-label">
-      U.S. Department of Defense (DoD):
-      DARPA Trenton
-    </div>
-
-    <p>
-      I led experimental materials research at USC
-      on the development of low-binder cementitious
-      composites incorporating locally available
-      marine sediments for underwater construction.
-    </p>
-
-    <div class="sponsor-funding">
-      USC research activities completed
-    </div>
-
-    <a href="https://www.darpa.mil/research/programs/trenton"
-       target="_blank"
-       rel="noopener noreferrer">
-      Program Overview ↗
-    </a>
-
-  </div>
-
-
-  <div class="project-grid two-columns">
-
-
-    <!-- MARINE SAND COMPOSITES -->
-
-    <article class="research-project">
-
-      <a href="project-marine-sand.html"
-         aria-label="View marine sand composites research">
-
-        <div class="project-image">
-
-          <div class="image-placeholder">
-            Low-Binder Marine Sand Composites
-          </div>
-
-          <img src="images/marine-sand.jpg"
-               alt="Low-binder marine sand-based cementitious composites"
-               loading="lazy"
-               onerror="this.remove()">
-
-        </div>
-
-      </a>
-
-      <h4 class="project-title">
-
-        <a href="project-marine-sand.html">
-          Low-Binder Marine Sand-Based
-          Cementitious Composites
-        </a>
-
-      </h4>
-
-      <p class="project-description">
-        Utilization of locally available marine sand
-        for low-binder underwater 3D concrete printing.
-      </p>
-
-      <p class="project-status">
-        <em>Materials and Structures</em> | Accepted
-      </p>
-
-      <div class="project-links">
-
-        <a href="project-marine-sand.html">
-          View Project →
-        </a>
-
-      </div>
-
-    </article>
-
-
-    <!-- MARINE CLAY COMPOSITES -->
-
-    <article class="research-project">
-
-      <a href="project-clay-aggregates.html"
-         aria-label="View marine clay composites research">
-
-        <div class="project-image">
-
-          <div class="image-placeholder">
-            Low-Binder Marine Clay Composites
-          </div>
-
-          <img src="images/clay-aggregates.jpg"
-               alt="Marine clay-based cementitious composites"
-               loading="lazy"
-               onerror="this.remove()">
-
-        </div>
-
-      </a>
-
-      <h4 class="project-title">
-
-        <a href="project-clay-aggregates.html">
-          Low-Binder Marine Clay-Based
-          Cementitious Composites
-        </a>
-
-      </h4>
-
-      <p class="project-description">
-        Development of advanced material processing
-        approaches for local clay utilization and
-        binder reduction in underwater construction.
-      </p>
-
-      <p class="project-status">
-        <em>Applied Clay Science</em> | Under review
-      </p>
-
-      <div class="project-links">
-
-        <a href="project-clay-aggregates.html">
-          View Project →
-        </a>
-
-      </div>
-
-    </article>
-
-  </div>
-
-
-  <hr class="internal-divider">
-
-
-  <!-- HIGH-STRENGTH UNDERWATER CONCRETE -->
-
-  <article class="horizontal-project">
-
-    <a href="project-high-strength-printing.html"
-       aria-label="View high-strength underwater printing research">
-
-      <div class="project-image">
-
-        <div class="image-placeholder">
-          High-Strength Underwater 3D Concrete Printing
-        </div>
-
-        <img src="images/high-strength-printing.jpg"
-             alt="Underwater 3D printing of high-strength concrete"
-             loading="lazy"
-             onerror="this.remove()">
-
-      </div>
-
-    </a>
-
-    <div>
-
-      <h4 class="project-title">
-
-        <a href="project-high-strength-printing.html">
-          Underwater 3D Printing of High-Strength Concrete
-        </a>
-
-      </h4>
-
-      <p class="project-description">
-        Investigation of printability, mechanical
-        performance, and microstructural characteristics
-        of underwater-printed high-strength concrete.
-      </p>
-
-      <p class="project-status">
-        Manuscript in preparation
-      </p>
-
-      <div class="project-links">
-
-        <a href="project-high-strength-printing.html">
-          View Project →
-        </a>
-
-      </div>
-
-    </div>
-
-  </article>
-
-
-  <!-- RELATED REVIEW ARTICLE -->
-
-  <div class="related-review">
-
-    <h4>Related Review Article</h4>
-
-    <p>
-      A Review of Underwater 3D Concrete Printing:
-      Materials, Processes, Performance, and
-      Future Directions.
-    </p>
-
-    <p class="project-status">
-      <em>
-        International Journal of Concrete Structures
-        and Materials
-      </em> | Under review
-    </p>
-
-  </div>
-
-</section>
-
-
-<!-- ==================================================
-     PREVIOUS RESEARCH
-     ================================================== -->
-
-<section class="research-section"
-         aria-labelledby="previous-research">
-
-  <h2 class="section-heading" id="previous-research">
-    Previous Research
-  </h2>
-
-
-  <!-- DREXEL UNIVERSITY -->
-
-  <div class="previous-research-block">
-
-    <h3 class="research-title">
-      Multifunctional and Self-Healing
-      Cementitious Composites
-    </h3>
-
-    <p class="research-meta">
-      Drexel University | 2023–2024
-    </p>
-
-    <p class="research-description">
-      During my master's studies at Drexel University,
-      my research focused on bio-inspired vascular
-      systems for self-healing concrete. I also
-      contributed to collaborative research on
-      architected polymeric reinforcement for
-      enhanced mechanical performance.
-    </p>
-
-
-    <!-- DARPA BRACE -->
+    <!-- ARPA-E SUPERHOT -->
 
     <div class="sponsor-box">
 
-      <div class="sponsor-label">
-        U.S. Department of Defense (DoD):
-        DARPA BRACE
-      </div>
+      <h5 class="sponsor-title">
+        U.S. Department of Energy (DOE): ARPA-E SUPERHOT
+      </h5>
 
-      <div class="sponsor-title">
-        Reinforced Concrete Repair by an Evolving
-        Visualized Internal Vascular Ecosystem
-        (RC-REVIVE)
-      </div>
-
-      <div class="sponsor-funding">
-        $10 million multi-institutional research
-        project led by the University of Colorado Boulder
-      </div>
-
-      <p>
-        Contributed to the development and evaluation
-        of bio-inspired vascular delivery systems
-        for self-healing concrete.
+      <p class="sponsor-project">
+        Thermally Adaptive, Corrosion-Resistant Composite
+        Casing System for Supercritical Geothermal Wells
       </p>
 
-      <a href="https://www.colorado.edu/ceae/2023/08/01/10m-department-defense-project-self-repairing-concrete-inspired-human-vascular-systems"
+      <p class="sponsor-meta">
+        $3 million announced USC project value
+      </p>
+
+      <a class="sponsor-link"
+         href="https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/superhot"
          target="_blank"
          rel="noopener noreferrer">
-        Project Overview ↗
+
+        Program Overview &#8599;
+
       </a>
 
     </div>
 
 
-    <div class="project-grid two-columns">
+    <!-- GEOTHERMAL MATERIALS PROJECT -->
+
+    <article class="horizontal-project">
+
+      <div class="project-image">
+
+        <span class="image-placeholder">
+          Geothermal Research
+        </span>
+
+        <img src="images/geothermal.jpg"
+             alt="Conceptual illustration of geothermal well infrastructure"
+             loading="lazy"
+             onerror="this.remove()">
+
+      </div>
 
 
-      <!-- SELF-HEALING CONCRETE -->
+      <div class="project-content">
 
-      <article class="research-project">
+        <h5 class="project-title">
+          Advanced Cementitious Materials for Geothermal Wells
+        </h5>
 
-        <a href="project-self-healing.html"
-           aria-label="View self-healing concrete research">
+        <p class="project-description">
+          Development of advanced cementitious materials
+          for extreme thermal, mechanical, and chemical
+          conditions in geothermal wells.
+        </p>
+
+        <p class="project-status">
+          <em>Research in progress</em>
+        </p>
+
+      </div>
+
+    </article>
+
+  </div>
+
+
+  <!-- FOUNDATIONAL OIL AND GAS RESEARCH -->
+
+  <div class="research-subgroup">
+
+    <h4 class="subgroup-heading">
+      Foundational Research: Oil and Gas Well Integrity
+    </h4>
+
+    <p class="subgroup-description">
+      My earlier doctoral research on oil and gas well
+      sealing established a material foundation for my
+      ongoing investigations of cementitious materials
+      in extreme subsurface environments.
+    </p>
+
+
+    <div class="project-grid">
+
+
+      <!-- UHD-CMP WELL PLUG -->
+
+      <article class="project-card">
+
+        <a href="project-wellbore.html"
+           aria-label="View ultra-high-durability cement mortar plug project">
 
           <div class="project-image">
 
-            <div class="image-placeholder">
-              Vascularized Self-Healing Concrete
-            </div>
+            <span class="image-placeholder">
+              Ultra-High-Durability Cement Mortar Plugs
+            </span>
 
-            <img src="images/self-healing.jpg"
-                 alt="Bio-inspired vascular networks for self-healing concrete"
+            <img src="images/wellbore.jpg"
+                 alt="Ultra-high-durability cement mortar plug research"
                  loading="lazy"
                  onerror="this.remove()">
 
@@ -893,19 +518,498 @@ main .project-title {
 
         </a>
 
-        <h4 class="project-title">
+
+        <div class="project-content">
+
+          <h5 class="project-title">
+
+            <a href="project-wellbore.html">
+              Ultra-High-Durability Cement Mortar Plugs
+            </a>
+
+          </h5>
+
+          <p class="project-description">
+            Development and experimental evaluation of
+            advanced cementitious materials for permanent
+            oil and gas well sealing.
+          </p>
+
+          <div class="project-links">
+
+            <a href="https://doi.org/10.1016/j.cemconcomp.2025.106417"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              Cement and Concrete Composites (2026) &#8599;
+
+            </a>
+
+            <a href="project-wellbore.html">
+              View Project &rarr;
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- GAS TRANSPORT -->
+
+      <article class="project-card">
+
+        <a href="project-gas-transport.html"
+           aria-label="View gas transport and interfacial sealing project">
+
+          <div class="project-image technical-image">
+
+            <span class="image-placeholder">
+              Gas Transport and Interfacial Sealing
+            </span>
+
+            <img src="images/gas-transport.jpg"
+                 alt="Gas transport and wellbore leakage pathway investigation"
+                 loading="lazy"
+                 onerror="this.remove()">
+
+          </div>
+
+        </a>
+
+
+        <div class="project-content">
+
+          <h5 class="project-title">
+
+            <a href="project-gas-transport.html">
+              Gas Transport and Interfacial Sealing
+            </a>
+
+          </h5>
+
+          <p class="project-description">
+            Investigation of gas migration and critical
+            leakage pathways across cementitious materials
+            and wellbore interfaces.
+          </p>
+
+          <p class="project-status">
+            Society of Petroleum Engineers (SPE) | Under review
+          </p>
+
+          <div class="project-links">
+
+            <a href="project-gas-transport.html">
+              View Project &rarr;
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     ADDITIONAL RESEARCH
+     ================================================== -->
+
+<section class="research-section"
+         aria-labelledby="additional-heading">
+
+  <h2 class="section-heading" id="additional-heading">
+    Additional Research
+  </h2>
+
+  <h3 class="research-title">
+    3D Concrete Printing and Sustainable Construction Materials
+  </h3>
+
+  <p class="research-meta">
+    University of Southern California | 2024&ndash;2026
+  </p>
+
+  <p class="research-description">
+    My research in automated construction has focused
+    on underwater 3D concrete printing, local resource
+    utilization, and sustainable construction in
+    extreme environments.
+  </p>
+
+
+  <!-- DARPA TRENTON RESEARCH -->
+
+  <div class="research-subgroup">
+
+    <div class="sponsor-box">
+
+      <h4 class="sponsor-title">
+        U.S. Department of Defense (DoD): DARPA Trenton
+      </h4>
+
+      <p class="sponsor-description">
+        I led experimental materials research at USC
+        on the development of low-binder cementitious
+        composites incorporating locally available
+        marine sediments for underwater construction.
+      </p>
+
+      <p class="sponsor-meta">
+        USC research activities completed
+      </p>
+
+      <a class="sponsor-link"
+         href="https://www.darpa.mil/research/programs/trenton"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        Program Overview &#8599;
+
+      </a>
+
+    </div>
+
+
+    <div class="project-grid">
+
+
+      <!-- MARINE SAND -->
+
+      <article class="project-card">
+
+        <a href="project-marine-sand.html"
+           aria-label="View marine sand cementitious composites project">
+
+          <div class="project-image">
+
+            <span class="image-placeholder">
+              Low-Binder Marine Sand Composites
+            </span>
+
+            <img src="images/marine-sand.jpg"
+                 alt="Marine sand-based cementitious composites for underwater construction"
+                 loading="lazy"
+                 onerror="this.remove()">
+
+          </div>
+
+        </a>
+
+
+        <div class="project-content">
+
+          <h5 class="project-title">
+
+            <a href="project-marine-sand.html">
+              Low-Binder Marine Sand-Based Cementitious Composites
+            </a>
+
+          </h5>
+
+          <p class="project-description">
+            Utilization of locally available marine
+            sand for low-binder underwater 3D
+            concrete printing.
+          </p>
+
+          <p class="project-status">
+            <em>Materials and Structures</em> | Accepted
+          </p>
+
+          <div class="project-links">
+
+            <a href="project-marine-sand.html">
+              View Project &rarr;
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- MARINE CLAY -->
+
+      <article class="project-card">
+
+        <a href="project-clay-aggregates.html"
+           aria-label="View marine clay cementitious composites project">
+
+          <div class="project-image">
+
+            <span class="image-placeholder">
+              Low-Binder Marine Clay Composites
+            </span>
+
+            <img src="images/clay-aggregates.jpg"
+                 alt="Marine clay-based cementitious composites for underwater construction"
+                 loading="lazy"
+                 onerror="this.remove()">
+
+          </div>
+
+        </a>
+
+
+        <div class="project-content">
+
+          <h5 class="project-title">
+
+            <a href="project-clay-aggregates.html">
+              Low-Binder Marine Clay-Based Cementitious Composites
+            </a>
+
+          </h5>
+
+          <p class="project-description">
+            Development of advanced material processing
+            approaches for local clay utilization and
+            binder reduction in underwater construction.
+          </p>
+
+          <p class="project-status">
+            <em>Applied Clay Science</em> | Under review
+          </p>
+
+          <div class="project-links">
+
+            <a href="project-clay-aggregates.html">
+              View Project &rarr;
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+
+  <!-- COMPLEMENTARY UNDERWATER PRINTING RESEARCH -->
+
+  <div class="research-subgroup">
+
+    <h4 class="subgroup-heading">
+      Complementary Research in Underwater 3D Concrete Printing
+    </h4>
+
+
+    <div class="project-grid">
+
+
+      <!-- HIGH-STRENGTH UNDERWATER CONCRETE -->
+
+      <article class="project-card">
+
+        <a href="project-high-strength-printing.html"
+           aria-label="View underwater printing of high-strength concrete project">
+
+          <div class="project-image">
+
+            <span class="image-placeholder">
+              Underwater 3D Printing of High-Strength Concrete
+            </span>
+
+            <img src="images/high-strength-printing.jpg"
+                 alt="Underwater 3D printing of high-strength concrete"
+                 loading="lazy"
+                 onerror="this.remove()">
+
+          </div>
+
+        </a>
+
+
+        <div class="project-content">
+
+          <h5 class="project-title">
+
+            <a href="project-high-strength-printing.html">
+              Underwater 3D Printing of High-Strength Concrete
+            </a>
+
+          </h5>
+
+          <p class="project-description">
+            Investigation of printability, mechanical
+            performance, and microstructural characteristics
+            of underwater-printed high-strength concrete.
+          </p>
+
+          <p class="project-status">
+            Manuscript in preparation
+          </p>
+
+          <div class="project-links">
+
+            <a href="project-high-strength-printing.html">
+              View Project &rarr;
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- UNDERWATER PRINTING REVIEW -->
+
+      <article class="project-card">
+
+        <div class="project-image technical-image">
+
+          <span class="image-placeholder">
+            Underwater 3D Concrete Printing Review
+          </span>
+
+          <img src="images/underwater-printing-review.jpg"
+               alt="Illustration of underwater 3D concrete printing technologies"
+               loading="lazy"
+               onerror="this.remove()">
+
+        </div>
+
+
+        <div class="project-content">
+
+          <h5 class="project-title">
+            A Review of Underwater 3D Concrete Printing
+          </h5>
+
+          <p class="project-description">
+            Review of materials, printing processes,
+            performance, technical challenges, and
+            future research directions.
+          </p>
+
+          <p class="project-status">
+            <em>International Journal of Concrete
+            Structures and Materials</em> | Under review
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- ==================================================
+     PREVIOUS RESEARCH
+     DREXEL UNIVERSITY
+     ================================================== -->
+
+<section class="research-section"
+         aria-labelledby="previous-heading">
+
+  <h2 class="section-heading" id="previous-heading">
+    Previous Research
+  </h2>
+
+  <h3 class="research-title">
+    Multifunctional and Self-Healing Cementitious Composites
+  </h3>
+
+  <p class="research-meta">
+    Drexel University | 2023&ndash;2024
+  </p>
+
+  <p class="research-description">
+    My master's research focused on bio-inspired
+    vascular systems for self-healing concrete,
+    alongside collaborative research on architected
+    polymeric reinforcement.
+  </p>
+
+
+  <!-- DARPA BRACE RESEARCH -->
+
+  <div class="research-subgroup">
+
+    <div class="sponsor-box">
+
+      <h4 class="sponsor-title">
+        U.S. Department of Defense (DoD): DARPA BRACE
+      </h4>
+
+      <p class="sponsor-project">
+        Reinforced Concrete Repair by an Evolving
+        Visualized Internal Vascular Ecosystem (RC-REVIVE)
+      </p>
+
+      <p class="sponsor-meta">
+        $10 million multi-institutional research project
+        led by the University of Colorado Boulder
+      </p>
+
+      <a class="sponsor-link"
+         href="https://www.colorado.edu/ceae/2023/08/01/10m-department-defense-project-self-repairing-concrete-inspired-human-vascular-systems"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        Project Overview &#8599;
+
+      </a>
+
+    </div>
+
+
+    <!-- VASCULARIZED SELF-HEALING CONCRETE -->
+
+    <article class="horizontal-project">
+
+      <a href="project-self-healing.html"
+         aria-label="View vascularized self-healing cementitious composites project">
+
+        <div class="project-image">
+
+          <span class="image-placeholder">
+            Vascularized Self-Healing Concrete
+          </span>
+
+          <img src="images/self-healing.jpg"
+               alt="Bio-inspired vascular networks in cementitious composites"
+               loading="lazy"
+               onerror="this.remove()">
+
+        </div>
+
+      </a>
+
+
+      <div class="project-content">
+
+        <h5 class="project-title">
 
           <a href="project-self-healing.html">
-            Vascularized Self-Healing
-            Cementitious Composites
+            Vascularized Self-Healing Cementitious Composites
           </a>
 
-        </h4>
+        </h5>
 
         <p class="project-description">
-          Bio-inspired vascular networks for targeted
-          delivery of functional and healing agents
-          into cracked concrete.
+          Development and evaluation of bio-inspired
+          vascular networks for targeted delivery of
+          functional and healing agents into cracked concrete.
         </p>
 
         <div class="project-links">
@@ -913,54 +1017,70 @@ main .project-title {
           <a href="https://doi.org/10.1016/j.conbuildmat.2024.138419"
              target="_blank"
              rel="noopener noreferrer">
-            Construction and Building Materials (2024) ↗
+
+            Construction and Building Materials (2024) &#8599;
+
           </a>
 
           <a href="https://doi.org/10.1617/s11527-026-03135-z"
              target="_blank"
              rel="noopener noreferrer">
-            Materials and Structures (2026) ↗
+
+            Materials and Structures (2026) &#8599;
+
           </a>
 
           <a href="https://doi.org/10.17918/00010650"
              target="_blank"
              rel="noopener noreferrer">
-            Master's Thesis (2024) ↗
+
+            Master's Thesis (2024) &#8599;
+
           </a>
 
           <a href="project-self-healing.html">
-            View Project →
+            View Project &rarr;
           </a>
 
         </div>
 
-      </article>
+      </div>
+
+    </article>
+
+  </div>
 
 
-      <!-- ARCHITECTED POLYMERIC REINFORCEMENT -->
+  <!-- COLLABORATIVE RESEARCH -->
 
-      <article class="research-project">
+  <div class="research-subgroup">
 
-        <div class="project-image">
+    <h4 class="subgroup-heading">
+      Collaborative Research
+    </h4>
 
-          <div class="image-placeholder">
-            Architected Polymeric Reinforcement
-          </div>
 
-          <img src="images/reinforcement.jpg"
-               alt="Lattice and hollow architected polymeric reinforcement"
-               loading="lazy"
-               onerror="this.remove()">
+    <article class="horizontal-project">
 
-        </div>
+      <div class="project-image technical-image">
 
-        <h4 class="project-title">
+        <span class="image-placeholder">
           Architected Polymeric Reinforcement
-        </h4>
+        </span>
 
-        <p class="project-status">
-          Collaborative Research
-        </p>
+        <img src="images/reinforcement.jpg"
+             alt="Lattice and hollow architected polymeric reinforcement systems"
+             loading="lazy"
+             onerror="this.remove()">
+
+      </div>
+
+
+      <div class="project-content">
+
+        <h5 class="project-title">
+          Architected Polymeric Reinforcement
+        </h5>
 
         <p class="project-description">
           Contributed to a collaborative investigation
@@ -974,88 +1094,9 @@ main .project-title {
           <a href="https://doi.org/10.1016/j.conbuildmat.2025.142124"
              target="_blank"
              rel="noopener noreferrer">
-            Construction and Building Materials (2025) ↗
-          </a>
 
-        </div>
+            Construction and Building Materials (2025) &#8599;
 
-      </article>
-
-    </div>
-
-  </div>
-
-
-  <!-- NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY -->
-
-  <div class="previous-research-block">
-
-    <h3 class="research-title">
-      Building Energy and Indoor Environmental
-      Performance
-    </h3>
-
-    <p class="research-meta">
-      National Institute of Standards and Technology
-      (NIST) | Research Co-op
-    </p>
-
-    <p class="research-meta">
-      March 2021 – September 2021 |
-      Gaithersburg, Maryland
-    </p>
-
-
-    <article class="horizontal-project">
-
-      <a href="https://airbarrier.org/nist-infiltration/"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="Watch NIST infiltration tutorial">
-
-        <div class="project-image">
-
-          <div class="image-placeholder">
-            Implementing NIST Infiltration Correlations
-          </div>
-
-          <img src="images/building-energy.jpg"
-               alt="NIST infiltration correlations video tutorial"
-               loading="lazy"
-               onerror="this.remove()">
-
-        </div>
-
-      </a>
-
-      <div>
-
-        <h4 class="project-title">
-          Building Energy and Air Infiltration Modeling
-        </h4>
-
-        <p class="project-description">
-          During my research co-op in the Indoor Air
-          Quality and Ventilation Group, I developed
-          and analyzed building airflow and energy models,
-          developed a MATLAB-based air infiltration
-          calculator, and produced a video tutorial
-          on implementing NIST infiltration correlations
-          in EnergyPlus.
-        </p>
-
-        <div class="project-links">
-
-          <a href="https://airbarrier.org/nist-infiltration/"
-             target="_blank"
-             rel="noopener noreferrer">
-            Video Tutorial: NIST Infiltration Correlations ↗
-          </a>
-
-          <a href="https://doi.org/10.6028/NIST.TN.2221-upd1"
-             target="_blank"
-             rel="noopener noreferrer">
-            Related NIST Technical Report (2023) ↗
           </a>
 
         </div>
@@ -1069,11 +1110,101 @@ main .project-title {
 </section>
 
 
+
+<!-- ==================================================
+     PREVIOUS RESEARCH
+     NIST
+     ================================================== -->
+
+<section class="research-section"
+         aria-labelledby="nist-heading">
+
+  <h3 class="research-title" id="nist-heading">
+    Building Energy and Indoor Environmental Performance
+  </h3>
+
+  <p class="research-meta">
+    National Institute of Standards and Technology (NIST)
+    | Research Co-op
+  </p>
+
+  <p class="research-meta">
+    March 2021 &ndash; September 2021
+    | Gaithersburg, Maryland
+  </p>
+
+
+  <article class="horizontal-project">
+
+    <a href="https://airbarrier.org/nist-infiltration/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="View NIST air infiltration video tutorial">
+
+      <div class="project-image">
+
+        <span class="image-placeholder">
+          Building Energy and Air Infiltration Modeling
+        </span>
+
+        <img src="images/building-energy.jpg"
+             alt="NIST building energy and air infiltration modeling tutorial"
+             loading="lazy"
+             onerror="this.remove()">
+
+      </div>
+
+    </a>
+
+
+    <div class="project-content">
+
+      <h4 class="project-title">
+        Building Energy and Air Infiltration Modeling
+      </h4>
+
+      <p class="project-description">
+        During my research co-op in the Indoor Air
+        Quality and Ventilation Group, I developed and
+        analyzed building airflow and energy models,
+        developed a MATLAB-based air infiltration
+        calculator, and produced a video tutorial on
+        implementing NIST infiltration correlations
+        in EnergyPlus.
+      </p>
+
+      <div class="project-links">
+
+        <a href="https://airbarrier.org/nist-infiltration/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          Video Tutorial &#8599;
+
+        </a>
+
+        <a href="https://doi.org/10.6028/NIST.TN.2221-upd1"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          Related NIST Technical Report (2023) &#8599;
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </article>
+
+</section>
+
+
 </main>
 
 
 <footer>
-  © 2026 Ethan Yen. All rights reserved.
+  &copy; 2026 Ethan Yen. All rights reserved.
 </footer>
 
 
