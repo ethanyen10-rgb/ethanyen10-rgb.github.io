@@ -14,6 +14,8 @@
 
 <style>
 
+/* HOMEPAGE LAYOUT */
+
 .home-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 245px;
@@ -38,6 +40,9 @@ main .section-heading {
   margin: 0 0 20px;
 }
 
+
+/* ABOUT */
+
 .about-text {
   font-size: 16px;
   line-height: 1.8;
@@ -49,6 +54,7 @@ main .section-heading {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
 
 /* EDUCATION */
 
@@ -87,12 +93,39 @@ main .degree-title {
   margin: 0 0 5px;
 }
 
+.degree-university a {
+  color: #800000;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.degree-concentration {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 3px 0;
+}
+
+.degree-focus {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 4px 0 0;
+}
+
 .dissertation-title {
   color: #555;
   font-size: 14px;
   line-height: 1.7;
   margin: 7px 0 0;
 }
+
+.dissertation-title a {
+  color: #800000;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 
 /* FEATURED ARTICLES */
 
@@ -141,6 +174,7 @@ main .article-title {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
 
 /* PROFILE SIDEBAR */
 
@@ -210,6 +244,7 @@ main .contact-heading {
   flex-shrink: 0;
 }
 
+
 /* RESPONSIVE DESIGN */
 
 @media (max-width: 800px) {
@@ -251,6 +286,7 @@ main .contact-heading {
 </style>
 
 </head>
+
 
 <body>
 
@@ -302,6 +338,8 @@ main .contact-heading {
 </header>
 
 
+<!-- MAIN CONTENT -->
+
 <main class="container" id="main">
 
   <div class="home-layout">
@@ -320,9 +358,14 @@ main .contact-heading {
 
         <p class="about-text">
           Hi! I'm Ethan Yen, a Ph.D. candidate in the
-          Sonny Astani Department of Civil and Environmental
-          Engineering at the University of Southern California
-          (USC), under the supervision of Professor Bora Gencturk.
+          <a href="https://cee.usc.edu/"
+             target="_blank"
+             rel="noopener noreferrer">Sonny Astani Department of Civil and Environmental Engineering</a>
+          at the
+          <a href="https://www.usc.edu/"
+             target="_blank"
+             rel="noopener noreferrer">University of Southern California (USC)</a>,
+          under the supervision of Professor Bora Gencturk.
           My research focuses on the development of advanced
           cementitious materials for underground energy recovery,
           automated construction through 3D concrete printing,
@@ -330,19 +373,42 @@ main .contact-heading {
         </p>
 
         <p class="about-text">
-          Prior to USC, I completed my undergraduate and
-          master's studies at Drexel University and gained
-          professional engineering and research experience
-          at the National Institute of Standards and
-          Technology (NIST), EwingCole, and Simpson Gumpertz
-          &amp; Heger (SGH). I am also a certified
-          Engineer-in-Training (EIT) in California.
+          Prior to joining USC, I completed my undergraduate and
+          master's studies at
+          <a href="https://drexel.edu/"
+             target="_blank"
+             rel="noopener noreferrer">Drexel University</a>,
+          where I developed a multidisciplinary foundation in
+          integrated building design and structural engineering.
+          My academic background encompasses architectural design,
+          building systems, structural analysis, and the
+          application of computational design and modeling tools
+          throughout the building design process.
         </p>
 
         <p class="about-text">
-          My long-term interests include engineering
-          innovation, technology commercialization,
-          and real estate development.
+          I also gained professional experience at the
+          <a href="https://www.nist.gov/"
+             target="_blank"
+             rel="noopener noreferrer">National Institute of Standards and Technology (NIST)</a>,
+          <a href="https://www.ewingcole.com/"
+             target="_blank"
+             rel="noopener noreferrer">EwingCole</a>,
+          and
+          <a href="https://www.sgh.com/"
+             target="_blank"
+             rel="noopener noreferrer">Simpson Gumpertz &amp; Heger (SGH)</a>,
+          working in building energy research, structural
+          engineering, and building enclosure technologies.
+          I am an Engineer-in-Training (EIT) in California.
+        </p>
+
+        <p class="about-text">
+          My long-term interests include engineering innovation,
+          technology commercialization, and real estate development,
+          with the goal of leveraging advanced materials and
+          emerging technologies to create a more innovative,
+          sustainable, and accessible built environment.
         </p>
 
         <p class="about-text">
@@ -365,7 +431,7 @@ main .contact-heading {
         </h2>
 
 
-        <!-- PHD -->
+        <!-- PHD CIVIL ENGINEERING -->
 
         <article class="education-entry">
 
@@ -382,19 +448,25 @@ main .contact-heading {
           </div>
 
           <p class="degree-university">
-            University of Southern California
+            <a href="https://www.usc.edu/"
+               target="_blank"
+               rel="noopener noreferrer">
+              University of Southern California
+            </a>
           </p>
 
           <p class="dissertation-title">
-            <strong>Dissertation:</strong>
-            Development of Ultra-High-Durability Cementitious
-            Composites for Underground Energy Recovery Applications
+            <strong>Dissertation Topic:</strong>
+            <em>
+              Development of Ultra-High-Durability Cementitious
+              Composites for Underground Energy Recovery Applications
+            </em>
           </p>
 
         </article>
 
 
-        <!-- MS MECHANICAL -->
+        <!-- MS MECHANICAL ENGINEERING -->
 
         <article class="education-entry">
 
@@ -411,13 +483,28 @@ main .contact-heading {
           </div>
 
           <p class="degree-university">
-            University of Southern California
+            <a href="https://www.usc.edu/"
+               target="_blank"
+               rel="noopener noreferrer">
+              University of Southern California
+            </a>
+          </p>
+
+          <p class="degree-concentration">
+            General Track
+          </p>
+
+          <p class="degree-focus">
+            <strong>Academic Focus:</strong>
+            Finite element analysis, computational mechanics,
+            experimental mechanics, materials science,
+            and advanced engineering analysis.
           </p>
 
         </article>
 
 
-        <!-- MS CIVIL -->
+        <!-- MS CIVIL ENGINEERING -->
 
         <article class="education-entry">
 
@@ -434,13 +521,45 @@ main .contact-heading {
           </div>
 
           <p class="degree-university">
-            Drexel University
+            <a href="https://drexel.edu/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Drexel University
+            </a>
+          </p>
+
+          <p class="degree-concentration">
+            Structural Engineering Concentration
+          </p>
+
+          <p class="degree-focus">
+            <strong>Academic Focus:</strong>
+            Structural dynamics, advanced structural analysis,
+            steel design, and infrastructure condition assessment.
+          </p>
+
+          <p class="dissertation-title">
+
+            <strong>Thesis:</strong>
+
+            <a href="https://doi.org/10.17918/00010650"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              <em>
+                Development of Advanced Vascular Delivery
+                Techniques to Transport Bio-Functional Agents
+                in Cracked Concrete for Self-healing Applications
+              </em>
+
+            </a>
+
           </p>
 
         </article>
 
 
-        <!-- BS ARCHITECTURAL -->
+        <!-- BS ARCHITECTURAL ENGINEERING -->
 
         <article class="education-entry">
 
@@ -457,7 +576,19 @@ main .contact-heading {
           </div>
 
           <p class="degree-university">
-            Drexel University
+            <a href="https://drexel.edu/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Drexel University
+            </a>
+          </p>
+
+          <p class="degree-focus">
+            <strong>Academic Focus:</strong>
+            Architectural design studios, integrated building
+            design, structural systems, mechanical and electrical
+            building systems, intelligent building technologies,
+            and building energy performance.
           </p>
 
         </article>
@@ -727,9 +858,13 @@ main .contact-heading {
 </main>
 
 
+<!-- WEBSITE FOOTER -->
+
 <footer>
   &copy; 2026 Ethan Yen. All rights reserved.
 </footer>
 
+
 </body>
+
 </html>
