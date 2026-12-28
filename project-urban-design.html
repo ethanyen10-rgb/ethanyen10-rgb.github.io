@@ -1,20 +1,648 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Responsive Urban Environment | Ethan Yen</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">Skip to content</a><header>
-<div class="header-hero">
-<div class="container header-content">
-<h1 class="site-name">Ethan Yen</h1>
-<p class="site-subtitle">Ph.D. Candidate in Civil Engineering<br/>Engineer-in-Training (EIT)</p>
-</div>
-</div>
-<div class="nav-bar">
-<nav aria-label="Main navigation" class="container">
-<a href="index.html">Home</a>
-<a href="research.html">Research</a>
-<a href="publications.html">Publications &amp; Patents</a>
-<a aria-current="page" class="active" href="experience.html">Experience</a>
-<a href="cv.html">CV</a>
-</nav>
-</div>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Responsive Urban Environments | Ethan Yen</title>
+
+  <meta name="description" content="International urban design project exploring adaptive reuse, public accessibility, and ecological regeneration along the Gerenzone River in Lecco, Italy.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    /* GENERAL PROJECT STYLING */
+
+    .urban-page {
+      color: #292929;
+    }
+
+    .urban-page a {
+      color: #800000;
+      text-underline-offset: 3px;
+    }
+
+    .urban-back {
+      display: inline-block;
+      font-size: 14px;
+      margin: 0 0 17px;
+    }
+
+    .urban-page .urban-title {
+      color: #292929;
+      font-size: 29px;
+      font-weight: 600;
+      line-height: 1.3;
+      margin: 0 0 8px;
+    }
+
+    .urban-type {
+      color: #800000;
+      font-size: 17px;
+      line-height: 1.6;
+      margin: 0 0 4px;
+    }
+
+    .urban-meta {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.65;
+      margin: 0 0 24px;
+    }
+
+
+    /* CONTENT SECTIONS */
+
+    .urban-section {
+      margin: 0 0 32px;
+    }
+
+    .urban-page .urban-heading {
+      color: #800000;
+      font-size: 23px;
+      font-weight: 500;
+      line-height: 1.4;
+      margin: 0 0 15px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #dedede;
+    }
+
+    .urban-section p {
+      font-size: 16px;
+      line-height: 1.75;
+      margin: 0 0 12px;
+    }
+
+
+    /* PROJECT IMAGES */
+
+    .urban-figure {
+      max-width: 900px;
+      min-width: 0;
+      margin: 22px auto;
+    }
+
+    .urban-figure a {
+      display: block;
+    }
+
+    .urban-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      box-sizing: border-box;
+      border: 1px solid #dedede;
+      cursor: zoom-in;
+    }
+
+    .urban-figure figcaption {
+      color: #666;
+      font-size: 13px;
+      line-height: 1.6;
+      text-align: center;
+      margin: 9px 0 0;
+    }
+
+    .urban-hero {
+      max-width: 100%;
+      margin: 0 0 32px;
+    }
+
+    .urban-existing {
+      max-width: 850px;
+    }
+
+
+    /* PROJECT DESIGN OBJECTIVES */
+
+    .urban-themes {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: 22px 0;
+      padding: 15px 0;
+      border-top: 1px solid #dedede;
+      border-bottom: 1px solid #dedede;
+    }
+
+    .urban-themes > div {
+      text-align: center;
+      padding: 8px 12px;
+      min-width: 0;
+    }
+
+    .urban-themes > div + div {
+      border-left: 1px solid #dedede;
+    }
+
+    .urban-themes strong {
+      display: block;
+      color: #800000;
+      font-size: 18px;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+
+    .urban-themes small {
+      display: block;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+
+    /* LANDSCAPE DESIGN LAYOUT */
+
+    .urban-landscape {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .urban-landscape .urban-figure {
+      margin: 0;
+    }
+
+    .urban-section .urban-note {
+      font-size: 13px;
+      color: #666;
+    }
+
+
+    /* PROJECT CREDITS */
+
+    .urban-credits {
+      background: #f7f7f7;
+      border-left: 3px solid #800000;
+      padding: 17px 20px;
+    }
+
+    .urban-credits p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0 0 7px;
+    }
+
+    .urban-credits p:last-child {
+      margin-bottom: 0;
+    }
+
+
+    /* RESPONSIVE DESIGN */
+
+    @media (max-width: 700px) {
+
+      .urban-page .urban-title {
+        font-size: 25px;
+      }
+
+      .urban-page .urban-heading {
+        font-size: 21px;
+      }
+
+      .urban-landscape {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+    }
+
+    @media (max-width: 520px) {
+
+      .urban-themes {
+        grid-template-columns: 1fr;
+        padding: 0;
+      }
+
+      .urban-themes > div {
+        padding: 14px 8px;
+      }
+
+      .urban-themes > div + div {
+        border-left: 0;
+        border-top: 1px solid #dedede;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+
+<!-- WEBSITE HEADER -->
+
+<header>
+
+  <div class="header-hero">
+
+    <div class="container header-content">
+
+      <h1 class="site-name">Ethan Yen</h1>
+
+      <p class="site-subtitle">
+        Ph.D. Candidate in Civil Engineering<br>
+        Engineer-in-Training (EIT)
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- NAVIGATION -->
+
+  <div class="nav-bar">
+
+    <nav aria-label="Main navigation" class="container">
+
+      <a href="index.html">Home</a>
+
+      <a href="research.html">Research</a>
+
+      <a href="publications.html">Publications</a>
+
+      <a href="experience.html"
+         class="active"
+         aria-current="location">Experience</a>
+
+      <a href="personal.html">Personal</a>
+
+    </nav>
+
+  </div>
+
 </header>
-<main class="container" id="main"><article class="project-detail narrow"><a class="back" href="experience.html">← Back to Experience</a><h1>Responsive Urban Environment</h1><p class="meta">Politecnico di Milano · Study abroad · 2022</p><div class="project-photo large"><span>Urban design and riverfront study</span><img alt="Urban design and riverfront study" loading="lazy" onerror="this.style.display='none'" src="images/urban-design.jpg"/></div><h2>Overview</h2><p>During an intensive study abroad program, Ethan studied the revitalization of a green space along the Gerenzone river in Lecco, Italy. The project explored opportunities to improve public access while preserving ecological conditions.</p><h2>Scope of work</h2><p>Community engagement, accessibility, landscape and ecological sustainability.</p></article></main>
-<footer>© 2026 Ethan Yen. All rights reserved.</footer></body></html>
+
+
+<!-- MAIN PROJECT PAGE -->
+
+<main class="container urban-page" id="main">
+
+  <a class="urban-back"
+     href="experience.html#design-heading">
+    &larr; Back to Experience
+  </a>
+
+  <h2 class="urban-title">
+    Responsive Urban Environments
+  </h2>
+
+  <p class="urban-type">
+    Ecological Transition: Green Space
+    Revitalization Along the Gerenzone
+  </p>
+
+  <p class="urban-meta">
+    International Design Project |
+    <a href="https://www.polimi.it/en/"
+       target="_blank"
+       rel="noopener noreferrer">Politecnico di Milano</a>
+    | September 2022 | Lecco, Italy
+  </p>
+
+
+  <!-- MAIN PROJECT RENDERING -->
+
+  <figure class="urban-figure urban-hero">
+
+    <a href="images/urban-design.jpg"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      <img src="images/urban-design.jpg"
+           alt="Proposed riverside park and community gateway in Lecco, Italy">
+
+    </a>
+
+    <figcaption>
+      Proposed riverside park and adaptive reuse
+      of the former industrial building.
+    </figcaption>
+
+  </figure>
+
+
+  <!-- PROJECT OVERVIEW -->
+
+  <section class="urban-section"
+           aria-labelledby="overview-heading">
+
+    <h3 class="urban-heading" id="overview-heading">
+      Project Overview
+    </h3>
+
+    <p>
+      Completed through the Responsive Urban Environments
+      international academic collaboration between Drexel
+      University and
+      <a href="https://www.polimi.it/en/"
+         target="_blank"
+         rel="noopener noreferrer">Politecnico di Milano</a>,
+      this project explored the regeneration of Parco di
+      Via Tirabagia, an underutilized green space along
+      the Gerenzone River in Lecco, Italy.
+      Our multidisciplinary team proposed an integrated
+      approach to adaptive reuse, accessible public space,
+      and ecological regeneration to reconnect the park
+      with its surrounding community.
+    </p>
+
+    <div class="urban-themes">
+
+      <div>
+
+        <strong>Adaptive Reuse</strong>
+
+        <small>
+          Transform industrial heritage
+        </small>
+
+      </div>
+
+      <div>
+
+        <strong>Public Accessibility</strong>
+
+        <small>
+          Reconnect neighborhoods and the river
+        </small>
+
+      </div>
+
+      <div>
+
+        <strong>Ecological Regeneration</strong>
+
+        <small>
+          Support biodiversity and community well-being
+        </small>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SITE ANALYSIS -->
+
+  <section class="urban-section"
+           aria-labelledby="site-heading">
+
+    <h3 class="urban-heading" id="site-heading">
+      Site Analysis &amp; Existing Conditions
+    </h3>
+
+    <p>
+      Site visits revealed a secluded park surrounded
+      by mixed-use buildings, with limited public access,
+      disconnected pathways, aging seating, and an
+      abandoned steel galvanizing plant. Despite its
+      riverside setting, the park lacked inviting
+      entrances and opportunities for community interaction.
+    </p>
+
+    <figure class="urban-figure urban-existing">
+
+      <a href="images/urban-existing.jpg"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <img src="images/urban-existing.jpg"
+             alt="Existing conditions at Parco di Via Tirabagia"
+             loading="lazy">
+
+      </a>
+
+      <figcaption>
+        Existing conditions at Parco di Via Tirabagia.
+        Photograph by Margaret Paratore.
+      </figcaption>
+
+    </figure>
+
+  </section>
+
+
+  <!-- ADAPTIVE REUSE AND ARCHITECTURAL DESIGN -->
+
+  <section class="urban-section"
+           aria-labelledby="architecture-heading">
+
+    <h3 class="urban-heading" id="architecture-heading">
+      Adaptive Reuse &amp; Architectural Design
+    </h3>
+
+    <p>
+      The proposed renovation transforms the former steel
+      galvanizing plant into a community gateway.
+      A triple-arch opening, inspired by traditional
+      Italian architecture, creates a recognizable
+      entrance connecting the building with the
+      surrounding landscape.
+    </p>
+
+    <p>
+      A broad stone staircase with an integrated ramp
+      improves accessibility, while the removal of
+      obsolete industrial tanks creates space for a
+      public patio. The ground floor would accommodate
+      a public passage, restrooms, and flexible
+      community spaces.
+    </p>
+
+    <p>
+      My contribution included developing the architectural
+      concept and exploring the relationship between
+      the building entrance, landscape, and accessible
+      circulation.
+    </p>
+
+    <figure class="urban-figure">
+
+      <a href="images/urban-gateway.jpg"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <img src="images/urban-gateway.jpg"
+             alt="Proposed triple-arch community gateway and accessible entrance"
+             loading="lazy">
+
+      </a>
+
+      <figcaption>
+        Proposed triple-arch community gateway,
+        modeled in SketchUp.
+      </figcaption>
+
+    </figure>
+
+  </section>
+
+
+  <!-- LANDSCAPE DESIGN AND ECOLOGICAL REGENERATION -->
+
+  <section class="urban-section"
+           aria-labelledby="landscape-heading">
+
+    <h3 class="urban-heading" id="landscape-heading">
+      Landscape Design &amp; Ecological Regeneration
+    </h3>
+
+    <div class="urban-landscape">
+
+      <div>
+
+        <p>
+          The landscape strategy retains the existing
+          terrain wherever feasible and extends the
+          stone pathway into a connected pedestrian
+          network with access toward the river.
+        </p>
+
+        <p>
+          Native planting, shaded picnic areas, seating,
+          bicycle parking, and low-level lighting support
+          everyday use by residents of different ages.
+          Repurposed industrial materials were proposed
+          for outdoor furniture, while natural planting
+          buffers help protect the river environment.
+        </p>
+
+        <p>
+          The design balances usable public space with
+          areas of less-managed vegetation to support
+          biodiversity.
+        </p>
+
+      </div>
+
+      <figure class="urban-figure">
+
+        <a href="images/urban-masterplan.jpg"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <img src="images/urban-masterplan.jpg"
+               alt="Aerial view of the proposed park layout and pedestrian circulation network"
+               loading="lazy">
+
+        </a>
+
+        <figcaption>
+          Proposed landscape layout and pedestrian
+          circulation network, modeled in SketchUp.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+  </section>
+
+
+  <!-- COMMUNITY AND SUSTAINABLE URBAN DEVELOPMENT -->
+
+  <section class="urban-section"
+           aria-labelledby="community-heading">
+
+    <h3 class="urban-heading" id="community-heading">
+      Community &amp; Sustainable Urban Development
+    </h3>
+
+    <p>
+      One potential use for the repurposed building
+      was an upper-level aquaponics farm combined with
+      a ground-floor farmers market. This concept
+      explored localized food production, environmental
+      education, and improved access to fresh produce
+      for nearby residents. The final program would
+      be determined with the community.
+    </p>
+
+    <p>
+      The project also explored applying similar
+      regeneration strategies to other disconnected
+      green spaces along the Gerenzone River, creating
+      a more accessible and ecologically connected
+      urban river corridor.
+    </p>
+
+    <p class="urban-note">
+      This project represents an academic urban design
+      proposal rather than a completed development.
+    </p>
+
+  </section>
+
+
+  <!-- PROJECT CREDITS -->
+
+  <section class="urban-section"
+           aria-labelledby="credits-heading">
+
+    <h3 class="urban-heading" id="credits-heading">
+      Project Credits
+    </h3>
+
+    <div class="urban-credits">
+
+      <p>
+        <strong>
+          Responsive Urban Environments | September 2022
+        </strong>
+      </p>
+
+      <p>
+        Drexel University &amp;
+        <a href="https://www.polimi.it/en/"
+           target="_blank"
+           rel="noopener noreferrer">Politecnico di Milano</a>
+      </p>
+
+      <p>
+        Program Faculty: Dr. Eugenia Victoria Ellis, AIA,
+        and Dr. Giuliana Iannaccone
+      </p>
+
+      <p>
+        Project Team: Nila Anand Geetha,
+        Hiba Abou Nassif, Margaret Paratore,
+        and <strong>Ethan Yen</strong>
+      </p>
+
+      <p>
+        Team affiliations: Drexel University,
+        Politecnico di Milano, and
+        Worcester Polytechnic Institute
+      </p>
+
+      <p>
+        Design Tools: SketchUp and architectural
+        hand sketching
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- WEBSITE FOOTER -->
+
+<footer>
+  &copy; 2026 Ethan Yen. All rights reserved.
+</footer>
+
+</body>
+
+</html>
