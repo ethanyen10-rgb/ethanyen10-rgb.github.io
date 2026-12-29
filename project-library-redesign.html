@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -117,38 +116,25 @@
       margin: 9px 0 0;
     }
 
-    .library-page .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-      margin: 22px 0;
-      align-items: start;
-    }
-
-    .library-page .grid figure {
-      margin: 0;
-    }
-
-    .library-page .grid img {
-      height: 500px;
-      max-height: 55vw;
-      object-fit: contain;
-      background: #fff;
+    .library-page figure.plan {
+      width: 100%;
+      max-width: 780px;
     }
 
     .library-page figure.technical {
-      max-width: 850px;
+      max-width: 1000px;
     }
 
-    .library-page figure.hvac-schematic {
-      max-width: 700px;
+    .library-page .design-part + .design-part {
+      border-top: 1px solid #dedede;
+      margin-top: 30px;
+      padding-top: 9px;
     }
 
-    .library-page figure.hvac-zoning {
-      max-width: 680px;
-      width: 100%;
+    .library-page .image-note {
+      color: #666;
+      font-size: 13px;
     }
-
 
     /* PROJECT HIGHLIGHTS */
 
@@ -194,53 +180,6 @@
     }
 
 
-    /* ENERGY PERFORMANCE CHART */
-
-    .library-energy {
-      border: 1px solid #dedede;
-      background: #fafafa;
-      padding: 20px;
-      margin: 20px 0;
-    }
-
-    .library-energy h4 {
-      margin: 0 0 4px;
-    }
-
-    .library-energy .energy-unit {
-      font-size: 13px;
-      color: #666;
-    }
-
-    .library-energy .energy-row {
-      display: grid;
-      grid-template-columns: 85px minmax(0,1fr) 55px;
-      gap: 12px;
-      align-items: center;
-      margin: 14px 0;
-      font-size: 14px;
-    }
-
-    .library-energy .energy-track {
-      height: 24px;
-      background: #e9e9e9;
-    }
-
-    .library-energy .energy-bar {
-      height: 100%;
-      background: #800000;
-    }
-
-    .library-energy .baseline {
-      background: #999;
-    }
-
-    .library-energy .energy-row strong {
-      text-align: right;
-      font-variant-numeric: tabular-nums;
-    }
-
-
     /* PROJECT CREDITS */
 
     .library-page .credit {
@@ -276,23 +215,17 @@
         font-size: 23px;
       }
 
-      .library-page .grid {
-        gap: 14px;
-      }
+
 
     }
 
     @media (max-width: 520px) {
 
-      .library-page .grid,
       .library-page .metrics {
         grid-template-columns: 1fr;
       }
 
-      .library-page .grid img {
-        height: auto;
-        max-height: none;
-      }
+
 
       .library-page .metrics {
         padding: 0;
@@ -307,15 +240,7 @@
         border-top: 1px solid #dedede;
       }
 
-      .library-energy {
-        padding: 14px;
-      }
 
-      .library-energy .energy-row {
-        grid-template-columns: 65px minmax(0,1fr) 45px;
-        gap: 7px;
-        font-size: 12px;
-      }
 
     }
 
@@ -388,566 +313,104 @@
 
 
   <!-- MAIN EXTERIOR RENDERING -->
-
-  <figure>
-
-    <a href="images/library-redesign.jpg"
-       target="_blank"
-       rel="noopener noreferrer">
-
-      <img src="images/library-redesign.jpg"
-           width="1672"
-           height="941"
-           alt="Proposed exterior of the W.W. Hagerty Library renovation">
-
-    </a>
-
-    <figcaption>
-      Conceptual exterior rendering of the proposed
-      W.W. Hagerty Library renovation.
-    </figcaption>
-
-  </figure>
-
+    <figure>
+      <a href="images/library-redesign.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size">
+        <img src="images/library-redesign.jpg" alt="Proposed exterior of the W.W. Hagerty Library renovation" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Conceptual exterior rendering of the proposed W.W. Hagerty Library renovation.</figcaption>
+    </figure>
 
   <!-- PROJECT OVERVIEW -->
-
-  <section class="library-section"
-           aria-labelledby="overview-heading">
-
-    <h3 id="overview-heading">
-      Project Overview
-    </h3>
-
-    <p>
-      This collaborative senior design project proposed a
-      comprehensive renovation of Drexel University's
-      W.W. Hagerty Library. Rather than replacing the building,
-      our team sought to retain the existing structure where
-      feasible while modernizing its architecture, structural
-      systems, mechanical equipment, and electrical
-      infrastructure. The objective was to transform the
-      library into a welcoming, multifunctional academic
-      and community hub.
-    </p>
-
-    <p>
-      My work within the collaborative project focused on
-      architectural, structural, and mechanical design.
-    </p>
-
+  <section class="library-section" aria-labelledby="overview-heading">
+    <h3 id="overview-heading">Project Overview</h3>
+    <p>Since opening in 1983, Drexel University's W.W. Hagerty Library has served as an important academic resource. However, its aging facilities, limited natural daylight, and conventional book-storage layouts no longer fully reflect the ways students study, collaborate, and socialize. Our senior design team identified declining student occupancy following the COVID-19 pandemic and the growing appeal of alternative study spaces as reasons to reconsider the library's role on campus.</p>
+    <p>Rather than demolishing and replacing the building, we proposed a comprehensive renovation that would preserve the existing structure wherever feasible, minimize campus disruption, and reduce the material and financial demands of redevelopment. The objective was to transform the library from a traditional book-centered facility into an inviting, adaptable academic and community hub, integrating individual and collaborative learning spaces, dining amenities, and modern building systems.</p>
+    <p>My contributions focused on architectural, structural, and mechanical design within the multidisciplinary team, with an emphasis on coordinating the architectural vision with the engineering requirements of the existing building.</p>
     <div class="metrics">
-
-      <div>
-        <strong>110,750 ft&sup2;</strong>
-        <small>Proposed building area</small>
-      </div>
-
-      <div>
-        <strong>4 Levels</strong>
-        <small>Basement and three above-ground levels</small>
-      </div>
-
-      <div>
-        <strong>~$30M</strong>
-        <small>Preliminary renovation and design estimate</small>
-      </div>
-
+      <div><strong>110,750 ft&sup2;</strong><small>Proposed building area</small></div>
+      <div><strong>4 Levels</strong><small>Basement and three above-ground levels</small></div>
+      <div><strong>~$30M</strong><small>Preliminary renovation and design estimate</small></div>
     </div>
-
   </section>
-
 
   <!-- ARCHITECTURAL DESIGN -->
+  <section class="library-section" aria-labelledby="architecture-heading">
+    <h3 id="architecture-heading">Renovation Strategy &amp; Architectural Design</h3>
+    <p>The design centers on two complementary strategies: improving the quality of interior space and making more of the existing floor area available to students. An Automated Library System (ALS) consolidates book storage and retrieval across multiple levels, allowing space previously occupied by conventional shelving to be repurposed for academic, social, and support functions. Restoration of the brick fa&ccedil;ades, additional windows, and architectural arches seeks to preserve the building's character while creating a more welcoming campus presence.</p>
+    <p class="image-note">Select any drawing or rendering to open it at full size.</p>
 
-  <section class="library-section"
-           aria-labelledby="architecture-heading">
-
-    <h3 id="architecture-heading">
-      Renovation Strategy &amp; Architectural Design
-    </h3>
-
-    <p>
-      The proposed renovation reconfigures the northeast
-      entrance, restores the brick fa&ccedil;ades, adds windows
-      and architectural arches, and introduces a large
-      S-shaped atrium beneath an enlarged skylight.
-      An Automated Library System (ALS) consolidates book
-      storage and retrieval, freeing space for study areas,
-      conference rooms, and new amenities.
-    </p>
-
-
-    <!-- LIBRARY ATRIUM -->
-
-    <figure>
-
-      <a href="images/library-atrium.jpg"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img src="images/library-atrium.jpg"
-             width="1672"
-             height="941"
-             alt="Proposed main entrance and S-shaped atrium"
-             loading="lazy">
-
+    <div class="design-part">
+      <h4>Main Level: Entrance, Atrium &amp; Learning Spaces</h4>
+      <p>The redesigned northeast entrance establishes a clearer and more inviting arrival sequence. A large S-shaped atrium extending through the three above-ground levels, together with an enlarged skylight, is intended to bring natural light deeper into the building and visually connect the floors. The main-level plan organizes open study areas around the central space, with private study rooms and support functions along the perimeter. Upper levels provide quieter study areas, conference rooms, archives, and dedicated law library facilities.</p>
+    <figure class="plan">
+      <a href="images/library-main-plan.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size">
+        <img src="images/library-main-plan.jpg" alt="Main-level architectural plan showing the angled entrance, open library space, study rooms and automated book storage" loading="lazy" decoding="async">
       </a>
-
-      <figcaption>
-        Conceptual rendering of the main entrance and atrium.
-      </figcaption>
-
+      <figcaption>Main-level architectural plan: entrance sequence, open learning spaces, and supporting functions.</figcaption>
     </figure>
-
-    <p class="note">
-      The architectural models were developed in Autodesk Revit.
-      The exterior, atrium, and food court renderings are
-      AI-enhanced conceptual visualizations based on the
-      original design.
-    </p>
-
-
-    <!-- SPATIAL ORGANIZATION -->
-
-    <h4>
-      Spatial Organization &amp; Floor Plans
-    </h4>
-
-    <p>
-      The basement is reimagined as a food court with six
-      vendor spaces, open dining, and supporting facilities.
-      The main level provides open and private study spaces,
-      while the upper levels accommodate quiet study, archives,
-      administration, and law library functions. The automated
-      storage system connects multiple levels and makes space
-      available for these new functions.
-    </p>
-
-
-    <!-- BASEMENT FOOD COURT -->
-
     <figure>
-
-      <a href="images/library-food-court.jpg"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img src="images/library-food-court.jpg"
-             width="1672"
-             height="941"
-             alt="Conceptual basement food court with six vendor counters and communal dining areas"
-             loading="lazy">
-
+      <a href="images/library-atrium.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size">
+        <img src="images/library-atrium.jpg" alt="Conceptual interior rendering of the proposed entrance and S-shaped atrium" loading="lazy" decoding="async">
       </a>
-
-      <figcaption>
-        Conceptual rendering of the proposed basement food
-        court and student gathering space.
-      </figcaption>
-
+      <figcaption>Conceptual rendering of the main entrance and atrium, illustrating the intended open, light-filled interior.</figcaption>
     </figure>
-
-
-    <!-- ARCHITECTURAL FLOOR PLANS -->
-
-    <div class="grid">
-
-      <figure>
-
-        <a href="images/library-basement-plan.jpg"
-           target="_blank"
-           rel="noopener noreferrer">
-
-          <img src="images/library-basement-plan.jpg"
-               width="1701"
-               height="1683"
-               alt="Lower-level architectural plan"
-               loading="lazy">
-
-        </a>
-
-        <figcaption>
-          Lower-level architectural plan.
-        </figcaption>
-
-      </figure>
-
-      <figure>
-
-        <a href="images/library-main-plan.jpg"
-           target="_blank"
-           rel="noopener noreferrer">
-
-          <img src="images/library-main-plan.jpg"
-               width="1701"
-               height="1863"
-               alt="Main-level architectural plan"
-               loading="lazy">
-
-        </a>
-
-        <figcaption>
-          Main-level architectural plan.
-        </figcaption>
-
-      </figure>
-
     </div>
 
+    <div class="design-part">
+      <h4>Lower Level: Food Court &amp; Community Space</h4>
+      <p>Reclaiming space through automated book storage also creates an opportunity to transform the basement into a food court with six vendor spaces, communal dining, and supporting facilities. A secondary entrance provides a route to the lower level, helping separate dining activity from quieter academic areas. The design aims to encourage students to spend more time in the library by accommodating informal collaboration, dining, and social interaction alongside its traditional academic functions.</p>
+    <figure class="plan">
+      <a href="images/library-basement-plan.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size">
+        <img src="images/library-basement-plan.jpg" alt="Lower-level architectural plan showing vendor spaces, open seating, automated storage and support rooms" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Lower-level architectural plan: vendor spaces arranged around communal seating, with service and mechanical areas.</figcaption>
+    </figure>
+    <figure>
+      <a href="images/library-food-court.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size">
+        <img src="images/library-food-court.jpg" alt="Conceptual interior views of the proposed basement food court and communal dining area" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Conceptual rendering of the proposed basement food court and student gathering space.</figcaption>
+    </figure>
+    </div>
   </section>
-
 
   <!-- STRUCTURAL ENGINEERING -->
-
-  <section class="library-section"
-           aria-labelledby="structure-heading">
-
-    <h3 id="structure-heading">
-      Structural Engineering &amp; Foundation Design
-    </h3>
-
-    <p>
-      The structural design concentrated on three major
-      interventions: the redesigned northeast entrance,
-      the enlarged central atrium, and the installation
-      of the Automated Library System. Existing reinforced
-      concrete framing was retained wherever feasible to
-      reduce demolition and material use.
-    </p>
-
-
-    <!-- ENTRANCE RENOVATION -->
-
-    <h4>
-      Entrance Renovation &amp; New Steel Framing
-    </h4>
-
-    <p>
-      The proposed 45-degree entrance required removal of
-      an existing corner column and modifications to the
-      building footprint. Two new steel columns supported
-      by isolated footings were introduced, together with
-      steel beams supporting a five-inch concrete slab on
-      metal decking. Preliminary connection design addressed
-      the transfer of shear forces between new steel beams
-      and existing concrete columns.
-    </p>
-
-
-    <!-- ATRIUM STRUCTURAL DESIGN -->
-
-    <h4>
-      Atrium &amp; Structural Modifications
-    </h4>
-
-    <p>
-      The enlarged skylight and atrium required selective
-      removal of existing concrete slabs at multiple levels.
-      New steel beams were proposed to support the modified
-      floor edges, connect existing structural elements, and
-      address changes to the load paths around the openings.
-      Preliminary gravity and lateral framing requirements
-      were evaluated, with final reinforcement and connection
-      design subject to further analysis.
-    </p>
-
-    <figure>
-
-      <a href="images/library-structural-framing.jpg"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img src="images/library-structural-framing.jpg"
-             width="1701"
-             height="1240"
-             alt="Second-level structural framing plan showing proposed steel framing and openings"
-             loading="lazy">
-
-      </a>
-
-      <figcaption>
-        Second-level structural framing plan showing
-        proposed steel framing and openings.
-      </figcaption>
-
-    </figure>
-
-
-    <!-- AUTOMATED LIBRARY SYSTEM FOUNDATION -->
-
-    <h4>
-      Automated Library System Foundation
-    </h4>
-
-    <p>
-      The concentrated storage loads associated with the
-      ALS exceeded the intended capacity of the existing
-      lightly reinforced basement slab. A new reinforced
-      concrete mat foundation was proposed to distribute
-      these loads. Preliminary footing and foundation
-      calculations were performed using Tekla Tedds, with
-      an assumed allowable soil bearing pressure of
-      2 ksf pending geotechnical verification.
-    </p>
-
+  <section class="library-section" aria-labelledby="structure-heading">
+    <h3 id="structure-heading">Structural Engineering &amp; Foundation Design</h3>
+    <p>The principal structural challenge was accommodating major architectural changes within an existing reinforced concrete building. Retaining the original framing where feasible reduced the need for demolition, while targeted steel framing and foundation modifications were proposed to establish suitable load paths around new openings and support the revised building functions.</p>
+    <h4>Entrance Renovation &amp; New Steel Framing</h4>
+    <p>Creating the angled northeast entrance required removing an existing corner column. Because the original concrete framing could not accommodate the proposed cantilever arrangement, two new steel columns on isolated footings were introduced to transfer loads to the foundation. New steel beams supporting a five-inch concrete slab on metal decking formed the modified floor area. Preliminary beam, column, footing, and connection checks evaluated the feasibility of integrating the new steel framing with the existing concrete structure.</p>
+    <h4>Atrium &amp; Structural Modifications</h4>
+    <p>Enlarging the skylight and creating the atrium required selective removal of existing floor slabs and framing. These changes alter gravity load paths and may affect the lateral stability of the surrounding structure. New steel beams were proposed to support the remaining slab edges, span between existing concrete columns, and restore continuity around the openings. Preliminary framing analysis informed member selection and identified areas requiring further connection and reinforcement design.</p>
     <figure class="technical">
-
-      <a href="images/library-als-foundation.jpg"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img src="images/library-als-foundation.jpg"
-             width="1701"
-             height="689"
-             alt="Proposed reinforced concrete mat foundation for the automated library system"
-             loading="lazy">
-
+      <a href="images/library-structural-framing.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size">
+        <img src="images/library-structural-framing.jpg" alt="Second-level structural framing plan showing steel members, atrium openings and modified northeast entrance" loading="lazy" decoding="async">
       </a>
-
-      <figcaption>
-        Proposed reinforced concrete mat foundation
-        for the Automated Library System.
-      </figcaption>
-
+      <figcaption>Second-level framing plan: proposed steel members around the entrance, atrium and automated library system openings.</figcaption>
     </figure>
-
+    <h4>Automated Library System Foundation</h4>
+    <p>Consolidating the book collection into an automated storage system concentrates significant loads within a relatively small footprint. The existing lightly reinforced basement slab was not intended to carry these demands. A reinforced concrete mat foundation was proposed to distribute the storage loads over a larger bearing area. Preliminary load estimates and footing checks were performed using hand calculations and Tekla Tedds, assuming an allowable soil bearing pressure of 2 ksf pending a site-specific geotechnical investigation.</p>
+    <figure class="technical">
+      <a href="images/library-als-foundation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size">
+        <img src="images/library-als-foundation.jpg" alt="Preliminary plan and section of the reinforced concrete mat foundation for the automated library system" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Proposed foundation layout and section for the Automated Library System.</figcaption>
+    </figure>
   </section>
-
 
   <!-- MECHANICAL AND ELECTRICAL SYSTEMS -->
-
-  <section class="library-section"
-           aria-labelledby="systems-heading">
-
-    <h3 id="systems-heading">
-      Mechanical, Electrical &amp; Environmental Systems
-    </h3>
-
-
-    <!-- HVAC DESIGN -->
-
-    <h4>
-      HVAC System Design
-    </h4>
-
-    <p>
-      The renovation proposed replacing the aging HVAC
-      system to accommodate the revised floor layouts,
-      increased ventilation requirements, and new food
-      service and automated storage functions. The proposed
-      system uses air-to-air heat pumps, split direct-expansion
-      (DX) air handling units with heat recovery, and variable
-      air volume (VAV) terminals. Supplementary electric
-      boiler heating was included for colder operating
-      conditions.
-    </p>
-
-    <figure class="hvac-schematic">
-
-      <a href="images/library-hvac-schematic.jpg"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img src="images/library-hvac-schematic.jpg"
-             width="1306"
-             height="966"
-             alt="Split DX air handling system with outdoor condensing unit, heat recovery, auxiliary boiler and VAV distribution"
-             loading="lazy">
-
-      </a>
-
-      <figcaption>
-        Split DX air handling system with variable air
-        volume distribution and supplementary heating.
-      </figcaption>
-
-    </figure>
-
-
-    <!-- THERMAL ZONING -->
-
-    <h4>
-      Thermal Zoning &amp; Load Analysis
-    </h4>
-
-    <p>
-      The library was divided into thermal zones according
-      to occupancy, space function, and ventilation
-      requirements. The basement distinguishes the cafeteria,
-      vendor spaces, mechanical rooms, and automated storage
-      area, while the upper levels separate open study areas,
-      offices, circulation, archives, and support spaces.
-    </p>
-
-    <p>
-      Outdoor air requirements were evaluated using
-      ASHRAE 62.1, and heating and cooling loads were
-      calculated using Carrier HAP. These analyses informed
-      preliminary selection of air handling units, rooftop
-      condensers, and VAV terminals to accommodate the
-      different demands of each zone.
-    </p>
-
-    <figure class="hvac-zoning">
-
-      <a href="images/library-hvac-zones.jpg"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img src="images/library-hvac-zones.jpg"
-             width="776"
-             height="895"
-             alt="Basement thermal zoning plan and outdoor air requirements"
-             loading="lazy">
-
-      </a>
-
-      <figcaption>
-        Representative basement thermal zoning plan
-        with outdoor air and exhaust requirements.
-      </figcaption>
-
-    </figure>
-
-
-    <!-- ELECTRICAL AND LIGHTING DESIGN -->
-
-    <h4>
-      Electrical &amp; Lighting Design
-    </h4>
-
-    <p>
-      Lighting design included the selection of
-      energy-efficient LED linear fixtures, troffers,
-      pendants, and exterior sconces according to the
-      function and visual requirements of each space.
-      Preliminary fixture quantities were calculated using
-      target illuminance levels, and lighting power densities
-      were compared with applicable design criteria.
-      Receptacle layouts were coordinated with study areas,
-      food vendors, offices, and equipment requirements.
-    </p>
-
-    <p>
-      The electrical assessment accounted for lighting,
-      receptacles, HVAC equipment, elevators, and the
-      Automated Library System. Under the team's preliminary
-      demand assumptions, the estimated service requirement
-      was approximately 1,174 A compared with the existing
-      1,600 A service rating. Two proposed 4 kW rooftop
-      solar tracking systems were also considered in the
-      annual electricity estimate.
-    </p>
-
+  <section class="library-section" aria-labelledby="systems-heading">
+    <h3 id="systems-heading">Mechanical, Electrical &amp; Environmental Systems</h3>
+    <h4>HVAC System Design</h4>
+    <p>The proposed architectural changes introduced different occupancy patterns, ventilation requirements, and heating and cooling loads. Given the age of the existing HVAC equipment and the extent of the necessary ductwork modifications, our team proposed a full system replacement rather than piecemeal refurbishment. Air-to-air heat pumps, split direct-expansion air handling units with heat recovery, and variable air volume terminals were selected to accommodate the different operating needs of the library. Supplementary electric boiler heating was considered for colder conditions.</p>
+    <h4>Thermal Zoning &amp; Load Analysis</h4>
+    <p>Thermal zones were organized according to occupancy and space function, distinguishing study and office areas from food service, archives, automated storage, and support spaces. Ventilation requirements were evaluated using ASHRAE 62.1, and Carrier HAP was used to calculate preliminary heating and cooling loads. These analyses informed equipment sizing and selection, allowing mechanical systems to be coordinated with the new layout while addressing occupant comfort, indoor air quality, and energy efficiency.</p>
+    <h4>Electrical &amp; Lighting Design</h4>
+    <p>The electrical design supported the increased variety of activities within the renovated library. Energy-efficient LED lighting and task-specific illuminance targets were coordinated with the proposed study areas, offices, circulation spaces, and food court. Receptacle layouts and preliminary electrical demand calculations considered the needs of occupants and the new building equipment. Our team also explored rooftop solar generation and the use of natural daylight to reduce reliance on purchased electricity and artificial lighting.</p>
+    <p class="note">The proposed systems and structural modifications represent preliminary academic design work. Further detailed engineering, geotechnical assessment, and code review would be required before construction.</p>
+    <h4>Design &amp; Analysis Tools</h4>
+    <p>Autodesk Revit &middot; Tekla Tedds &middot; Carrier HAP</p>
   </section>
-
-
-  <!-- PRELIMINARY DESIGN OUTCOMES -->
-
-  <section class="library-section"
-           aria-labelledby="outcomes-heading">
-
-    <h3 id="outcomes-heading">
-      Preliminary Design Outcomes
-    </h3>
-
-    <div class="metrics">
-
-      <div>
-        <strong>1,174 A</strong>
-        <small>Estimated electrical service demand</small>
-      </div>
-
-      <div>
-        <strong>1.76 GWh</strong>
-        <small>Estimated annual net electricity consumption</small>
-      </div>
-
-      <div>
-        <strong>~7%</strong>
-        <small>
-          Estimated reduction vs. 2021&ndash;2022
-          electricity records
-        </small>
-      </div>
-
-    </div>
-
-
-    <!-- ENERGY PERFORMANCE CHART -->
-
-    <div class="library-energy"
-         role="img"
-         aria-label="Historical annual electricity use: 1.894 million kilowatt-hours. Proposed annual net electricity estimate: 1.760 million kilowatt-hours.">
-
-      <h4>
-        Estimated Annual Electricity Consumption
-      </h4>
-
-      <p class="energy-unit">
-        Million kWh per year
-      </p>
-
-      <div class="energy-row">
-
-        <span>Existing</span>
-
-        <div class="energy-track">
-
-          <div class="energy-bar baseline"
-               style="width:94.7%">
-          </div>
-
-        </div>
-
-        <strong>1.894</strong>
-
-      </div>
-
-      <div class="energy-row">
-
-        <span>Proposed</span>
-
-        <div class="energy-track">
-
-          <div class="energy-bar"
-               style="width:88%">
-          </div>
-
-        </div>
-
-        <strong>1.760</strong>
-
-      </div>
-
-    </div>
-
-    <p class="note">
-      These figures represent preliminary academic design
-      estimates based on assumed demand, operating schedules,
-      and proposed solar generation, not measured
-      post-renovation performance. Further structural,
-      geotechnical, mechanical, electrical, daylighting,
-      and building enclosure design would be required
-      before construction.
-    </p>
-
-
-    <!-- SOFTWARE -->
-
-    <h4>
-      Design &amp; Analysis Tools
-    </h4>
-
-    <p>
-      Autodesk Revit &middot;
-      Tekla Tedds &middot;
-      Carrier HAP
-    </p>
-
-  </section>
-
 
   <!-- PROJECT CREDITS -->
 
