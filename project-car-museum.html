@@ -1,18 +1,13 @@
+<!DOCTYPE html>
 
-<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Heist Foundation Car Museum | Ethan Yen</title>
-
-  <meta name="description" content="Integrated architectural and engineering design of the Heist Foundation Car Museum in Bozeman, Montana, completed at Drexel University.">
-
-  <link rel="stylesheet" href="style.css">
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Heist Foundation Car Museum | Ethan Yen</title>
+<meta content="Integrated architectural and engineering design of the Heist Foundation Car Museum in Bozeman, Montana, completed at Drexel University." name="description"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
 
     /* GENERAL PROJECT STYLING */
 
@@ -131,27 +126,12 @@
       margin: 0 0 32px;
     }
 
-    .museum-image-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-      margin: 22px 0;
-      align-items: start;
-    }
-
-    .museum-image-grid .museum-figure {
+.museum-image-grid .museum-figure {
       margin: 0;
       min-width: 0;
     }
 
-    .museum-image-grid img {
-      aspect-ratio: 4 / 3;
-      object-fit: contain;
-      background: #fff;
-    }
-
-
-    /* PROJECT HIGHLIGHTS */
+/* PROJECT HIGHLIGHTS */
 
     .museum-highlights {
       display: grid;
@@ -209,82 +189,7 @@
     }
 
 
-    /* ENERGY PERFORMANCE CHART */
-
-    .energy-chart {
-      border: 1px solid #dedede;
-      background: #fafafa;
-      padding: 20px 22px;
-      margin: 20px 0;
-    }
-
-    .museum-page .energy-chart-title {
-      color: #292929;
-      font-size: 17px;
-      font-weight: 600;
-      margin: 0 0 4px;
-    }
-
-    .energy-chart .energy-unit {
-      color: #666;
-      font-size: 13px;
-      margin: 0 0 20px;
-    }
-
-    .energy-row {
-      display: grid;
-      grid-template-columns: 110px minmax(0, 1fr) 50px;
-      gap: 12px;
-      align-items: center;
-      margin: 15px 0;
-    }
-
-    .energy-label {
-      color: #444;
-      font-size: 14px;
-    }
-
-    .energy-track {
-      height: 24px;
-      background: #e9e9e9;
-    }
-
-    .energy-bar {
-      display: block;
-      height: 100%;
-    }
-
-    .energy-baseline {
-      width: 91.05%;
-      background: #999;
-    }
-
-    .energy-improved {
-      width: 81.8%;
-      background: #800000;
-    }
-
-    .energy-value {
-      font-size: 14px;
-      font-weight: 600;
-      color: #292929;
-      text-align: right;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .energy-chart .energy-caption {
-      color: #666;
-      font-size: 13px;
-      line-height: 1.6;
-      margin: 18px 0 0;
-    }
-
-    .museum-section .museum-note {
-      color: #666;
-      font-size: 13px;
-      line-height: 1.65;
-    }
-
+    .museum-section .museum-note { color: #666; font-size: 13px; line-height: 1.65; }
 
     /* PROJECT CREDITS */
 
@@ -321,11 +226,7 @@
         font-size: 23px;
       }
 
-      .museum-image-grid {
-        gap: 14px;
-      }
-
-      .energy-chart {
+  .energy-chart {
         padding: 17px;
       }
 
@@ -333,12 +234,7 @@
 
     @media (max-width: 520px) {
 
-      .museum-image-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-
-      .museum-highlights {
+  .museum-highlights {
         grid-template-columns: 1fr;
         padding: 0;
       }
@@ -356,12 +252,7 @@
         font-size: 26px;
       }
 
-      .energy-row {
-        grid-template-columns: 70px minmax(0, 1fr) 42px;
-        gap: 8px;
-      }
-
-      .energy-label,
+.energy-label,
       .energy-value {
         font-size: 12px;
       }
@@ -373,639 +264,133 @@
     }
 
   </style>
-
 </head>
-
-
 <body>
-
 <a class="skip" href="#main">Skip to content</a>
-
-
 <!-- WEBSITE HEADER -->
-
 <header>
-
-  <div class="header-hero">
-
-    <div class="container header-content">
-
-      <h1 class="site-name">Ethan Yen</h1>
-
-      <p class="site-subtitle">
-        Ph.D. Candidate in Civil Engineering<br>
+<div class="header-hero">
+<div class="container header-content">
+<h1 class="site-name">Ethan Yen</h1>
+<p class="site-subtitle">
+        Ph.D. Candidate in Civil Engineering<br/>
         Engineer-in-Training (EIT)
       </p>
-
-    </div>
-
-  </div>
-
-
-  <!-- NAVIGATION -->
-
-  <div class="nav-bar">
-
-    <nav aria-label="Main navigation" class="container">
-
-      <a href="index.html">Home</a>
-
-      <a href="research.html">Research</a>
-
-      <a href="publications.html">Publications</a>
-
-      <a href="experience.html"
-         class="active"
-         aria-current="location">Experience</a>
-
-      <a href="personal.html">Personal</a>
-
-    </nav>
-
-  </div>
-
+</div>
+</div>
+<!-- NAVIGATION -->
+<div class="nav-bar">
+<nav aria-label="Main navigation" class="container">
+<a href="index.html">Home</a>
+<a href="research.html">Research</a>
+<a href="publications.html">Publications</a>
+<a aria-current="location" class="active" href="experience.html">Experience</a>
+<a href="personal.html">Personal</a>
+</nav>
+</div>
 </header>
-
-
 <!-- MAIN PROJECT PAGE -->
-
 <main class="container museum-page" id="main">
-
-  <a class="museum-back"
-     href="experience.html#design-heading">
-    &larr; Back to Experience
+<a class="museum-back" href="experience.html#design-heading">
+    ← Back to Experience
   </a>
-
-  <h2 class="museum-title">
+<h2 class="museum-title">
     Heist Foundation Car Museum
   </h2>
-
-  <p class="museum-type">
+<p class="museum-type">
     Junior Design Project | AE 390 &amp; AE 391
   </p>
-
-  <p class="museum-meta">
-    Drexel University | 2022&ndash;2023 | Bozeman, Montana
+<p class="museum-meta">
+    Drexel University | 2022–2023 | Bozeman, Montana
   </p>
-
-
-  <!-- MAIN ARCHITECTURAL RENDERING -->
-
-  <figure class="museum-figure museum-hero">
-
-    <a href="images/car-museum.jpg"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="View northwest exterior rendering at full size">
-
-      <img src="images/car-museum.jpg"
-           alt="Northwest exterior architectural rendering of the proposed Heist Foundation Car Museum">
-
-    </a>
-
-    <figcaption>
+<!-- MAIN ARCHITECTURAL RENDERING -->
+<figure class="museum-figure museum-hero">
+<a aria-label="View northwest exterior rendering at full size" href="images/car-museum.jpg" rel="noopener noreferrer" target="_blank">
+<img alt="Northwest exterior architectural rendering of the proposed Heist Foundation Car Museum" src="images/car-museum.jpg"/>
+</a>
+<figcaption>
       Northwest exterior perspective of the proposed museum.
     </figcaption>
-
-  </figure>
-
-
-  <!-- PROJECT OVERVIEW -->
-
-  <section class="museum-section"
-           aria-labelledby="overview-heading">
-
-    <h3 class="museum-heading" id="overview-heading">
-      Project Overview
-    </h3>
-
-    <p>
-      This two-term junior design project proposed an automotive
-      museum for the Heist family's historic car collection in
-      Bozeman, Montana. The design integrates public exhibition
-      spaces, a vehicle repair garage, educational and
-      administrative facilities, and outdoor riverside
-      gathering areas.
-    </p>
-
-    <p>
-      Our four-member team developed the architectural concept
-      and preliminary structural and mechanical systems.
-      I was primarily responsible for the development of the
-      architectural model in Autodesk Revit and contributed
-      to the structural and building systems design.
-    </p>
-
-    <div class="museum-highlights">
-
-      <div class="museum-highlight">
-
-        <span class="museum-value">
-          ~42,000 ft&sup2;
-        </span>
-
-        <span class="museum-label">
-          Proposed building area
-        </span>
-
-      </div>
-
-      <div class="museum-highlight">
-
-        <span class="museum-value">
-          2 Levels
-        </span>
-
-        <span class="museum-label">
-          Gallery and daylight basement
-        </span>
-
-      </div>
-
-      <div class="museum-highlight">
-
-        <span class="museum-value">
-          Two Terms
-        </span>
-
-        <span class="museum-label">
-          Architectural Engineering Design I &amp; II
-        </span>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- DESIGN BRIEF AND SITE ANALYSIS -->
-
-  <section class="museum-section"
-           aria-labelledby="design-brief-heading">
-
-    <h3 class="museum-heading" id="design-brief-heading">
-      Design Brief &amp; Site Analysis
-    </h3>
-
-    <p>
-      The project brief required the development of a museum
-      that would showcase the Heist family's automobile
-      collection while responding to the surrounding natural
-      environment and the functional requirements of a
-      public exhibition facility.
-    </p>
-
-    <ul>
-
-      <li>
-        Provide a minimum of 3,000 square feet of outdoor
-        gathering space.
-      </li>
-
-      <li>
-        Incorporate exposed structural elements with high
-        fire resistance to complement the industrial
-        architectural character.
-      </li>
-
-      <li>
-        Maximize natural lighting and occupant comfort.
-      </li>
-
-      <li>
-        Accommodate exhibition, educational, administrative,
-        and vehicle repair facilities.
-      </li>
-
-      <li>
-        Respect the protected wildlife corridor and
-        surrounding riverside landscape.
-      </li>
-
-    </ul>
-
-    <p>
-      The sloping riverside site, protected wildlife corridor,
-      river setback, and Montana climate informed the
-      building's placement, orientation, foundation concept,
-      and spatial organization. The daylight basement was
-      incorporated to respond to the natural site topography
-      while providing access to outdoor spaces and natural light.
-    </p>
-
-  </section>
-
-
-  <!-- ARCHITECTURAL DESIGN -->
-
-  <section class="museum-section"
-           aria-labelledby="architecture-heading">
-
-    <h3 class="museum-heading" id="architecture-heading">
-      Architectural Design
-    </h3>
-
-    <p>
-      The architectural concept draws inspiration from the
-      industrial heritage of the historic automobile
-      collection. Brick fa&ccedil;ades, arched windows,
-      exposed steel trusses, and a stepped clerestory roof
-      establish a traditional industrial character while
-      accommodating contemporary building systems.
-    </p>
-
-    <figure class="museum-figure">
-
-      <a href="images/museum-entrance.jpg"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="View southeast exterior rendering at full size">
-
-        <img src="images/museum-entrance.jpg"
-             alt="Southeast architectural perspective showing the museum entrance and clerestory roof"
-             loading="lazy">
-
-      </a>
-
-      <figcaption>
-        Southeast exterior perspective showing the entrance
-        and clerestory roof.
-      </figcaption>
-
-    </figure>
-
-
-    <!-- SOUTH ELEVATION -->
-
-    <figure class="museum-figure">
-
-      <a href="images/museum-south-elevation.jpg"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="View south elevation at full size">
-
-        <img src="images/museum-south-elevation.jpg"
-             alt="South elevation of the proposed museum showing its roof profile and exterior architectural composition"
-             loading="lazy">
-
-      </a>
-
-      <figcaption>
-        South elevation illustrating the roof profile,
-        exterior architectural composition, and relationship
-        with the sloping terrain.
-      </figcaption>
-
-    </figure>
-
-
-    <!-- SPATIAL ORGANIZATION -->
-
-    <h4 class="museum-subheading">
-      Spatial Organization
-    </h4>
-
-    <p>
-      The ground floor is organized around an open automobile
-      exhibition gallery, public entrance, caf&eacute;, and
-      multimedia spaces. The daylight basement accommodates
-      administrative offices, classrooms, a vehicle repair
-      garage, storage, and mechanical equipment.
-    </p>
-
-    <div class="museum-image-grid">
-
-      <figure class="museum-figure">
-
-        <a href="images/museum-basement.jpg"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="View basement zoning plan at full size">
-
-          <img src="images/museum-basement.jpg"
-               alt="Daylight basement zoning plan showing offices, repair garage, classrooms, and support spaces"
-               loading="lazy">
-
-        </a>
-
-        <figcaption>
-          Daylight basement zoning plan.
-        </figcaption>
-
-      </figure>
-
-      <figure class="museum-figure">
-
-        <a href="images/museum-gallery.jpg"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="View ground-floor gallery zoning plan at full size">
-
-          <img src="images/museum-gallery.jpg"
-               alt="Ground-floor zoning plan showing the automobile exhibition gallery and public spaces"
-               loading="lazy">
-
-        </a>
-
-        <figcaption>
-          Ground-floor gallery zoning plan.
-        </figcaption>
-
-      </figure>
-
-    </div>
-
-  </section>
-
-
-  <!-- INTEGRATED ENGINEERING -->
-
-  <section class="museum-section"
-           aria-labelledby="engineering-heading">
-
-    <h3 class="museum-heading" id="engineering-heading">
-      Integrated Engineering &amp; Building Systems
-    </h3>
-
-
-    <!-- STRUCTURAL ENGINEERING -->
-
-    <h4 class="museum-subheading">
-      Structural Design
-    </h4>
-
-    <p>
-      The structural concept incorporated exposed 75-foot
-      steel roof trusses to maintain an open exhibition
-      gallery, a proposed shear-wall system for lateral
-      resistance, and deep foundations to accommodate the
-      sloping site. Preliminary gravity-load analysis and
-      structural member sizing were conducted using
-      RAM Structural System.
-    </p>
-
-
-    <!-- MECHANICAL ENGINEERING -->
-
-    <h4 class="museum-subheading">
-      Mechanical &amp; Building Systems
-    </h4>
-
-    <p>
-      The mechanical design incorporated separate air
-      handling units for the two floors, variable air
-      volume systems, radiant floor heating, and
-      ventilation strategies tailored to the requirements
-      of the exhibition and vehicle repair spaces.
-    </p>
-
-    <p>
-      Heating and cooling loads were evaluated using
-      Carrier's Hourly Analysis Program (HAP) to inform
-      mechanical equipment selection, thermal zoning,
-      and preliminary system sizing.
-    </p>
-
-
-    <!-- BUILDING ENVELOPE -->
-
-    <h4 class="museum-subheading">
-      Building Envelope &amp; Environmental Design
-    </h4>
-
-    <p>
-      Insulation, glazing, roof overhangs, daylighting,
-      and natural ventilation strategies were evaluated
-      to improve occupant comfort and building energy
-      performance. The clerestory roof and large exterior
-      windows introduce natural light into the exhibition
-      spaces, while shading strategies help manage
-      direct solar exposure.
-    </p>
-
-
-    <!-- BUILDING SECTION -->
-
-    <figure class="museum-figure">
-
-      <a href="images/museum-section.jpg"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="View building section at full size">
-
-        <img src="images/museum-section.jpg"
-             alt="Building section illustrating the architectural spaces, roof structure, and mechanical equipment"
-             loading="lazy">
-
-      </a>
-
-      <figcaption>
-        Building section illustrating the coordination
-        of architectural spaces and mechanical systems.
-      </figcaption>
-
-    </figure>
-
-
-    <!-- SOFTWARE -->
-
-    <h4 class="museum-subheading">
-      Design and Analysis Software
-    </h4>
-
-    <div class="museum-software">
-
-      <span>Autodesk Revit</span>
-
-      <span>RAM Structural System</span>
-
-      <span>Carrier HAP</span>
-
-      <span>eQuest</span>
-
-    </div>
-
-  </section>
-
-
-  <!-- ENERGY PERFORMANCE -->
-
-  <section class="museum-section"
-           aria-labelledby="energy-heading">
-
-    <h3 class="museum-heading" id="energy-heading">
-      Energy Performance &amp; Design Outcomes
-    </h3>
-
-    <p>
-      Building energy simulations were conducted using
-      eQuest to evaluate the effects of improved thermal
-      insulation, glazing selection, and mechanical system
-      optimization on annual energy consumption.
-      Individual energy efficiency measures were evaluated
-      against the baseline design before being combined
-      into an improved building energy model.
-    </p>
-
-    <div class="museum-highlights">
-
-      <div class="museum-highlight">
-
-        <span class="museum-value">
-          28
-        </span>
-
-        <span class="museum-label">
-          Modeled spaces
-        </span>
-
-      </div>
-
-      <div class="museum-highlight">
-
-        <span class="museum-value">
-          15
-        </span>
-
-        <span class="museum-label">
-          Thermal zones
-        </span>
-
-      </div>
-
-      <div class="museum-highlight">
-
-        <span class="museum-value">
-          10.16%
-        </span>
-
-        <span class="museum-label">
-          Modeled reduction in annual energy consumption
-        </span>
-
-      </div>
-
-    </div>
-
-
-    <!-- ENERGY COMPARISON CHART -->
-
-    <div class="energy-chart"
-         role="img"
-         aria-label="Modeled annual energy use intensity decreased from 18.21 to 16.36 kilowatt-hours per square foot following the combined energy efficiency measures.">
-
-      <h4 class="energy-chart-title">
-        Annual Energy Use Intensity
-      </h4>
-
-      <p class="energy-unit">
-        kWh/ft&sup2; per year
-      </p>
-
-      <div class="energy-row">
-
-        <span class="energy-label">
-          Baseline
-        </span>
-
-        <div class="energy-track">
-
-          <span class="energy-bar energy-baseline"></span>
-
-        </div>
-
-        <span class="energy-value">
-          18.21
-        </span>
-
-      </div>
-
-      <div class="energy-row">
-
-        <span class="energy-label">
-          Improved
-        </span>
-
-        <div class="energy-track">
-
-          <span class="energy-bar energy-improved"></span>
-
-        </div>
-
-        <span class="energy-value">
-          16.36
-        </span>
-
-      </div>
-
-      <p class="energy-caption">
-        Comparison of baseline and improved building
-        energy models following the implementation of
-        combined energy efficiency measures.
-      </p>
-
-    </div>
-
-    <p>
-      The project demonstrated the importance of integrating
-      architectural decisions with structural requirements,
-      mechanical systems, and building energy performance
-      throughout the design process.
-    </p>
-
-    <p class="museum-note">
-      The structural analyses and energy performance results
-      represent preliminary academic design evaluations
-      and computational simulations, rather than measured
-      performance of a constructed building.
-    </p>
-
-  </section>
-
-
-  <!-- PROJECT CREDITS -->
-
-  <section class="museum-section"
-           aria-labelledby="credits-heading">
-
-    <h3 class="museum-heading" id="credits-heading">
+</figure>
+<!-- PROJECT OVERVIEW -->
+
+<!-- DESIGN BRIEF AND SITE ANALYSIS -->
+
+<!-- ARCHITECTURAL DESIGN -->
+
+<!-- INTEGRATED ENGINEERING -->
+
+<!-- ENERGY PERFORMANCE -->
+
+<!-- PROJECT CREDITS -->
+
+<section aria-labelledby="overview-heading" class="museum-section">
+<h3 class="museum-heading" id="overview-heading">Project Overview</h3>
+<p>The Heist Foundation Car Museum was conceived as a destination for preserving and sharing the Heist family's collection of historic automobiles, assembled since the 1950s. Our junior design brief situated the museum on a forested riverside site near Bozeman, Montana, with the ambition of creating more than an exhibition building: a place where residents, visitors, and automobile enthusiasts could engage with automotive history, learn about vehicle restoration, and gather within the surrounding natural landscape.</p>
+<p>Our proposal integrates a public exhibition gallery, an automotive repair workshop and vocational learning spaces, a café, and outdoor event areas. The central design challenge was to balance the requirements of a large, flexible exhibition space with the needs of a functioning workshop, the site's sloping terrain, the protected wildlife corridor, and Montana's cold winters. Across two academic terms, our four-member team developed the architectural concept and preliminary structural and mechanical engineering systems. I was primarily responsible for developing the architectural model in Autodesk Revit and contributed to the structural and building systems design.</p>
+<div class="museum-highlights">
+<div class="museum-highlight"><span class="museum-value">~42,000 ft²</span><span class="museum-label">Proposed building area</span></div>
+<div class="museum-highlight"><span class="museum-value">2 Levels</span><span class="museum-label">Public gallery and daylight basement</span></div>
+<div class="museum-highlight"><span class="museum-value">75 ft</span><span class="museum-label">Proposed long-span roof trusses</span></div>
+</div>
+</section>
+<section aria-labelledby="architecture-heading" class="museum-section">
+<h3 class="museum-heading" id="architecture-heading">Site Strategy &amp; Architectural Design</h3>
+<p>The design draws on the industrial heritage of the automobile collection while responding to the natural character of the site. Brick façades, arched windows, exposed steel trusses, and a stepped clerestory roof reference historic industrial architecture. A glazed entrance and canopy create a welcoming arrival, while large windows and a shaded riverside terrace establish a visual connection between the exhibition spaces and the landscape.</p>
+<p>The building is organized to work with the natural slope rather than flatten the site. A daylight basement allows the lower level to receive natural light and open toward the river, while the main gallery connects to elevated outdoor gathering areas. The design brief required at least 3,000 square feet of outdoor gathering space, making the landscape an integral part of the visitor experience. The proposed layout also responds to the river setback and protected wildlife corridor.</p>
+<figure class="museum-figure"><a href="images/museum-entrance.jpg" rel="noopener noreferrer" target="_blank"><img alt="Southeast exterior perspective of the proposed museum entrance and clerestory roof" loading="lazy" src="images/museum-entrance.jpg"/></a><figcaption>Proposed entrance, industrial architectural character, and stepped roof form.</figcaption></figure>
+<figure class="museum-figure"><a href="images/museum-south-elevation.jpg" rel="noopener noreferrer" target="_blank"><img alt="South elevation showing the museum roof and the sloping terrain" loading="lazy" src="images/museum-south-elevation.jpg"/></a><figcaption>South elevation illustrating the relationship between the two levels, the sloping terrain, and the extended roof over the riverside terrace.</figcaption></figure>
+<h4 class="museum-subheading">Spatial Organization &amp; Visitor Experience</h4>
+<p>The ground floor is conceived as the public heart of the museum. The entrance leads to an expansive automobile gallery, with multimedia facilities, a café, and access to outdoor gathering areas. An open exhibition layout provides flexibility for displaying vehicles and hosting events, while support rooms are concentrated along the perimeter to preserve the main gallery's openness.</p>
+<figure class="museum-figure"><a href="images/museum-ground-floor-plan.jpg" rel="noopener noreferrer" target="_blank"><img alt="Ground-floor plan with automobile displays, main entrance, multimedia room and support spaces" loading="lazy" src="images/museum-ground-floor-plan.jpg"/></a><figcaption>Ground-floor layout from the original mechanical load study, showing the open exhibition gallery, vehicle arrangements, entry and support spaces. Small colored labels are preliminary heating and cooling loads.</figcaption></figure>
+<p>The daylight basement accommodates a vehicle repair garage, classrooms, administrative offices, storage, and building services. Locating these functions below the public gallery supports the museum's educational mission and separates workshop and staff operations from the main visitor circulation. Access to the lower-level riverside patio also provides staff and students with an outdoor gathering area.</p>
+</section>
+<section aria-labelledby="structure-heading" class="museum-section">
+<h3 class="museum-heading" id="structure-heading">Structural Engineering</h3>
+<h4 class="museum-subheading">Long-Span Exhibition Gallery</h4>
+<p>The display of historic automobiles requires a large, unobstructed interior to accommodate flexible vehicle arrangements and visitor circulation. Exposed steel Pratt trusses were selected to span the main gallery and support the roof without introducing intermediate columns into the exhibition space. During design development, the roof configuration was revised to incorporate a clerestory, reducing the proposed truss span from 105 to 75 feet while enhancing daylighting and retaining the industrial character.</p>
+<h4 class="museum-subheading">Gravity Loads &amp; Structural Coordination</h4>
+<p>Because the main gallery is positioned above the repair garage, the ground-floor framing must accommodate vehicle and occupancy loads while preserving the garage's functionality. The proposed structural grid locates columns to maintain vehicle movement below. Preliminary gravity-load analysis and member sizing were performed using RAM Structural System, supported by framing plans and connection details. A shear-wall system was proposed to transfer wind and seismic loads through the building to the foundation.</p>
+<figure class="museum-figure"><a href="images/museum-structural-model.jpg" rel="noopener noreferrer" target="_blank"><img alt="Original RAM structural analytical model showing steel framing and supports" loading="lazy" src="images/museum-structural-model.jpg"/></a><figcaption>Preliminary three-dimensional gravity-load model in RAM Structural System. The simplified roof geometry and gravity-only analysis represent the schematic design stage.</figcaption></figure>
+<h4 class="museum-subheading">Foundation &amp; Site Conditions</h4>
+<p>The sloping riverside site raised concerns regarding variable soil conditions and differential settlement. A deep foundation concept using friction piles and pile caps was proposed, with retaining walls supporting the lower-level terrace and earth-retaining portions of the basement. The final foundation type, pile capacities, snow and lateral loading, and connection design would require further investigation and detailed engineering.</p>
+</section>
+<section aria-labelledby="systems-heading" class="museum-section">
+<h3 class="museum-heading" id="systems-heading">Mechanical Systems &amp; Environmental Design</h3>
+<h4 class="museum-subheading">HVAC Strategy</h4>
+<p>The museum's contrasting uses create distinct environmental requirements: the high-ceilinged public gallery must remain comfortable as visitor occupancy changes, while the repair workshop requires ventilation appropriate to vehicle servicing and associated contaminants. Montana's cold winters also make heating a central design consideration. Separate air handling units were proposed for the two levels, served by a central boiler, chiller, and cooling tower. Variable air volume terminals allow individual spaces to be conditioned according to their needs.</p>
+<p>Hydronic radiant floor heating was proposed for the gallery and entrance, providing heat near the occupied zone without relying solely on warm air supplied to the tall exhibition volume. The workshop and other service spaces require appropriate exhaust and outdoor air provisions to protect indoor air quality; detailed contaminant control and separation from public areas would be developed in subsequent design.</p>
+<h4 class="museum-subheading">Thermal Analysis &amp; Building Envelope</h4>
+<p>Carrier HAP was used to estimate heating and cooling loads across the museum's thermal zones, informing preliminary equipment and duct sizing. The design also evaluated insulation, glazing, and shading with eQuest to inform envelope and system decisions. The clerestory and arched windows were intended to introduce natural light while roof overhangs and glazing selection help manage glare, solar heat gain, and potential ultraviolet exposure to the historic vehicles. Bird-sensitive glazing was considered in response to the adjacent wildlife habitat.</p>
+<p class="museum-note">This project represents a preliminary academic design, not a constructed museum or a final code-compliant construction design. Further geotechnical, structural, fire protection, mechanical, and environmental verification would be needed before implementation.</p>
+<h4 class="museum-subheading">Design &amp; Analysis Tools</h4>
+<div class="museum-software"><span>Autodesk Revit</span><span>RAM Structural System</span><span>Carrier HAP</span><span>eQuest</span></div>
+</section>
+<section aria-labelledby="credits-heading" class="museum-section">
+<h3 class="museum-heading" id="credits-heading">
       Project Credits
     </h3>
-
-    <div class="museum-credits">
-
-      <p>
-        <strong>Drexel University</strong>
-      </p>
-
-      <p>
+<div class="museum-credits">
+<p>
+<strong>Drexel University</strong>
+</p>
+<p>
         Architectural Engineering Design I &amp; II
         (AE 390 and AE 391)
       </p>
-
-      <p>
-        Academic Year: 2022&ndash;2023
+<p>
+        Academic Year: 2022–2023
       </p>
-
-      <p>
+<p>
         Project Team: Stanley Ye, Hannah Monahan,
         Shamaar Stephens, and <strong>Ethan Yen</strong>
-      </p>
-
-    </div>
-
-  </section>
-
+</p>
+</div>
+</section>
 </main>
-
-
 <!-- WEBSITE FOOTER -->
-
 <footer>
-  &copy; 2026 Ethan Yen. All rights reserved.
+  © 2026 Ethan Yen. All rights reserved.
 </footer>
-
 </body>
-
 </html>
