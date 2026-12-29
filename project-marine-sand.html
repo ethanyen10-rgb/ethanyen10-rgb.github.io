@@ -31,6 +31,12 @@
     .sand-section .sand-note { color: #666; font-size: 13px; }
     .sand-section .sand-publication { margin-bottom: 8px; }
     .sand-publication-link { font-size: 14px; }
+    /* Material design objectives */
+    .sand-table-wrap { overflow-x: auto; margin: 18px 0 0; }
+    .sand-design-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.65; text-align: left; }
+    .sand-design-table th, .sand-design-table td { border-bottom: 1px solid #dedede; padding: 11px 14px; vertical-align: top; }
+    .sand-design-table thead th { background: #f5f5f5; color: #800000; font-weight: 600; border-top: 1px solid #dedede; }
+    .sand-design-table tbody th { width: 33%; font-weight: 600; color: #292929; }
     @media (max-width: 700px) {
       .sand-page .sand-title { font-size: 25px; }
       .sand-page .sand-heading { font-size: 21px; }
@@ -41,6 +47,8 @@
       .sand-finding { padding: 14px 6px; }
       .sand-finding + .sand-finding { border-left: 0; border-top: 1px solid #dedede; }
       .sand-value { font-size: 26px; }
+      .sand-design-table { font-size: 14px; }
+      .sand-design-table th, .sand-design-table td { padding: 9px 8px; }
     }
   </style>
 </head>
@@ -49,33 +57,20 @@
 <header>
  <div class="header-hero">
   <div class="container header-content">
-   <h1 class="site-name">
-    Ethan Yen
-   </h1>
+   <h1 class="site-name">Ethan Yen</h1>
    <p class="site-subtitle">
-    Ph.D. Candidate in Civil Engineering
-    <br/>
+    Ph.D. Candidate in Civil Engineering<br>
     Engineer-in-Training (EIT)
    </p>
   </div>
  </div>
  <div class="nav-bar">
   <nav aria-label="Main navigation" class="container">
-   <a href="index.html">
-    Home
-   </a>
-   <a aria-current="location" class="active" href="research.html">
-    Research
-   </a>
-   <a href="publications.html">
-    Publications
-   </a>
-   <a href="experience.html">
-    Experience
-   </a>
-   <a href="personal.html">
-    Personal
-   </a>
+   <a href="index.html">Home</a>
+   <a aria-current="location" class="active" href="research.html">Research</a>
+   <a href="publications.html">Publications</a>
+   <a href="experience.html">Experience</a>
+   <a href="personal.html">Personal</a>
   </nav>
  </div>
 </header>
@@ -86,9 +81,12 @@
   <p class="sand-meta">University of Southern California | Underwater Construction</p>
   <p class="sand-funding">Research supported by the U.S. Department of Defense (DoD) through the DARPA Trenton program.</p>
 
+  <!-- PROJECT OVERVIEW -->
   <section class="sand-section" aria-labelledby="overview-heading">
-    <h3 class="sand-heading" id="overview-heading">Overview</h3>
-    <p>Underwater construction in resource-limited marine environments requires materials that can be placed directly underwater while minimizing dependence on externally supplied binders and freshwater. This research develops AquaGreen Mortar (AGM), a low-binder cementitious composite designed for underwater extrusion toward 3D concrete printing applications. Using sand representative of marine sediments and simulated seawater, the study investigates material design strategies to improve washout resistance, geometric stability, and mechanical performance within an in-situ resource utilization (ISRU) framework.</p>
+    <h3 class="sand-heading" id="overview-heading">Project Overview</h3>
+    <p>The growing demand for offshore infrastructure, subsea energy systems, and coastal protection structures highlights the need for more efficient and sustainable marine construction technologies. Conventional underwater construction often requires specialized equipment, complex formwork, extensive material transportation, and human operations in challenging or hazardous environments.</p>
+    <p>Underwater 3D concrete printing offers an alternative approach through automated, layer-by-layer material placement directly beneath the water surface. When combined with <strong>in situ resource utilization (ISRU)</strong>, this technology could reduce dependence on externally supplied construction materials and freshwater, particularly in remote marine environments.</p>
+    <p>However, most conventional underwater cementitious materials are designed for casting rather than extrusion-based construction. This research addresses the material development challenges associated with achieving underwater stability, buildability, and mechanical performance while maintaining a low binder content.</p>
     <figure class="sand-figure">
       <a href="images/marine-sand-concept.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open underwater construction concept at full size">
         <img src="images/marine-sand-concept.jpg" width="1115" height="569" alt="Conceptual schematic of a vessel collecting marine sediments and supplying an underwater construction system.">
@@ -97,15 +95,30 @@
     </figure>
   </section>
 
+  <!-- MATERIAL INNOVATION -->
+  <section class="sand-section" aria-labelledby="innovation-heading">
+    <h3 class="sand-heading" id="innovation-heading">Material Innovation: AquaGreen Mortar (AGM)</h3>
+    <p>This research introduces AquaGreen Mortar (AGM), a low-binder cementitious composite developed for underwater extrusion toward 3D concrete printing applications. Using sand representative of marine sediments, simulated seawater, and a total binder content of only 20% by dry solid mass, the material integrates binder refinement and polymer modification to improve underwater extrusion performance.</p>
+    <p>A pelletized variant (AGM-P) was also investigated to explore the incorporation of engineered sand aggregates and more efficient binder distribution within the composite.</p>
+    <div class="sand-table-wrap">
+      <table class="sand-design-table" aria-label="Material design objectives and engineering significance">
+        <thead><tr><th scope="col">Design objective</th><th scope="col">Engineering significance</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Local resource utilization</th><td>Reduce dependence on transported construction materials and freshwater.</td></tr>
+          <tr><th scope="row">Low binder content</th><td>Minimize the quantity of externally supplied binder materials.</td></tr>
+          <tr><th scope="row">Washout resistance</th><td>Limit material dispersion during underwater placement.</td></tr>
+          <tr><th scope="row">Buildability</th><td>Maintain geometric stability during layer-by-layer construction.</td></tr>
+          <tr><th scope="row">Mechanical performance</th><td>Develop adequate strength and bonding between deposited layers.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- EXPERIMENTAL INVESTIGATION -->
   <section class="sand-section" aria-labelledby="investigation-heading">
     <h3 class="sand-heading" id="investigation-heading">Experimental Investigation</h3>
-    <p>The experimental program compared conventional reference mortars, AGM, and a pellet-containing variant (AGM-P) at a common binder content of 20% by dry solid mass.</p>
-    <ul>
-      <li>Material formulation and engineered sand pellets</li>
-      <li>Buildability, setting behavior, and washout resistance</li>
-      <li>Pellet density and abrasion resistance</li>
-      <li>Compressive, splitting tensile, and interlayer bond strength</li>
-    </ul>
+    <p>The experimental program evaluated the underwater extrusion behavior and mechanical performance of AGM and its pelletized variant relative to conventional reference mortars at a common binder content of 20%.</p>
+    <p>The investigation focused on fresh-state stability, washout resistance, buildability, mechanical strength, and interlayer bonding.</p>
     <figure class="sand-figure">
       <a href="images/marine-sand-extrusion.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open underwater extrusion workflow at full size">
         <img src="images/marine-sand-extrusion.jpg" width="1027" height="586" alt="Original experimental photographs of mixed mortar, plunger-type underwater extrusion, saltwater curing, coring, cutting, and a hardened cylindrical specimen." loading="lazy">
@@ -114,6 +127,7 @@
     </figure>
   </section>
 
+  <!-- KEY FINDINGS -->
   <section class="sand-section" aria-labelledby="findings-heading">
     <h3 class="sand-heading" id="findings-heading">Key Findings</h3>
     <div class="sand-findings">
@@ -130,10 +144,11 @@
         <span class="sand-label">AGM interlayer bond strength relative to reference mortar R1 at 7 days</span>
       </div>
     </div>
-    <p>AGM retained its geometry with no observable washout after seven days of saltwater submersion. Its average extruded compressive strength was approximately 17% higher than that of its molded counterpart. These results demonstrate the potential of low-binder cementitious materials for underwater extrusion-based construction.</p>
-    <p class="sand-note">Results are from laboratory-scale experiments. Long-term subsea durability and full-scale printing performance require further investigation.</p>
+    <p>AGM maintained its geometry with no observable washout after seven days of saltwater submersion. These findings demonstrate the potential of low-binder cementitious composites to achieve stable underwater extrusion and mechanical performance without relying solely on increased binder content.</p>
+    <p class="sand-note">These laboratory-scale results provide a foundation for future investigations into full-scale underwater automated construction and long-term subsea durability. Field-scale performance has not yet been established.</p>
   </section>
 
+  <!-- RELATED PUBLICATIONS -->
   <section class="sand-section" aria-labelledby="publications-heading">
     <h3 class="sand-heading" id="publications-heading">Related Publications</h3>
     <p class="sand-publication"><strong>Yen, E.</strong>, Gencturk, B., Zheng, B., Zarrin, R., &amp; Khoshnevis, B. Development of Low-Binder Marine Sand-Based Cementitious Composites for Underwater 3D Printing Applications. <em>Materials and Structures</em>.</p>
