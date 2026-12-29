@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 
@@ -166,6 +165,43 @@
     }
 
 
+    /* GLOBAL CONTEXT AND MATERIAL DESIGN */
+
+    .wellbore-context {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wellbore-table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+    }
+
+    .wellbore-design-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      line-height: 1.65;
+      text-align: left;
+    }
+
+    .wellbore-design-table th,
+    .wellbore-design-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #dedede;
+      vertical-align: top;
+    }
+
+    .wellbore-design-table thead th {
+      color: #800000;
+      background: #f5f5f5;
+      font-weight: 600;
+    }
+
+    .wellbore-design-table tbody th {
+      width: 34%;
+      font-weight: 600;
+    }
+
     /* PUBLICATIONS */
 
     .wellbore-section .wellbore-publication {
@@ -197,7 +233,8 @@
 
     @media (max-width: 520px) {
 
-      .wellbore-findings {
+      .wellbore-findings,
+      .wellbore-context {
         grid-template-columns: 1fr;
         padding: 0;
       }
@@ -300,18 +337,52 @@
            aria-labelledby="overview-heading">
 
     <h3 class="wellbore-heading" id="overview-heading">
-      Overview
+      Project Overview
     </h3>
 
     <p>
-      Methane migration from abandoned oil and gas wells can
-      result from deterioration of conventional cement plugs
-      and loss of bonding at wellbore interfaces. This research
-      develops and evaluates an ultra-high-durability cement
-      mortar plug (UHD-CMP) designed to improve sealing through
-      a dense cementitious matrix, shrinkage mitigation, and
-      enhanced interfacial bonding under simulated downhole
-      conditions.
+      The permanent abandonment of aging and depleted oil and gas wells
+      presents a major environmental challenge. The International Energy
+      Agency (IEA) estimates that approximately eight million abandoned
+      onshore oil and gas wells exist worldwide and that abandoned oil
+      and gas wells released just over three million metric tons of
+      methane in 2024. In addition to contributing to climate change,
+      compromised well integrity can allow hydrocarbons and contaminated
+      subsurface fluids to migrate into groundwater resources.
+    </p>
+
+    <div class="wellbore-findings wellbore-context"
+         aria-label="Global scale of abandoned oil and gas wells">
+      <div class="wellbore-finding">
+        <span class="wellbore-value">~8 million</span>
+        <span class="wellbore-label">Abandoned onshore oil and gas wells worldwide</span>
+      </div>
+      <div class="wellbore-finding">
+        <span class="wellbore-value">~3 million</span>
+        <span class="wellbore-label">Metric tons of methane released by abandoned oil and gas wells in 2024</span>
+      </div>
+    </div>
+
+    <p class="wellbore-note">
+      Source: <a href="https://www.iea.org/reports/global-methane-tracker-2025/key-findings"
+                 target="_blank" rel="noopener noreferrer">IEA Global Methane Tracker 2025</a>.
+      Global estimates are uncertain because of limited data coverage.
+    </p>
+
+    <p>
+      Cementitious plugs are widely used to isolate subsurface formations
+      and restrict fluid migration after well abandonment. However,
+      shrinkage, cracking, interfacial debonding, and material degradation
+      can compromise the long-term sealing integrity of conventional
+      cement systems under downhole conditions.
+    </p>
+
+    <p>
+      To address these limitations, our research focuses on developing
+      an ultra-high-durability cement mortar plug (UHD-CMP) engineered
+      to improve sealing performance and dimensional stability, with
+      the objective of enhancing the long-term reliability of permanent
+      well abandonment.
     </p>
 
     <figure class="wellbore-figure">
@@ -340,6 +411,67 @@
   </section>
 
 
+  <!-- MATERIAL INNOVATION -->
+
+  <section class="wellbore-section"
+           aria-labelledby="innovation-heading">
+
+    <h3 class="wellbore-heading" id="innovation-heading">
+      Material Innovation: UHD-CMP
+    </h3>
+
+    <p>
+      UHD-CMP is an advanced cementitious composite developed using
+      material design principles derived from ultra-high-performance
+      concrete (UHPC). Optimized particle packing, a low water-to-binder
+      ratio, and shrinkage-control admixtures are employed to refine
+      the pore structure, enhance mechanical performance, and improve
+      sealing integrity.
+    </p>
+
+    <div class="wellbore-table-wrap">
+      <table class="wellbore-design-table">
+        <thead>
+          <tr>
+            <th scope="col">Design Objective</th>
+            <th scope="col">Engineering Significance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Ultra-low permeability</th>
+            <td>Restrict gas and fluid migration through the cementitious matrix.</td>
+          </tr>
+          <tr>
+            <th scope="row">High mechanical strength</th>
+            <td>Improve resistance to mechanical stresses and damage.</td>
+          </tr>
+          <tr>
+            <th scope="row">Dimensional stability</th>
+            <td>Mitigate shrinkage-induced cracking and debonding.</td>
+          </tr>
+          <tr>
+            <th scope="row">Enhanced interfacial bonding</th>
+            <td>Maintain sealing integrity at critical wellbore interfaces.</td>
+          </tr>
+          <tr>
+            <th scope="row">Long-term durability</th>
+            <td>Promote retention of material and sealing performance under subsurface exposure.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      Rather than treating compressive strength as the sole indicator
+      of performance, the UHD-CMP design integrates mechanical,
+      transport, and dimensional properties that collectively govern
+      long-term sealing reliability.
+    </p>
+
+  </section>
+
+
   <!-- EXPERIMENTAL INVESTIGATION -->
 
   <section class="wellbore-section"
@@ -350,32 +482,20 @@
     </h3>
 
     <p>
-      The experimental program compared conventional mortars
-      and UHD-CMP formulations across five curing regimes
-      representing downhole thermal and moisture exposures.
-      Three shrinkage-reducing admixtures were evaluated
-      to improve dimensional stability and interfacial
-      performance.
+      A comprehensive experimental program compared UHD-CMP formulations
+      with conventional cementitious mortars across five curing regimes
+      representing different downhole thermal and moisture exposures.
+      Three shrinkage-control admixtures were evaluated to assess their
+      effects on dimensional stability and interfacial bonding.
     </p>
 
+    <p>The experimental program included:</p>
+
     <ul>
-
-      <li>
-        Material formulation and compressive strength
-      </li>
-
-      <li>
-        Shrinkage and dimensional stability
-      </li>
-
-      <li>
-        Porosity, pore structure, and gas permeability
-      </li>
-
-      <li>
-        Interfacial bonding with steel and sandstone
-      </li>
-
+      <li>Material formulation and compressive strength</li>
+      <li>Shrinkage and dimensional stability</li>
+      <li>Porosity, pore structure, and bulk gas permeability</li>
+      <li>Interfacial bond strength with steel and sandstone</li>
     </ul>
 
   </section>
@@ -431,12 +551,13 @@
     </div>
 
     <p>
-      The lowest bulk gas permeability was up to five orders
-      of magnitude below that of conventional mortars.
-      Selected shrinkage-reducing admixtures also improved
-      the retention of interfacial bond strength under
-      adverse curing conditions, indicating the potential
-      of UHD-CMP for durable well sealing.
+      UHD-CMP reached more than twice the compressive strength of
+      conventional mortars, while its lowest measured bulk gas
+      permeability was up to five orders of magnitude lower. Selected
+      shrinkage-control admixtures also helped preserve interfacial
+      bond strength under adverse curing conditions. Together, these
+      results indicate the potential of UHD-CMP to improve the durability
+      of permanent well sealing.
     </p>
 
     <p class="wellbore-note">
